@@ -1,5 +1,25 @@
 [
   {
+    "trader": "0xceec4858",
+    "symbol": "BTC",
+    "action": "flipped to",
+    "side": "short",
+    "notional": 593550,
+    "pct_of_account": 28.0,
+    "trader_month_pnl": 5019601,
+    "at": "2026-11-28T19:08:35+01:00"
+  },
+  {
+    "trader": "0x8cc94dc8",
+    "symbol": "WLFI",
+    "action": "cut",
+    "side": "long",
+    "notional": 14036,
+    "pct_of_account": 0.4,
+    "trader_month_pnl": 5687313,
+    "at": "2026-11-28T19:08:35+01:00"
+  },
+  {
     "trader": "0xfc27136e",
     "symbol": "xyz:SOXS",
     "action": "added to",
@@ -2977,26 +2997,6 @@
     "notional": 45352,
     "pct_of_account": 0.4,
     "trader_month_pnl": 34125155,
-    "at": "2026-11-27T10:07:59+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:EWY",
-    "action": "cut",
-    "side": "long",
-    "notional": 29838,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 11653444,
-    "at": "2026-11-27T10:07:59+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:CRWV",
-    "action": "added to",
-    "side": "long",
-    "notional": 29249,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 30374643,
     "at": "2026-11-27T10:07:59+01:00"
   }
 ]
