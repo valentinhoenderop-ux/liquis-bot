@@ -1,5 +1,15 @@
 [
   {
+    "trader": "0x8cc94dc8",
+    "symbol": "AERO",
+    "action": "cut",
+    "side": "short",
+    "notional": 2358,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 5544274,
+    "at": "2026-11-29T00:08:53+01:00"
+  },
+  {
     "trader": "0xfc667adb",
     "symbol": "BTC",
     "action": "added to",
@@ -2987,16 +2997,6 @@
     "notional": 95884,
     "pct_of_account": 0.3,
     "trader_month_pnl": 30374643,
-    "at": "2026-11-27T10:07:59+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:SPCX",
-    "action": "added to",
-    "side": "long",
-    "notional": 92390,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 11653444,
     "at": "2026-11-27T10:07:59+01:00"
   }
 ]
