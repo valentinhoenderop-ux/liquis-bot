@@ -1,6 +1,36 @@
 [
   {
     "trader": "0xfc667adb",
+    "symbol": "xyz:ARM",
+    "action": "added to",
+    "side": "long",
+    "notional": 99459,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 13035583,
+    "at": "2026-11-29T08:08:17+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "ZORA",
+    "action": "added to",
+    "side": "long",
+    "notional": 242,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 39145656,
+    "at": "2026-11-29T08:08:17+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "GAS",
+    "action": "cut",
+    "side": "short",
+    "notional": 101,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 39145656,
+    "at": "2026-11-29T08:08:17+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
     "symbol": "xyz:SNDK",
     "action": "added to",
     "side": "short",
@@ -2967,36 +2997,6 @@
     "notional": 10096,
     "pct_of_account": 0.0,
     "trader_month_pnl": 30374643,
-    "at": "2026-11-27T13:09:22+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "CASHCAT",
-    "action": "added to",
-    "side": "short",
-    "notional": 6343,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 34125155,
-    "at": "2026-11-27T13:09:22+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "MINA",
-    "action": "added to",
-    "side": "long",
-    "notional": 1447,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 34125155,
-    "at": "2026-11-27T13:09:22+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "BIGTIME",
-    "action": "added to",
-    "side": "long",
-    "notional": 688,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 34125155,
     "at": "2026-11-27T13:09:22+01:00"
   }
 ]
