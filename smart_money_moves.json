@@ -1,5 +1,35 @@
 [
   {
+    "trader": "0xfc667adb",
+    "symbol": "BTC",
+    "action": "added to",
+    "side": "short",
+    "notional": 6152515,
+    "pct_of_account": 8.1,
+    "trader_month_pnl": 13035583,
+    "at": "2026-11-29T20:09:12+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "WLD",
+    "action": "added to",
+    "side": "short",
+    "notional": 57600,
+    "pct_of_account": 0.5,
+    "trader_month_pnl": 39145656,
+    "at": "2026-11-29T20:09:12+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:CRWV",
+    "action": "added to",
+    "side": "long",
+    "notional": 23656,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 13035583,
+    "at": "2026-11-29T20:09:12+01:00"
+  },
+  {
     "trader": "0x024294c5",
     "symbol": "xyz:XYZ100",
     "action": "opened",
@@ -2967,36 +2997,6 @@
     "notional": 324487,
     "pct_of_account": 0.9,
     "trader_month_pnl": 30374643,
-    "at": "2026-11-27T17:08:59+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:DRAM",
-    "action": "flipped to",
-    "side": "short",
-    "notional": 147437,
-    "pct_of_account": 0.4,
-    "trader_month_pnl": 30374643,
-    "at": "2026-11-27T17:08:59+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:EWY",
-    "action": "added to",
-    "side": "short",
-    "notional": 141836,
-    "pct_of_account": 0.2,
-    "trader_month_pnl": 11653444,
-    "at": "2026-11-27T17:08:59+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:SNDK",
-    "action": "cut",
-    "side": "short",
-    "notional": 117859,
-    "pct_of_account": 0.2,
-    "trader_month_pnl": 11653444,
     "at": "2026-11-27T17:08:59+01:00"
   }
 ]
