@@ -4,6 +4,36 @@
     "symbol": "xyz:SNDK",
     "action": "added to",
     "side": "short",
+    "notional": 283700,
+    "pct_of_account": 0.4,
+    "trader_month_pnl": 13035583,
+    "at": "2026-11-29T07:08:52+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:ARM",
+    "action": "added to",
+    "side": "long",
+    "notional": 67397,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 13035583,
+    "at": "2026-11-29T07:08:52+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "WLFI",
+    "action": "flipped to",
+    "side": "long",
+    "notional": 3910,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 39145656,
+    "at": "2026-11-29T07:08:52+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:SNDK",
+    "action": "added to",
+    "side": "short",
     "notional": 78924,
     "pct_of_account": 0.1,
     "trader_month_pnl": 13035583,
@@ -2968,35 +2998,5 @@
     "pct_of_account": 0.0,
     "trader_month_pnl": 34125155,
     "at": "2026-11-27T13:09:22+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:AMD",
-    "action": "cut",
-    "side": "long",
-    "notional": 321006,
-    "pct_of_account": 0.4,
-    "trader_month_pnl": 11653444,
-    "at": "2026-11-27T12:08:37+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:SPCX",
-    "action": "added to",
-    "side": "long",
-    "notional": 314038,
-    "pct_of_account": 0.4,
-    "trader_month_pnl": 11653444,
-    "at": "2026-11-27T12:08:37+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:COPPER",
-    "action": "added to",
-    "side": "short",
-    "notional": 166604,
-    "pct_of_account": 0.2,
-    "trader_month_pnl": 11653444,
-    "at": "2026-11-27T12:08:37+01:00"
   }
 ]
