@@ -1,188 +1,91 @@
 {
-  "at": "2026-11-29T21:08:53+01:00",
+  "at": "2026-11-29T22:08:54+01:00",
   "markets_scanned": 47,
   "smart_money_snapshot": true,
-  "candidates": [
-    {
-      "symbol": "xyz:EWY",
-      "side": "long",
-      "score": 1.232,
-      "price": 140.955,
-      "atr": 0.6728871604380472,
-      "atr_pct": 0.478,
-      "stop": 139.6092256791239,
-      "breakout_level": 140.72,
-      "trend_atr": 2.83,
-      "breakout_atr": 0.28,
-      "funding_hourly_pct": 0.00936,
-      "volume_24h": 10107647,
-      "smart_money_view": "mixed",
-      "smart_money": "1L/2S top traders, net $+1.4M"
-    },
-    {
-      "symbol": "xyz:ANT",
-      "side": "long",
-      "score": 0.666,
-      "price": 93.8165,
-      "atr": 0.5864532346999944,
-      "atr_pct": 0.626,
-      "stop": 92.64359353060001,
-      "breakout_level": 93.507,
-      "trend_atr": 2.16,
-      "breakout_atr": 0.17,
-      "funding_hourly_pct": 0.01168,
-      "volume_24h": 41513425,
-      "smart_money_view": "mixed",
-      "smart_money": "8L/4S top traders, net $+8.1M"
-    },
-    {
-      "symbol": "xyz:ZHIPU",
-      "side": "long",
-      "score": -0.229,
-      "price": 47.892,
-      "atr": 0.5030645833198615,
-      "atr_pct": 1.052,
-      "stop": 46.88587083336028,
-      "breakout_level": 47.616,
-      "trend_atr": 2.57,
-      "breakout_atr": 0.37,
-      "funding_hourly_pct": 0.01781,
-      "volume_24h": 2616976,
-      "smart_money_view": "opposes",
-      "smart_money": "1L/4S top traders, net $-0.6M"
-    }
-  ],
+  "candidates": [],
   "smart_money_candidates": [
+    {
+      "symbol": "xyz:AAPL",
+      "side": "long",
+      "price": 359.135,
+      "score": 1.7,
+      "smart_money": "7L/0S top traders, net $+36.5M",
+      "atr_pct": 0.152,
+      "trend": "close 359.20 vs 50h EMA 358.54",
+      "funding_hourly_pct": -0.00324,
+      "volume_24h": 6693331
+    },
     {
       "symbol": "VVV",
       "side": "short",
-      "price": 25.6045,
-      "score": 1.24,
+      "price": 25.4585,
+      "score": 1.238,
       "smart_money": "1L/9S top traders, net $-3.4M",
-      "atr_pct": 1.909,
-      "trend": "close 25.5860 vs 50h EMA 25.9264",
+      "atr_pct": 1.894,
+      "trend": "close 25.6220 vs 50h EMA 25.9101",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 8424589
+      "volume_24h": 8578212
     },
     {
       "symbol": "MON",
       "side": "short",
-      "price": 0.009408,
-      "score": 0.956,
-      "smart_money": "0L/7S top traders, net $-2.6M",
-      "atr_pct": 1.552,
-      "trend": "close 0.009435 vs 50h EMA 0.00967315",
+      "price": 0.009299,
+      "score": 0.953,
+      "smart_money": "0L/7S top traders, net $-2.5M",
+      "atr_pct": 1.533,
+      "trend": "close 0.009363 vs 50h EMA 0.00966209",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 1706223
+      "volume_24h": 1717212
+    },
+    {
+      "symbol": "AAVE",
+      "side": "short",
+      "price": 91.7555,
+      "score": 0.873,
+      "smart_money": "0L/5S top traders, net $-3.7M",
+      "atr_pct": 1.018,
+      "trend": "close 92.3560 vs 50h EMA 92.5627",
+      "funding_hourly_pct": 0.00023,
+      "volume_24h": 5234199
     },
     {
       "symbol": "XMR",
       "side": "short",
-      "price": 408.605,
-      "score": 0.848,
+      "price": 405.605,
+      "score": 0.846,
       "smart_money": "1L/6S top traders, net $-2.5M",
-      "atr_pct": 2.106,
-      "trend": "close 407.80 vs 50h EMA 428.11",
-      "funding_hourly_pct": 0.00211,
-      "volume_24h": 86668886
+      "atr_pct": 2.1,
+      "trend": "close 405.87 vs 50h EMA 427.20",
+      "funding_hourly_pct": -0.02731,
+      "volume_24h": 84768392
+    },
+    {
+      "symbol": "ONDO",
+      "side": "short",
+      "price": 0.27814,
+      "score": 0.528,
+      "smart_money": "1L/5S top traders, net $-0.3M",
+      "atr_pct": 1.303,
+      "trend": "close 0.27946 vs 50h EMA 0.2811",
+      "funding_hourly_pct": 0.00017,
+      "volume_24h": 5803265
     }
   ],
   "skipped_as_correlated": [
     {
-      "symbol": "xyz:SPCX",
-      "side": "long",
-      "score": 0.855,
-      "moves_with": [
-        "xyz:EWY (corr 0.86)"
-      ]
-    },
-    {
-      "symbol": "xyz:SKHX",
-      "side": "long",
-      "score": 0.557,
-      "moves_with": [
-        "xyz:EWY (corr 0.93)"
-      ]
-    },
-    {
-      "symbol": "xyz:MU",
-      "side": "long",
-      "score": 0.367,
-      "moves_with": [
-        "xyz:EWY (corr 0.91)"
-      ]
-    },
-    {
-      "symbol": "xyz:AMZN",
-      "side": "long",
-      "score": 0.128,
-      "moves_with": [
-        "xyz:EWY (corr 0.75)",
-        "xyz:ANT (corr 0.76)"
-      ]
-    },
-    {
-      "symbol": "xyz:TSM",
-      "side": "long",
-      "score": -0.224,
-      "moves_with": [
-        "xyz:EWY (corr 0.81)"
-      ]
-    },
-    {
-      "symbol": "xyz:SNDK",
-      "side": "long",
-      "score": -0.243,
-      "moves_with": [
-        "xyz:EWY (corr 0.87)"
-      ]
-    },
-    {
-      "symbol": "xyz:DRAM",
-      "side": "long",
-      "score": -0.411,
-      "moves_with": [
-        "xyz:EWY (corr 0.95)"
-      ]
-    },
-    {
-      "symbol": "xyz:SKHY",
-      "side": "long",
-      "score": -0.543,
-      "moves_with": [
-        "xyz:EWY (corr 0.92)"
-      ]
-    },
-    {
-      "symbol": "xyz:INTC",
-      "side": "long",
-      "score": -0.549,
-      "moves_with": [
-        "xyz:EWY (corr 0.89)"
-      ]
-    },
-    {
-      "symbol": "xyz:NBIS",
-      "side": "long",
-      "score": -0.614,
-      "moves_with": [
-        "xyz:EWY (corr 0.82)"
-      ]
-    },
-    {
-      "symbol": "xyz:SOXL",
-      "side": "long",
-      "score": -3.089,
-      "moves_with": [
-        "xyz:EWY (corr 0.91)"
-      ]
-    },
-    {
       "symbol": "xyz:SP500",
       "side": "long",
-      "score": 1.056,
+      "score": 1.054,
       "moves_with": [
-        "xyz:EWY (corr 0.87)"
+        "xyz:AAPL (corr 0.81)"
+      ]
+    },
+    {
+      "symbol": "UNI",
+      "side": "short",
+      "score": 0.56,
+      "moves_with": [
+        "AAVE (corr 0.86)"
       ]
     },
     {
@@ -190,7 +93,7 @@
       "side": "long",
       "score": 0.536,
       "moves_with": [
-        "xyz:EWY (corr 0.71)"
+        "xyz:AAPL (corr 0.73)"
       ]
     }
   ],
