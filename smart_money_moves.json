@@ -1,5 +1,55 @@
 [
   {
+    "trader": "0x06a745f3",
+    "symbol": "ZEC",
+    "action": "added to",
+    "side": "short",
+    "notional": 9429227,
+    "pct_of_account": 413.8,
+    "trader_month_pnl": 4755980,
+    "at": "2026-11-29T18:08:51+01:00"
+  },
+  {
+    "trader": "0xceec4858",
+    "symbol": "BTC",
+    "action": "added to",
+    "side": "short",
+    "notional": 900855,
+    "pct_of_account": 40.5,
+    "trader_month_pnl": 5285457,
+    "at": "2026-11-29T18:08:51+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "BTC",
+    "action": "flipped to",
+    "side": "short",
+    "notional": 884466,
+    "pct_of_account": 1.2,
+    "trader_month_pnl": 13035583,
+    "at": "2026-11-29T18:08:51+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:NVDA",
+    "action": "added to",
+    "side": "long",
+    "notional": 162582,
+    "pct_of_account": 0.4,
+    "trader_month_pnl": 33066400,
+    "at": "2026-11-29T18:08:51+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:MU",
+    "action": "added to",
+    "side": "long",
+    "notional": 112625,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 13035583,
+    "at": "2026-11-29T18:08:51+01:00"
+  },
+  {
     "trader": "BobbyBigSize",
     "symbol": "BTC",
     "action": "added to",
@@ -2947,56 +2997,6 @@
     "notional": 27677,
     "pct_of_account": 0.0,
     "trader_month_pnl": 11653444,
-    "at": "2026-11-27T17:08:59+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:USAR",
-    "action": "added to",
-    "side": "short",
-    "notional": 11335,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 30374643,
-    "at": "2026-11-27T17:08:59+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:SNDK",
-    "action": "added to",
-    "side": "short",
-    "notional": 10061,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 30374643,
-    "at": "2026-11-27T17:08:59+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:CRWV",
-    "action": "cut",
-    "side": "short",
-    "notional": 5570,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 30374643,
-    "at": "2026-11-27T17:08:59+01:00"
-  },
-  {
-    "trader": "0x024294c5",
-    "symbol": "xyz:SKHX",
-    "action": "cut",
-    "side": "long",
-    "notional": 5169,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 19023798,
-    "at": "2026-11-27T17:08:59+01:00"
-  },
-  {
-    "trader": "x.com/SilkBtc",
-    "symbol": "XMR",
-    "action": "flipped to",
-    "side": "long",
-    "notional": 4219,
-    "pct_of_account": 7.2,
-    "trader_month_pnl": 5069129,
     "at": "2026-11-27T17:08:59+01:00"
   }
 ]
