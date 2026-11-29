@@ -1,5 +1,55 @@
 [
   {
+    "trader": "0x024294c5",
+    "symbol": "xyz:XYZ100",
+    "action": "opened",
+    "side": "long",
+    "notional": 2911442,
+    "pct_of_account": 18.9,
+    "trader_month_pnl": 22900152,
+    "at": "2026-11-29T19:08:25+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "BTC",
+    "action": "added to",
+    "side": "short",
+    "notional": 1248901,
+    "pct_of_account": 1.6,
+    "trader_month_pnl": 13035583,
+    "at": "2026-11-29T19:08:25+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:AMZN",
+    "action": "added to",
+    "side": "short",
+    "notional": 460269,
+    "pct_of_account": 0.6,
+    "trader_month_pnl": 13035583,
+    "at": "2026-11-29T19:08:25+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:MU",
+    "action": "added to",
+    "side": "long",
+    "notional": 226305,
+    "pct_of_account": 0.3,
+    "trader_month_pnl": 13035583,
+    "at": "2026-11-29T19:08:25+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:CRWV",
+    "action": "added to",
+    "side": "long",
+    "notional": 11686,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 13035583,
+    "at": "2026-11-29T19:08:25+01:00"
+  },
+  {
     "trader": "0x06a745f3",
     "symbol": "ZEC",
     "action": "added to",
@@ -2946,56 +2996,6 @@
     "side": "short",
     "notional": 117859,
     "pct_of_account": 0.2,
-    "trader_month_pnl": 11653444,
-    "at": "2026-11-27T17:08:59+01:00"
-  },
-  {
-    "trader": "0xfe7ce058",
-    "symbol": "xyz:TQQQ",
-    "action": "added to",
-    "side": "short",
-    "notional": 115302,
-    "pct_of_account": 0.5,
-    "trader_month_pnl": 17041553,
-    "at": "2026-11-27T17:08:59+01:00"
-  },
-  {
-    "trader": "0xfe7ce058",
-    "symbol": "xyz:KIOXIA",
-    "action": "added to",
-    "side": "short",
-    "notional": 67618,
-    "pct_of_account": 0.3,
-    "trader_month_pnl": 17041553,
-    "at": "2026-11-27T17:08:59+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:COIN",
-    "action": "cut",
-    "side": "short",
-    "notional": 42141,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 30374643,
-    "at": "2026-11-27T17:08:59+01:00"
-  },
-  {
-    "trader": "x.com/SilkBtc",
-    "symbol": "xyz:NBIS",
-    "action": "added to",
-    "side": "short",
-    "notional": 34369,
-    "pct_of_account": 58.6,
-    "trader_month_pnl": 5069129,
-    "at": "2026-11-27T17:08:59+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:BB",
-    "action": "flipped to",
-    "side": "short",
-    "notional": 27677,
-    "pct_of_account": 0.0,
     "trader_month_pnl": 11653444,
     "at": "2026-11-27T17:08:59+01:00"
   }
