@@ -1,208 +1,201 @@
 {
-  "at": "2026-11-30T23:09:12+01:00",
-  "markets_scanned": 66,
+  "at": "2026-12-01T00:08:51+01:00",
+  "markets_scanned": 70,
   "smart_money_snapshot": true,
   "candidates": [
     {
-      "symbol": "xyz:BE",
+      "symbol": "ZEC",
       "side": "long",
-      "score": 2.601,
-      "price": 207.76,
-      "atr": 5.137569331006268,
-      "atr_pct": 2.473,
-      "stop": 197.48486133798747,
-      "breakout_level": 194.65,
-      "trend_atr": 1.27,
-      "breakout_atr": 2.55,
-      "funding_hourly_pct": 0.00063,
-      "volume_24h": 22066179,
-      "smart_money_view": "mixed",
-      "smart_money": "1L/2S top traders, net $-0.4M"
-    },
-    {
-      "symbol": "xyz:IBM",
-      "side": "short",
-      "score": 1.061,
-      "price": 245.205,
-      "atr": 0.9836196106546365,
-      "atr_pct": 0.401,
-      "stop": 247.1722392213093,
-      "breakout_level": 245.39,
-      "trend_atr": 0.72,
-      "breakout_atr": 0.2,
-      "funding_hourly_pct": 0.00063,
-      "volume_24h": 1631995,
-      "smart_money_view": "agrees",
-      "smart_money": "1L/3S top traders, net $-1.2M"
-    },
-    {
-      "symbol": "AAVE",
-      "side": "long",
-      "score": -0.76,
-      "price": 94.3685,
-      "atr": 1.1548080032479509,
-      "atr_pct": 1.227,
-      "stop": 92.0588839935041,
-      "breakout_level": 93.796,
-      "trend_atr": 0.04,
-      "breakout_atr": 0.28,
+      "score": 0.621,
+      "price": 827.585,
+      "atr": 20.703354285527634,
+      "atr_pct": 2.513,
+      "stop": 786.1782914289448,
+      "breakout_level": 796.9,
+      "trend_atr": 0.77,
+      "breakout_atr": 1.3,
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 6903755,
+      "volume_24h": 415655973,
       "smart_money_view": "opposes",
-      "smart_money": "0L/6S top traders, net $-4.5M"
+      "smart_money": "2L/15S top traders, net $-45.1M"
+    },
+    {
+      "symbol": "USELESS",
+      "side": "long",
+      "score": -0.339,
+      "price": 0.083282,
+      "atr": 0.0020409246461032533,
+      "atr_pct": 2.496,
+      "stop": 0.07920015070779349,
+      "breakout_level": 0.081609,
+      "trend_atr": 1.3,
+      "breakout_atr": 0.07,
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 2230377,
+      "smart_money_view": "opposes",
+      "smart_money": "1L/3S top traders, net $-0.3M"
+    },
+    {
+      "symbol": "DOGE",
+      "side": "long",
+      "score": -0.352,
+      "price": 0.059182,
+      "atr": 0.0006477327319328534,
+      "atr_pct": 1.099,
+      "stop": 0.05788653453613429,
+      "breakout_level": 0.058652,
+      "trend_atr": 0.54,
+      "breakout_atr": 0.44,
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 4246683,
+      "smart_money_view": "opposes",
+      "smart_money": "2L/7S top traders, net $-2.0M"
     }
   ],
   "smart_money_candidates": [
     {
       "symbol": "BTC",
       "side": "short",
-      "price": 59037.5,
+      "price": 59600.5,
       "score": 2.8,
-      "smart_money": "2L/18S top traders, net $-273.0M",
-      "atr_pct": 0.993,
-      "trend": "close 59,009.00 vs 50h EMA 59,449.05",
+      "smart_money": "1L/18S top traders, net $-281.6M",
+      "atr_pct": 0.996,
+      "trend": "close 59,323.00 vs 50h EMA 59,444.40",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 4276258642
+      "volume_24h": 4465466875
     },
     {
       "symbol": "xyz:ANT",
       "side": "long",
-      "price": 105.12,
+      "price": 104.515,
       "score": 1.8,
-      "smart_money": "8L/2S top traders, net $+41.1M",
-      "atr_pct": 2.195,
-      "trend": "close 104.99 vs 50h EMA 95.5413",
-      "funding_hourly_pct": -0.00589,
-      "volume_24h": 693805099
-    },
-    {
-      "symbol": "VVV",
-      "side": "short",
-      "price": 23.438,
-      "score": 1.583,
-      "smart_money": "1L/11S top traders, net $-4.8M",
-      "atr_pct": 2.508,
-      "trend": "close 23.3210 vs 50h EMA 25.0596",
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 16788710
-    },
-    {
-      "symbol": "xyz:SP500",
-      "side": "long",
-      "price": 7345.1,
-      "score": 1.4,
-      "smart_money": "4L/0S top traders, net $+19.8M",
-      "atr_pct": 0.307,
-      "trend": "close 7,346.20 vs 50h EMA 7,324.42",
-      "funding_hourly_pct": 0.00063,
-      "volume_24h": 364744078
+      "smart_money": "8L/2S top traders, net $+45.9M",
+      "atr_pct": 2.133,
+      "trend": "close 104.86 vs 50h EMA 95.9056",
+      "funding_hourly_pct": -0.00295,
+      "volume_24h": 702421866
     },
     {
       "symbol": "xyz:GOLD",
       "side": "short",
-      "price": 3629.75,
-      "score": 1.4,
-      "smart_money": "1L/4S top traders, net $-30.3M",
-      "atr_pct": 0.412,
-      "trend": "close 3,628.00 vs 50h EMA 3,652.30",
-      "funding_hourly_pct": 0.00112,
-      "volume_24h": 95337521
+      "price": 3635.65,
+      "score": 1.5,
+      "smart_money": "1L/5S top traders, net $-30.3M",
+      "atr_pct": 0.389,
+      "trend": "close 3,631.10 vs 50h EMA 3,651.49",
+      "funding_hourly_pct": 0.00063,
+      "volume_24h": 80934478
     },
     {
-      "symbol": "XPL",
+      "symbol": "VVV",
       "side": "short",
-      "price": 0.045426,
-      "score": 1.119,
-      "smart_money": "0L/8S top traders, net $-3.2M",
-      "atr_pct": 1.104,
-      "trend": "close 0.045171 vs 50h EMA 0.0456268",
+      "price": 23.7305,
+      "score": 1.499,
+      "smart_money": "1L/11S top traders, net $-4.0M",
+      "atr_pct": 2.479,
+      "trend": "close 23.5970 vs 50h EMA 24.9998",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 1889964
+      "volume_24h": 17071895
+    },
+    {
+      "symbol": "xyz:SP500",
+      "side": "long",
+      "price": 7363.95,
+      "score": 1.4,
+      "smart_money": "4L/0S top traders, net $+19.5M",
+      "atr_pct": 0.296,
+      "trend": "close 7,340.80 vs 50h EMA 7,325.03",
+      "funding_hourly_pct": 0.00063,
+      "volume_24h": 358604713
     },
     {
       "symbol": "MON",
       "side": "short",
-      "price": 0.008973,
-      "score": 0.944,
-      "smart_money": "0L/7S top traders, net $-2.4M",
-      "atr_pct": 2.111,
-      "trend": "close 0.00898 vs 50h EMA 0.00928074",
+      "price": 0.008971,
+      "score": 1.059,
+      "smart_money": "0L/8S top traders, net $-2.6M",
+      "atr_pct": 2.125,
+      "trend": "close 0.008919 vs 50h EMA 0.00926441",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 2113951
+      "volume_24h": 2119275
     },
     {
       "symbol": "XMR",
       "side": "short",
-      "price": 390.345,
-      "score": 0.918,
-      "smart_money": "2L/7S top traders, net $-2.2M",
-      "atr_pct": 2.323,
-      "trend": "close 388.82 vs 50h EMA 404.21",
+      "price": 392.92,
+      "score": 0.927,
+      "smart_money": "1L/7S top traders, net $-2.3M",
+      "atr_pct": 2.245,
+      "trend": "close 393.15 vs 50h EMA 403.81",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 64201594
+      "volume_24h": 64696296
     },
     {
-      "symbol": "LTC",
+      "symbol": "xyz:BABA",
       "side": "short",
-      "price": 43.532,
-      "score": 0.674,
-      "smart_money": "0L/5S top traders, net $-1.7M",
-      "atr_pct": 1.059,
-      "trend": "close 43.4600 vs 50h EMA 43.4724",
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 1593618
+      "price": 88.285,
+      "score": 0.597,
+      "smart_money": "1L/4S top traders, net $-2.0M",
+      "atr_pct": 0.591,
+      "trend": "close 88.2060 vs 50h EMA 89.4834",
+      "funding_hourly_pct": 0.00164,
+      "volume_24h": 2780815
     },
     {
-      "symbol": "ONDO",
+      "symbol": "xyz:IBM",
       "side": "short",
-      "price": 0.27649,
-      "score": 0.642,
-      "smart_money": "1L/6S top traders, net $-0.4M",
-      "atr_pct": 1.258,
-      "trend": "close 0.27635 vs 50h EMA 0.277389",
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 2428810
+      "price": 245.69,
+      "score": 0.423,
+      "smart_money": "1L/3S top traders, net $-1.2M",
+      "atr_pct": 0.398,
+      "trend": "close 245.40 vs 50h EMA 247.91",
+      "funding_hourly_pct": 0.00873,
+      "volume_24h": 1694211
+    },
+    {
+      "symbol": "xyz:EWY",
+      "side": "long",
+      "price": 146.745,
+      "score": 0.347,
+      "smart_money": "3L/0S top traders, net $+0.5M",
+      "atr_pct": 0.744,
+      "trend": "close 144.98 vs 50h EMA 140.91",
+      "funding_hourly_pct": 0.00269,
+      "volume_24h": 43283910
     }
   ],
   "skipped_as_correlated": [
     {
-      "symbol": "ETH",
-      "side": "short",
-      "score": 2.7,
+      "symbol": "NEAR",
+      "side": "long",
+      "score": -0.093,
       "moves_with": [
-        "BTC (corr 0.95)"
+        "ZEC (corr 0.76)"
+      ]
+    },
+    {
+      "symbol": "AAVE",
+      "side": "long",
+      "score": -0.569,
+      "moves_with": [
+        "DOGE (corr 0.87)"
+      ]
+    },
+    {
+      "symbol": "FARTCOIN",
+      "side": "long",
+      "score": -0.701,
+      "moves_with": [
+        "USELESS (corr 0.71)",
+        "DOGE (corr 0.82)"
       ]
     },
     {
       "symbol": "xyz:CBRS",
       "side": "long",
-      "score": 0.883,
+      "score": 0.697,
       "moves_with": [
         "xyz:ANT (corr 0.76)"
-      ]
-    },
-    {
-      "symbol": "SUI",
-      "side": "long",
-      "score": 0.762,
-      "moves_with": [
-        "AAVE (corr 0.87)"
-      ]
-    },
-    {
-      "symbol": "STRK",
-      "side": "short",
-      "score": 0.704,
-      "moves_with": [
-        "BTC (corr 0.72)"
-      ]
-    },
-    {
-      "symbol": "xyz:COIN",
-      "side": "short",
-      "score": 0.386,
-      "moves_with": [
-        "BTC (corr 0.79)"
       ]
     }
   ],

@@ -1,5 +1,65 @@
 [
   {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:XYZ100",
+    "action": "added to",
+    "side": "long",
+    "notional": 809712,
+    "pct_of_account": 2.2,
+    "trader_month_pnl": 23507456,
+    "at": "2026-12-01T00:08:17+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:SILVER",
+    "action": "added to",
+    "side": "short",
+    "notional": 335102,
+    "pct_of_account": 0.9,
+    "trader_month_pnl": 23507456,
+    "at": "2026-12-01T00:08:17+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:COIN",
+    "action": "added to",
+    "side": "short",
+    "notional": 51989,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 23507456,
+    "at": "2026-12-01T00:08:17+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "HYPE",
+    "action": "cut",
+    "side": "long",
+    "notional": 14275,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 23507456,
+    "at": "2026-12-01T00:08:17+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:AMZN",
+    "action": "added to",
+    "side": "long",
+    "notional": 10452,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 23507456,
+    "at": "2026-12-01T00:08:17+01:00"
+  },
+  {
+    "trader": "0x8cc94dc8",
+    "symbol": "APE",
+    "action": "cut",
+    "side": "long",
+    "notional": 54,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 4500341,
+    "at": "2026-12-01T00:08:17+01:00"
+  },
+  {
     "trader": "0x06a745f3",
     "symbol": "BTC",
     "action": "closed",
@@ -2937,66 +2997,6 @@
     "notional": 641511,
     "pct_of_account": 1.7,
     "trader_month_pnl": 26051172,
-    "at": "2026-11-30T06:08:14+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "xyz:NVDA",
-    "action": "added to",
-    "side": "short",
-    "notional": 502314,
-    "pct_of_account": 4.7,
-    "trader_month_pnl": 33536738,
-    "at": "2026-11-30T06:08:14+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:TSLA",
-    "action": "added to",
-    "side": "short",
-    "notional": 131189,
-    "pct_of_account": 0.4,
-    "trader_month_pnl": 26051172,
-    "at": "2026-11-30T06:08:14+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:MU",
-    "action": "cut",
-    "side": "long",
-    "notional": 128700,
-    "pct_of_account": 0.2,
-    "trader_month_pnl": 8737422,
-    "at": "2026-11-30T06:08:14+01:00"
-  },
-  {
-    "trader": "0xfe7ce058",
-    "symbol": "xyz:SKHY",
-    "action": "opened",
-    "side": "short",
-    "notional": 87427,
-    "pct_of_account": 0.5,
-    "trader_month_pnl": 16008786,
-    "at": "2026-11-30T06:08:14+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:ZHIPU",
-    "action": "added to",
-    "side": "long",
-    "notional": 44866,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 26051172,
-    "at": "2026-11-30T06:08:14+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:UNITREE",
-    "action": "added to",
-    "side": "long",
-    "notional": 39070,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 8737422,
     "at": "2026-11-30T06:08:14+01:00"
   }
 ]
