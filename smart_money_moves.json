@@ -1,5 +1,35 @@
 [
   {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:SOXL",
+    "action": "added to",
+    "side": "short",
+    "notional": 37119,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 37751183,
+    "at": "2026-12-06T10:08:53+01:00"
+  },
+  {
+    "trader": "0xd4c1f7e8",
+    "symbol": "LTC",
+    "action": "added to",
+    "side": "short",
+    "notional": 6271,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 7229441,
+    "at": "2026-12-06T10:08:53+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "MEME",
+    "action": "flipped to",
+    "side": "long",
+    "notional": 33,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 48252488,
+    "at": "2026-12-06T10:08:53+01:00"
+  },
+  {
     "trader": "0xd4c1f7e8",
     "symbol": "XRP",
     "action": "flipped to",
@@ -2968,35 +2998,5 @@
     "pct_of_account": 0.1,
     "trader_month_pnl": 8313254,
     "at": "2026-12-05T07:08:52+01:00"
-  },
-  {
-    "trader": "0x519c721d",
-    "symbol": "BTC",
-    "action": "opened",
-    "side": "short",
-    "notional": 830,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 5015398,
-    "at": "2026-12-05T07:08:52+01:00"
-  },
-  {
-    "trader": "0xd4c1f7e8",
-    "symbol": "ZEC",
-    "action": "cut",
-    "side": "short",
-    "notional": 464295,
-    "pct_of_account": 7.8,
-    "trader_month_pnl": 8313254,
-    "at": "2026-12-05T06:08:38+01:00"
-  },
-  {
-    "trader": "0xd4c1f7e8",
-    "symbol": "UNI",
-    "action": "added to",
-    "side": "short",
-    "notional": 73072,
-    "pct_of_account": 1.2,
-    "trader_month_pnl": 8313254,
-    "at": "2026-12-05T06:08:38+01:00"
   }
 ]
