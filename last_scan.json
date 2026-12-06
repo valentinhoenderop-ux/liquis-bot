@@ -1,52 +1,58 @@
 {
-  "at": "2026-12-06T05:08:53+01:00",
-  "markets_scanned": 52,
+  "at": "2026-12-06T06:09:03+01:00",
+  "markets_scanned": 53,
   "smart_money_snapshot": true,
-  "candidates": [],
+  "candidates": [
+    {
+      "symbol": "XPL",
+      "side": "short",
+      "score": 2.01,
+      "price": 0.024079,
+      "atr": 0.0013229870621389494,
+      "atr_pct": 5.555,
+      "stop": 0.0267249741242779,
+      "breakout_level": 0.02383,
+      "trend_atr": 4.27,
+      "breakout_atr": 0.01,
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 12291891,
+      "smart_money_view": "agrees",
+      "smart_money": "0L/8S top traders, net $-1.6M"
+    }
+  ],
   "smart_money_candidates": [
     {
       "symbol": "ETH",
       "side": "short",
-      "price": 1393.65,
+      "price": 1388.05,
       "score": 3.3,
-      "smart_money": "1L/23S top traders, net $-194.5M",
-      "atr_pct": 2.6,
-      "trend": "close 1,391.50 vs 50h EMA 1,423.20",
-      "funding_hourly_pct": 0.00121,
-      "volume_24h": 1975857979
+      "smart_money": "1L/23S top traders, net $-192.2M",
+      "atr_pct": 2.487,
+      "trend": "close 1,391.10 vs 50h EMA 1,421.83",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 1963063683
     },
     {
       "symbol": "ZEC",
       "side": "short",
-      "price": 827.24,
+      "price": 814.595,
       "score": 2.4,
-      "smart_money": "4L/14S top traders, net $-21.4M",
-      "atr_pct": 4.254,
-      "trend": "close 825.70 vs 50h EMA 841.60",
+      "smart_money": "4L/14S top traders, net $-21.1M",
+      "atr_pct": 4.15,
+      "trend": "close 817.73 vs 50h EMA 840.61",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 518032680
+      "volume_24h": 499020886
     },
     {
-      "symbol": "XPL",
+      "symbol": "xyz:MU",
       "side": "short",
-      "price": 0.0241,
-      "score": 0.962,
-      "smart_money": "0L/8S top traders, net $-1.6M",
-      "atr_pct": 5.676,
-      "trend": "close 0.024182 vs 50h EMA 0.0321895",
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 13024455
-    },
-    {
-      "symbol": "xyz:ORCL",
-      "side": "short",
-      "price": 96.976,
-      "score": 0.616,
-      "smart_money": "0L/3S top traders, net $-3.2M",
-      "atr_pct": 0.642,
-      "trend": "close 96.9240 vs 50h EMA 98.7549",
-      "funding_hourly_pct": 0.00423,
-      "volume_24h": 1718279
+      "price": 725.925,
+      "score": 1.413,
+      "smart_money": "2L/8S top traders, net $-6.1M",
+      "atr_pct": 0.948,
+      "trend": "close 727.04 vs 50h EMA 727.22",
+      "funding_hourly_pct": -0.01,
+      "volume_24h": 27571604
     }
   ],
   "skipped_as_correlated": [
@@ -69,7 +75,7 @@
     {
       "symbol": "NEAR",
       "side": "short",
-      "score": 1.868,
+      "score": 1.872,
       "moves_with": [
         "ETH (corr 0.77)",
         "ZEC (corr 0.73)"
@@ -78,7 +84,7 @@
     {
       "symbol": "XRP",
       "side": "short",
-      "score": 1.533,
+      "score": 1.531,
       "moves_with": [
         "ETH (corr 0.82)"
       ]
@@ -94,27 +100,28 @@
     {
       "symbol": "DOGE",
       "side": "short",
-      "score": 1.016,
+      "score": 1.015,
       "moves_with": [
+        "XPL (corr 0.79)",
         "ETH (corr 0.87)"
       ]
     },
     {
       "symbol": "AAVE",
       "side": "short",
-      "score": 0.914,
+      "score": 0.913,
       "moves_with": [
-        "ETH (corr 0.91)",
-        "XPL (corr 0.75)"
+        "XPL (corr 0.75)",
+        "ETH (corr 0.91)"
       ]
     },
     {
       "symbol": "WLD",
       "side": "short",
-      "score": 0.879,
+      "score": 0.878,
       "moves_with": [
-        "ETH (corr 0.86)",
-        "XPL (corr 0.75)"
+        "XPL (corr 0.75)",
+        "ETH (corr 0.86)"
       ]
     },
     {
@@ -122,8 +129,8 @@
       "side": "short",
       "score": 0.742,
       "moves_with": [
-        "ETH (corr 0.79)",
-        "XPL (corr 0.72)"
+        "XPL (corr 0.73)",
+        "ETH (corr 0.79)"
       ]
     },
     {
@@ -131,23 +138,31 @@
       "side": "short",
       "score": 0.731,
       "moves_with": [
-        "ETH (corr 0.84)",
-        "XPL (corr 0.78)"
+        "XPL (corr 0.78)",
+        "ETH (corr 0.84)"
       ]
     },
     {
       "symbol": "UNI",
       "side": "short",
-      "score": 0.636,
+      "score": 0.637,
       "moves_with": [
-        "ETH (corr 0.88)",
-        "XPL (corr 0.71)"
+        "XPL (corr 0.71)",
+        "ETH (corr 0.88)"
+      ]
+    },
+    {
+      "symbol": "xyz:ORCL",
+      "side": "short",
+      "score": 0.615,
+      "moves_with": [
+        "xyz:MU (corr 0.76)"
       ]
     },
     {
       "symbol": "xyz:MSTR",
       "side": "short",
-      "score": 0.387,
+      "score": 0.386,
       "moves_with": [
         "ETH (corr 0.81)"
       ]
@@ -157,7 +172,7 @@
       "side": "short",
       "score": 0.374,
       "moves_with": [
-        "ETH (corr 0.77)"
+        "ETH (corr 0.76)"
       ]
     },
     {
@@ -165,8 +180,8 @@
       "side": "short",
       "score": 0.359,
       "moves_with": [
-        "ETH (corr 0.82)",
-        "XPL (corr 0.74)"
+        "XPL (corr 0.75)",
+        "ETH (corr 0.81)"
       ]
     },
     {
@@ -174,7 +189,7 @@
       "side": "short",
       "score": 0.35,
       "moves_with": [
-        "xyz:ORCL (corr 0.75)"
+        "xyz:MU (corr 0.93)"
       ]
     }
   ],
