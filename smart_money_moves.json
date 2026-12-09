@@ -1,5 +1,35 @@
 [
   {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:HOOD",
+    "action": "added to",
+    "side": "short",
+    "notional": 17765,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 28542489,
+    "at": "2026-12-09T07:08:10+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:KIOXIA",
+    "action": "cut",
+    "side": "short",
+    "notional": 2284,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 9720006,
+    "at": "2026-12-09T07:08:10+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "POLYX",
+    "action": "cut",
+    "side": "short",
+    "notional": 11,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 41582901,
+    "at": "2026-12-09T07:08:10+01:00"
+  },
+  {
     "trader": "0x77375a8c",
     "symbol": "NEAR",
     "action": "closed",
@@ -2968,35 +2998,5 @@
     "pct_of_account": 0.0,
     "trader_month_pnl": 44554515,
     "at": "2026-12-08T11:08:23+01:00"
-  },
-  {
-    "trader": "0xfe7ce058",
-    "symbol": "xyz:SOXL",
-    "action": "added to",
-    "side": "short",
-    "notional": 788433,
-    "pct_of_account": 3.1,
-    "trader_month_pnl": 10209710,
-    "at": "2026-12-08T10:08:23+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:DRAM",
-    "action": "added to",
-    "side": "short",
-    "notional": 762558,
-    "pct_of_account": 0.9,
-    "trader_month_pnl": 10511319,
-    "at": "2026-12-08T10:08:23+01:00"
-  },
-  {
-    "trader": "0x469e9a7f",
-    "symbol": "xyz:META",
-    "action": "added to",
-    "side": "long",
-    "notional": 746624,
-    "pct_of_account": 10.5,
-    "trader_month_pnl": 6466177,
-    "at": "2026-12-08T10:08:23+01:00"
   }
 ]
