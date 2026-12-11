@@ -1,5 +1,35 @@
 [
   {
+    "trader": "0xfc667adb",
+    "symbol": "BTC",
+    "action": "cut",
+    "side": "long",
+    "notional": 142596,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 10866991,
+    "at": "2026-12-12T00:08:24+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:MSFT",
+    "action": "added to",
+    "side": "short",
+    "notional": 20523,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 26904105,
+    "at": "2026-12-12T00:08:24+01:00"
+  },
+  {
+    "trader": "0x9aa58935",
+    "symbol": "BTC",
+    "action": "flipped to",
+    "side": "short",
+    "notional": 17352,
+    "pct_of_account": 1.3,
+    "trader_month_pnl": 3807543,
+    "at": "2026-12-12T00:08:24+01:00"
+  },
+  {
     "trader": "0x325edd95",
     "symbol": "HYPE",
     "action": "closed",
@@ -2967,36 +2997,6 @@
     "notional": 187301,
     "pct_of_account": 0.7,
     "trader_month_pnl": 27937328,
-    "at": "2026-12-11T05:08:24+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "WLFI",
-    "action": "added to",
-    "side": "long",
-    "notional": 152737,
-    "pct_of_account": 1.4,
-    "trader_month_pnl": 36964260,
-    "at": "2026-12-11T05:08:24+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "ETH",
-    "action": "cut",
-    "side": "long",
-    "notional": 98373,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 9050079,
-    "at": "2026-12-11T05:08:24+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "ONDO",
-    "action": "added to",
-    "side": "long",
-    "notional": 94342,
-    "pct_of_account": 0.8,
-    "trader_month_pnl": 36964260,
     "at": "2026-12-11T05:08:24+01:00"
   }
 ]
