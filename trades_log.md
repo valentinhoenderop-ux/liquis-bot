@@ -55,3 +55,7 @@
 - 2026-11-17 **partial sale** Rockwell Automation, Inc. Common Stock (ROK, ST), $50,001 - $100,000
 - 2026-11-17 **partial sale** Rockwell Automation, Inc. Common Stock (ROK, ST), $50,001 - $100,000
 - 2026-11-16 **partial sale** Rockwell Automation, Inc. Common Stock (ROK, ST), $100,001 - $250,000
+
+## Jake Auchincloss: filing 20036867, filed 2026-12-10 (found 2026-12-11 23:08)
+[PDF](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf)
+- 2026-11-17 **partial sale** State Street Corporation Common Stock (STT, ST), $50,001 - $100,000
