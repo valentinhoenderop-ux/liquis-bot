@@ -1,6 +1,26 @@
 [
   {
     "trader": "0x024294c5",
+    "symbol": "xyz:ORCL",
+    "action": "added to",
+    "side": "short",
+    "notional": 44491,
+    "pct_of_account": 0.3,
+    "trader_month_pnl": 6128987,
+    "at": "2026-12-12T19:08:26+01:00"
+  },
+  {
+    "trader": "0x024294c5",
+    "symbol": "xyz:SPCX",
+    "action": "flipped to",
+    "side": "long",
+    "notional": 6374,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 6128987,
+    "at": "2026-12-12T19:08:26+01:00"
+  },
+  {
+    "trader": "0x024294c5",
     "symbol": "xyz:XYZ100",
     "action": "added to",
     "side": "long",
@@ -2976,26 +2996,6 @@
     "side": "long",
     "notional": 65725,
     "pct_of_account": 0.2,
-    "trader_month_pnl": 26904105,
-    "at": "2026-12-11T10:08:28+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:TSM",
-    "action": "cut",
-    "side": "long",
-    "notional": 45481,
-    "pct_of_account": 0.2,
-    "trader_month_pnl": 26904105,
-    "at": "2026-12-11T10:08:28+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:XLE",
-    "action": "cut",
-    "side": "long",
-    "notional": 22850,
-    "pct_of_account": 0.1,
     "trader_month_pnl": 26904105,
     "at": "2026-12-11T10:08:28+01:00"
   }
