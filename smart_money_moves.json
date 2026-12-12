@@ -1,5 +1,65 @@
 [
   {
+    "trader": "0xfe7ce058",
+    "symbol": "BTC",
+    "action": "added to",
+    "side": "short",
+    "notional": 102192,
+    "pct_of_account": 0.4,
+    "trader_month_pnl": 12591737,
+    "at": "2026-12-12T07:08:23+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:KORU",
+    "action": "added to",
+    "side": "long",
+    "notional": 67054,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 10339843,
+    "at": "2026-12-12T07:08:23+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "ENA",
+    "action": "added to",
+    "side": "short",
+    "notional": 40665,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 26157577,
+    "at": "2026-12-12T07:08:23+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "AAVE",
+    "action": "cut",
+    "side": "short",
+    "notional": 38671,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 26157577,
+    "at": "2026-12-12T07:08:23+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:DKNG",
+    "action": "flipped to",
+    "side": "short",
+    "notional": 2689,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 26157577,
+    "at": "2026-12-12T07:08:23+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "UMA",
+    "action": "added to",
+    "side": "long",
+    "notional": 543,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 37492554,
+    "at": "2026-12-12T07:08:23+01:00"
+  },
+  {
     "trader": "0xfc27136e",
     "symbol": "LTC",
     "action": "cut",
@@ -2938,65 +2998,5 @@
     "pct_of_account": 0.0,
     "trader_month_pnl": 37073655,
     "at": "2026-12-11T08:08:33+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "POLYX",
-    "action": "added to",
-    "side": "long",
-    "notional": 424,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 37073655,
-    "at": "2026-12-11T08:08:33+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "TIA",
-    "action": "added to",
-    "side": "short",
-    "notional": 234,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 37073655,
-    "at": "2026-12-11T08:08:33+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "NEO",
-    "action": "added to",
-    "side": "short",
-    "notional": 149,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 37073655,
-    "at": "2026-12-11T08:08:33+01:00"
-  },
-  {
-    "trader": "0x469e9a7f",
-    "symbol": "xyz:XYZ100",
-    "action": "opened",
-    "side": "short",
-    "notional": 12888500,
-    "pct_of_account": 180.8,
-    "trader_month_pnl": 6072240,
-    "at": "2026-12-11T07:08:33+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:EWY",
-    "action": "added to",
-    "side": "short",
-    "notional": 1124072,
-    "pct_of_account": 1.5,
-    "trader_month_pnl": 10866991,
-    "at": "2026-12-11T07:08:33+01:00"
-  },
-  {
-    "trader": "0xfe7ce058",
-    "symbol": "xyz:AMD",
-    "action": "added to",
-    "side": "short",
-    "notional": 264496,
-    "pct_of_account": 0.9,
-    "trader_month_pnl": 11103126,
-    "at": "2026-12-11T07:08:33+01:00"
   }
 ]
