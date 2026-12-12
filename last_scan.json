@@ -1,152 +1,116 @@
 {
-  "at": "2026-12-12T03:08:34+01:00",
+  "at": "2026-12-12T04:08:43+01:00",
   "markets_scanned": 48,
   "smart_money_snapshot": true,
-  "candidates": [
-    {
-      "symbol": "xyz:META",
-      "side": "long",
-      "score": 1.077,
-      "price": 689.875,
-      "atr": 5.551273037563239,
-      "atr_pct": 0.805,
-      "stop": 678.7724539248735,
-      "breakout_level": 689.77,
-      "trend_atr": 2.18,
-      "breakout_atr": 0.02,
-      "funding_hourly_pct": 0.00063,
-      "volume_24h": 48485504,
-      "smart_money_view": "mixed",
-      "smart_money": "2L/3S top traders, net $+0.3M"
-    }
-  ],
+  "candidates": [],
   "smart_money_candidates": [
     {
       "symbol": "HYPE",
       "side": "short",
-      "price": 59.5875,
+      "price": 59.3295,
       "score": 2.6,
-      "smart_money": "2L/16S top traders, net $-63.7M",
-      "atr_pct": 1.168,
-      "trend": "close 59.5970 vs 50h EMA 60.0023",
+      "smart_money": "2L/16S top traders, net $-63.4M",
+      "atr_pct": 1.131,
+      "trend": "close 59.4630 vs 50h EMA 59.9719",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 223307234
+      "volume_24h": 216091657
     },
     {
       "symbol": "ZEC",
       "side": "short",
-      "price": 722.565,
-      "score": 1.404,
-      "smart_money": "2L/10S top traders, net $-4.0M",
-      "atr_pct": 1.815,
-      "trend": "close 721.60 vs 50h EMA 736.15",
+      "price": 724.075,
+      "score": 1.388,
+      "smart_money": "2L/10S top traders, net $-3.9M",
+      "atr_pct": 1.765,
+      "trend": "close 725.28 vs 50h EMA 735.52",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 206149669
+      "volume_24h": 203924467
     },
     {
-      "symbol": "xyz:SKHY",
+      "symbol": "xyz:XYZ100",
       "side": "long",
-      "price": 129.045,
-      "score": 1.276,
-      "smart_money": "5L/1S top traders, net $+7.8M",
-      "atr_pct": 1.101,
-      "trend": "close 129.15 vs 50h EMA 127.07",
+      "price": 26337.5,
+      "score": 1.288,
+      "smart_money": "6L/2S top traders, net $+6.9M",
+      "atr_pct": 0.51,
+      "trend": "close 26,335.00 vs 50h EMA 26,244.55",
       "funding_hourly_pct": 0.00063,
-      "volume_24h": 56263099
+      "volume_24h": 579730245
     },
     {
       "symbol": "VVV",
       "side": "short",
-      "price": 22.4695,
-      "score": 1.087,
-      "smart_money": "1L/8S top traders, net $-2.9M",
-      "atr_pct": 2.065,
-      "trend": "close 22.2160 vs 50h EMA 22.8960",
+      "price": 22.1725,
+      "score": 1.084,
+      "smart_money": "1L/8S top traders, net $-2.8M",
+      "atr_pct": 2.031,
+      "trend": "close 22.2630 vs 50h EMA 22.8646",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 12821144
+      "volume_24h": 12171106
     },
     {
       "symbol": "AAVE",
       "side": "short",
-      "price": 88.105,
+      "price": 87.3265,
       "score": 1.059,
       "smart_money": "0L/5S top traders, net $-5.6M",
-      "atr_pct": 1.238,
-      "trend": "close 87.8860 vs 50h EMA 89.5619",
-      "funding_hourly_pct": -0.00597,
-      "volume_24h": 19328031
+      "atr_pct": 1.273,
+      "trend": "close 87.2600 vs 50h EMA 89.4715",
+      "funding_hourly_pct": -0.01058,
+      "volume_24h": 20808883
     },
     {
       "symbol": "MON",
       "side": "short",
-      "price": 0.006342,
-      "score": 0.782,
+      "price": 0.006269,
+      "score": 0.78,
       "smart_money": "0L/6S top traders, net $-1.8M",
-      "atr_pct": 2.312,
-      "trend": "close 0.006368 vs 50h EMA 0.0067614",
+      "atr_pct": 2.311,
+      "trend": "close 0.006285 vs 50h EMA 0.00674692",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 4296151
+      "volume_24h": 4257989
     },
     {
       "symbol": "xyz:NBIS",
       "side": "short",
-      "price": 85.101,
-      "score": 0.696,
+      "price": 85.19,
+      "score": 0.697,
       "smart_money": "1L/3S top traders, net $-4.0M",
-      "atr_pct": 1.981,
-      "trend": "close 85.0720 vs 50h EMA 89.4337",
-      "funding_hourly_pct": 0.00205,
-      "volume_24h": 31112131
-    },
-    {
-      "symbol": "ZRO",
-      "side": "short",
-      "price": 0.65093,
-      "score": 0.517,
-      "smart_money": "0L/4S top traders, net $-1.2M",
-      "atr_pct": 1.962,
-      "trend": "close 0.65458 vs 50h EMA 0.654788",
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 5234792
-    },
-    {
-      "symbol": "kPEPE",
-      "side": "short",
-      "price": 0.003592,
-      "score": 0.443,
-      "smart_money": "0L/4S top traders, net $-0.4M",
-      "atr_pct": 1.429,
-      "trend": "close 0.003582 vs 50h EMA 0.00360746",
-      "funding_hourly_pct": -0.00057,
-      "volume_24h": 7251467
-    },
-    {
-      "symbol": "STRK",
-      "side": "short",
-      "price": 0.04047,
-      "score": 0.343,
-      "smart_money": "0L/3S top traders, net $-0.4M",
-      "atr_pct": 2.769,
-      "trend": "close 0.04067 vs 50h EMA 0.0421258",
-      "funding_hourly_pct": -0.00461,
-      "volume_24h": 13265145
-    }
-  ],
-  "skipped_as_correlated": [
-    {
-      "symbol": "xyz:XYZ100",
-      "side": "long",
-      "score": 1.292,
-      "moves_with": [
-        "xyz:META (corr 0.77)"
-      ]
+      "atr_pct": 1.867,
+      "trend": "close 85.1620 vs 50h EMA 89.2727",
+      "funding_hourly_pct": -0.00306,
+      "volume_24h": 30435510
     },
     {
       "symbol": "WLD",
       "side": "short",
+      "price": 0.20191,
       "score": 0.664,
+      "smart_money": "1L/5S top traders, net $-1.6M",
+      "atr_pct": 1.176,
+      "trend": "close 0.20181 vs 50h EMA 0.20235",
+      "funding_hourly_pct": -0.00315,
+      "volume_24h": 2708560
+    },
+    {
+      "symbol": "STRK",
+      "side": "short",
+      "price": 0.04064,
+      "score": 0.343,
+      "smart_money": "0L/3S top traders, net $-0.4M",
+      "atr_pct": 2.685,
+      "trend": "close 0.04072 vs 50h EMA 0.0420634",
+      "funding_hourly_pct": -0.00648,
+      "volume_24h": 12766374
+    }
+  ],
+  "skipped_as_correlated": [
+    {
+      "symbol": "xyz:SKHY",
+      "side": "long",
+      "score": 1.275,
       "moves_with": [
-        "ZEC (corr 0.71)"
+        "xyz:XYZ100 (corr 0.86)"
       ]
     }
   ],
