@@ -1,6 +1,16 @@
 [
   {
     "trader": "0xfc27136e",
+    "symbol": "LTC",
+    "action": "cut",
+    "side": "long",
+    "notional": 22,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 26904105,
+    "at": "2026-12-12T05:08:25+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
     "symbol": "ENA",
     "action": "added to",
     "side": "short",
@@ -2987,16 +2997,6 @@
     "notional": 264496,
     "pct_of_account": 0.9,
     "trader_month_pnl": 11103126,
-    "at": "2026-12-11T07:08:33+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:ORCL",
-    "action": "added to",
-    "side": "long",
-    "notional": 259479,
-    "pct_of_account": 0.9,
-    "trader_month_pnl": 26904105,
     "at": "2026-12-11T07:08:33+01:00"
   }
 ]
