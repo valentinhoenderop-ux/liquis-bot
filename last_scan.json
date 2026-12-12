@@ -1,103 +1,81 @@
 {
-  "at": "2026-12-12T17:08:40+01:00",
-  "markets_scanned": 45,
+  "at": "2026-12-12T18:08:47+01:00",
+  "markets_scanned": 44,
   "smart_money_snapshot": true,
   "candidates": [],
   "smart_money_candidates": [
     {
+      "symbol": "HYPE",
+      "side": "short",
+      "price": 59.627,
+      "score": 2.6,
+      "smart_money": "2L/16S top traders, net $-32.5M",
+      "atr_pct": 0.913,
+      "trend": "close 59.6720 vs 50h EMA 59.9758",
+      "funding_hourly_pct": -0.00375,
+      "volume_24h": 117174580
+    },
+    {
       "symbol": "xyz:SKHY",
       "side": "long",
-      "price": 129.295,
+      "price": 129.375,
       "score": 1.6,
       "smart_money": "6L/1S top traders, net $+14.2M",
-      "atr_pct": 0.575,
-      "trend": "close 129.25 vs 50h EMA 127.96",
+      "atr_pct": 0.546,
+      "trend": "close 129.29 vs 50h EMA 128.01",
       "funding_hourly_pct": 0.00063,
-      "volume_24h": 17148697
+      "volume_24h": 12958259
     },
     {
       "symbol": "VVV",
       "side": "short",
-      "price": 22.169,
-      "score": 1.184,
-      "smart_money": "1L/9S top traders, net $-2.8M",
-      "atr_pct": 1.709,
-      "trend": "close 22.1510 vs 50h EMA 22.6326",
+      "price": 22.2895,
+      "score": 1.186,
+      "smart_money": "1L/9S top traders, net $-2.9M",
+      "atr_pct": 1.644,
+      "trend": "close 22.2650 vs 50h EMA 22.6201",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 6646206
+      "volume_24h": 6529439
     },
     {
       "symbol": "ZEC",
       "side": "short",
-      "price": 735.155,
-      "score": 1.12,
-      "smart_money": "3L/10S top traders, net $-1.2M",
-      "atr_pct": 1.382,
-      "trend": "close 734.78 vs 50h EMA 737.32",
-      "funding_hourly_pct": 0.0009,
-      "volume_24h": 138889567
-    },
-    {
-      "symbol": "AAVE",
-      "side": "short",
-      "price": 88.5915,
-      "score": 1.062,
-      "smart_money": "0L/5S top traders, net $-5.6M",
-      "atr_pct": 1.026,
-      "trend": "close 88.3550 vs 50h EMA 88.6534",
-      "funding_hourly_pct": -0.00441,
-      "volume_24h": 15883779
+      "price": 732.375,
+      "score": 1.099,
+      "smart_money": "3L/10S top traders, net $-1.0M",
+      "atr_pct": 1.364,
+      "trend": "close 732.07 vs 50h EMA 737.27",
+      "funding_hourly_pct": 0.00055,
+      "volume_24h": 133413686
     },
     {
       "symbol": "MON",
       "side": "short",
-      "price": 0.006251,
-      "score": 0.878,
+      "price": 0.006281,
+      "score": 0.879,
       "smart_money": "0L/7S top traders, net $-1.8M",
       "atr_pct": 1.641,
-      "trend": "close 0.006249 vs 50h EMA 0.00655703",
+      "trend": "close 0.006295 vs 50h EMA 0.00654599",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 3037205
-    },
-    {
-      "symbol": "WLD",
-      "side": "short",
-      "price": 0.20195,
-      "score": 0.765,
-      "smart_money": "1L/6S top traders, net $-1.6M",
-      "atr_pct": 0.81,
-      "trend": "close 0.20165 vs 50h EMA 0.202032",
-      "funding_hourly_pct": -0.00258,
-      "volume_24h": 3550185
-    },
-    {
-      "symbol": "ZRO",
-      "side": "short",
-      "price": 0.64697,
-      "score": 0.516,
-      "smart_money": "0L/4S top traders, net $-1.2M",
-      "atr_pct": 1.527,
-      "trend": "close 0.64142 vs 50h EMA 0.647978",
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 1255708
+      "volume_24h": 3057848
     },
     {
       "symbol": "STRK",
       "side": "short",
-      "price": 0.03843,
-      "score": 0.339,
+      "price": 0.03819,
+      "score": 0.338,
       "smart_money": "0L/3S top traders, net $-0.4M",
-      "atr_pct": 2.457,
-      "trend": "close 0.03794 vs 50h EMA 0.0407846",
-      "funding_hourly_pct": -0.007,
-      "volume_24h": 8339830
+      "atr_pct": 2.456,
+      "trend": "close 0.03804 vs 50h EMA 0.0406932",
+      "funding_hourly_pct": -0.00829,
+      "volume_24h": 6938841
     }
   ],
   "skipped_as_correlated": [
     {
       "symbol": "xyz:XYZ100",
       "side": "long",
-      "score": 1.403,
+      "score": 1.42,
       "moves_with": [
         "xyz:SKHY (corr 0.86)"
       ]
@@ -105,9 +83,9 @@
     {
       "symbol": "xyz:CBRS",
       "side": "long",
-      "score": 0.603,
+      "score": 0.604,
       "moves_with": [
-        "xyz:SKHY (corr 0.8)"
+        "xyz:SKHY (corr 0.81)"
       ]
     }
   ],
