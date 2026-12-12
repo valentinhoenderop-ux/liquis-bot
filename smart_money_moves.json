@@ -1,6 +1,36 @@
 [
   {
     "trader": "0x024294c5",
+    "symbol": "xyz:COST",
+    "action": "added to",
+    "side": "short",
+    "notional": 85439,
+    "pct_of_account": 0.6,
+    "trader_month_pnl": 6128987,
+    "at": "2026-12-12T21:08:30+01:00"
+  },
+  {
+    "trader": "0x024294c5",
+    "symbol": "BTC",
+    "action": "opened",
+    "side": "short",
+    "notional": 49953,
+    "pct_of_account": 0.4,
+    "trader_month_pnl": 6128987,
+    "at": "2026-12-12T21:08:30+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "DYM",
+    "action": "added to",
+    "side": "long",
+    "notional": 5949,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 37492554,
+    "at": "2026-12-12T21:08:30+01:00"
+  },
+  {
+    "trader": "0x024294c5",
     "symbol": "xyz:AMD",
     "action": "added to",
     "side": "short",
@@ -2967,36 +2997,6 @@
     "notional": 2064810,
     "pct_of_account": 2.7,
     "trader_month_pnl": 10866991,
-    "at": "2026-12-11T10:08:28+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "BTC",
-    "action": "added to",
-    "side": "long",
-    "notional": 1207231,
-    "pct_of_account": 1.6,
-    "trader_month_pnl": 10866991,
-    "at": "2026-12-11T10:08:28+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:XYZ100",
-    "action": "cut",
-    "side": "long",
-    "notional": 950102,
-    "pct_of_account": 1.2,
-    "trader_month_pnl": 10866991,
-    "at": "2026-12-11T10:08:28+01:00"
-  },
-  {
-    "trader": "BobbyBigSize",
-    "symbol": "ZEC",
-    "action": "cut",
-    "side": "short",
-    "notional": 277681,
-    "pct_of_account": 1.1,
-    "trader_month_pnl": 38163580,
     "at": "2026-12-11T10:08:28+01:00"
   }
 ]
