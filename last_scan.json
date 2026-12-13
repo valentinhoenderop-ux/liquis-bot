@@ -1,61 +1,86 @@
 {
-  "at": "2026-12-13T17:08:23+01:00",
-  "markets_scanned": 27,
+  "at": "2026-12-13T18:08:27+01:00",
+  "markets_scanned": 28,
   "smart_money_snapshot": true,
-  "candidates": [],
+  "candidates": [
+    {
+      "symbol": "ZRO",
+      "side": "short",
+      "score": 1.755,
+      "price": 0.63007,
+      "atr": 0.008845760086746424,
+      "atr_pct": 1.403,
+      "stop": 0.6477615201734929,
+      "breakout_level": 0.64087,
+      "trend_atr": 0.15,
+      "breakout_atr": 1.18,
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 1119135,
+      "smart_money_view": "agrees",
+      "smart_money": "0L/4S top traders, net $-1.1M"
+    }
+  ],
   "smart_money_candidates": [
     {
-      "symbol": "SOL",
+      "symbol": "BTC",
       "side": "short",
-      "price": 57.6235,
-      "score": 2.0,
-      "smart_money": "3L/10S top traders, net $-23.3M",
-      "atr_pct": 0.718,
-      "trend": "close 57.6700 vs 50h EMA 57.7780",
-      "funding_hourly_pct": -5e-05,
-      "volume_24h": 91661770
+      "price": 47607.5,
+      "score": 3.1,
+      "smart_money": "3L/21S top traders, net $-196.2M",
+      "atr_pct": 0.726,
+      "trend": "close 47,636.00 vs 50h EMA 47,751.78",
+      "funding_hourly_pct": -0.00238,
+      "volume_24h": 1987110160
     },
     {
       "symbol": "xyz:SKHY",
       "side": "long",
-      "price": 129.455,
+      "price": 129.555,
       "score": 1.6,
       "smart_money": "6L/0S top traders, net $+14.3M",
-      "atr_pct": 0.348,
-      "trend": "close 129.56 vs 50h EMA 128.94",
-      "funding_hourly_pct": -0.00492,
-      "volume_24h": 1911262
+      "atr_pct": 0.347,
+      "trend": "close 129.40 vs 50h EMA 128.97",
+      "funding_hourly_pct": 0.00191,
+      "volume_24h": 1827628
+    },
+    {
+      "symbol": "AAVE",
+      "side": "short",
+      "price": 89.293,
+      "score": 1.026,
+      "smart_money": "0L/4S top traders, net $-6.3M",
+      "atr_pct": 1.262,
+      "trend": "close 89.1490 vs 50h EMA 89.5775",
+      "funding_hourly_pct": -0.00135,
+      "volume_24h": 12227097
     },
     {
       "symbol": "MON",
       "side": "short",
-      "price": 0.006661,
-      "score": 0.89,
+      "price": 0.006618,
+      "score": 0.889,
       "smart_money": "0L/7S top traders, net $-1.9M",
-      "atr_pct": 2.789,
-      "trend": "close 0.006696 vs 50h EMA 0.00679048",
+      "atr_pct": 2.721,
+      "trend": "close 0.006623 vs 50h EMA 0.00678487",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 9821866
-    },
-    {
-      "symbol": "AVAX",
-      "side": "long",
-      "price": 5.7845,
-      "score": 0.486,
-      "smart_money": "4L/1S top traders, net $+0.9M",
-      "atr_pct": 0.727,
-      "trend": "close 5.8046 vs 50h EMA 5.7700",
-      "funding_hourly_pct": -5e-05,
-      "volume_24h": 2228881
+      "volume_24h": 9836325
     }
   ],
   "skipped_as_correlated": [
     {
+      "symbol": "SOL",
+      "side": "short",
+      "score": 2.0,
+      "moves_with": [
+        "BTC (corr 0.88)"
+      ]
+    },
+    {
       "symbol": "xyz:XYZ100",
       "side": "long",
-      "score": 1.482,
+      "score": 1.48,
       "moves_with": [
-        "xyz:SKHY (corr 0.9)"
+        "xyz:SKHY (corr 0.91)"
       ]
     }
   ],
