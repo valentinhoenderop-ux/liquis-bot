@@ -1,5 +1,45 @@
 [
   {
+    "trader": "0xfc27136e",
+    "symbol": "AAVE",
+    "action": "added to",
+    "side": "short",
+    "notional": 223215,
+    "pct_of_account": 0.9,
+    "trader_month_pnl": 26157577,
+    "at": "2026-12-13T07:08:16+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:SOXL",
+    "action": "cut",
+    "side": "short",
+    "notional": 99098,
+    "pct_of_account": 0.4,
+    "trader_month_pnl": 26157577,
+    "at": "2026-12-13T07:08:16+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "STABLE",
+    "action": "added to",
+    "side": "long",
+    "notional": 7709,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 37492554,
+    "at": "2026-12-13T07:08:16+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "CRV",
+    "action": "cut",
+    "side": "short",
+    "notional": 3330,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 37492554,
+    "at": "2026-12-13T07:08:16+01:00"
+  },
+  {
     "trader": "0x024294c5",
     "symbol": "xyz:XYZ100",
     "action": "added to",
@@ -2956,46 +2996,6 @@
     "side": "long",
     "notional": 461998,
     "pct_of_account": 1.8,
-    "trader_month_pnl": 38163580,
-    "at": "2026-12-11T12:08:28+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:SOXL",
-    "action": "added to",
-    "side": "short",
-    "notional": 425564,
-    "pct_of_account": 0.6,
-    "trader_month_pnl": 10866991,
-    "at": "2026-12-11T12:08:28+01:00"
-  },
-  {
-    "trader": "0x9aa58935",
-    "symbol": "HYPE",
-    "action": "added to",
-    "side": "short",
-    "notional": 412270,
-    "pct_of_account": 23.0,
-    "trader_month_pnl": 3807543,
-    "at": "2026-12-11T12:08:28+01:00"
-  },
-  {
-    "trader": "0x77375a8c",
-    "symbol": "XMR",
-    "action": "opened",
-    "side": "short",
-    "notional": 324985,
-    "pct_of_account": 49.4,
-    "trader_month_pnl": 5689754,
-    "at": "2026-12-11T12:08:28+01:00"
-  },
-  {
-    "trader": "BobbyBigSize",
-    "symbol": "NEAR",
-    "action": "added to",
-    "side": "long",
-    "notional": 114179,
-    "pct_of_account": 0.4,
     "trader_month_pnl": 38163580,
     "at": "2026-12-11T12:08:28+01:00"
   }
