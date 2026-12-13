@@ -1,69 +1,52 @@
 {
-  "at": "2026-12-13T19:08:29+01:00",
-  "markets_scanned": 28,
+  "at": "2026-12-13T20:08:27+01:00",
+  "markets_scanned": 26,
   "smart_money_snapshot": true,
-  "candidates": [
-    {
-      "symbol": "XPL",
-      "side": "long",
-      "score": -0.257,
-      "price": 0.026177,
-      "atr": 0.00038666146587552084,
-      "atr_pct": 1.48,
-      "stop": 0.025403677068248958,
-      "breakout_level": 0.026029,
-      "trend_atr": 1.15,
-      "breakout_atr": 0.23,
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 2218279,
-      "smart_money_view": "opposes",
-      "smart_money": "1L/5S top traders, net $-0.9M"
-    }
-  ],
+  "candidates": [],
   "smart_money_candidates": [
+    {
+      "symbol": "SOL",
+      "side": "short",
+      "price": 57.8375,
+      "score": 2.0,
+      "smart_money": "3L/10S top traders, net $-23.6M",
+      "atr_pct": 0.717,
+      "trend": "close 57.7420 vs 50h EMA 57.7726",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 87107184
+    },
     {
       "symbol": "xyz:SKHY",
       "side": "long",
-      "price": 129.675,
+      "price": 129.665,
       "score": 1.6,
       "smart_money": "6L/0S top traders, net $+14.3M",
-      "atr_pct": 0.333,
-      "trend": "close 129.61 vs 50h EMA 128.99",
-      "funding_hourly_pct": 0.0033,
-      "volume_24h": 1752104
+      "atr_pct": 0.318,
+      "trend": "close 129.74 vs 50h EMA 129.01",
+      "funding_hourly_pct": 0.00063,
+      "volume_24h": 1710315
     },
     {
       "symbol": "ZRO",
       "side": "short",
-      "price": 0.63528,
+      "price": 0.63553,
       "score": 0.514,
       "smart_money": "0L/4S top traders, net $-1.1M",
-      "atr_pct": 1.384,
-      "trend": "close 0.63781 vs 50h EMA 0.650426",
+      "atr_pct": 1.347,
+      "trend": "close 0.63549 vs 50h EMA 0.649967",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 1097186
+      "volume_24h": 1096318
     },
     {
       "symbol": "AVAX",
       "side": "long",
-      "price": 5.7834,
-      "score": 0.486,
+      "price": 5.8051,
+      "score": 0.487,
       "smart_money": "4L/1S top traders, net $+0.9M",
-      "atr_pct": 0.765,
-      "trend": "close 5.7905 vs 50h EMA 5.7708",
-      "funding_hourly_pct": -0.0,
-      "volume_24h": 2292052
-    },
-    {
-      "symbol": "TRUMP",
-      "side": "long",
-      "price": 0.74699,
-      "score": 0.389,
-      "smart_money": "3L/1S top traders, net $+0.9M",
-      "atr_pct": 1.125,
-      "trend": "close 0.7437 vs 50h EMA 0.742785",
-      "funding_hourly_pct": -0.0043,
-      "volume_24h": 4063432
+      "atr_pct": 0.749,
+      "trend": "close 5.8047 vs 50h EMA 5.7721",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 2166320
     }
   ],
   "skipped_as_correlated": [],
