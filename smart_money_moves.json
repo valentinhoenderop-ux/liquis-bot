@@ -1,6 +1,56 @@
 [
   {
     "trader": "0xdf954bbe",
+    "symbol": "SPX",
+    "action": "added to",
+    "side": "long",
+    "notional": 25960,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 31403262,
+    "at": "2026-12-13T11:08:19+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "CRV",
+    "action": "added to",
+    "side": "long",
+    "notional": 6824,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 31403262,
+    "at": "2026-12-13T11:08:19+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "TRX",
+    "action": "added to",
+    "side": "short",
+    "notional": 5121,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 31403262,
+    "at": "2026-12-13T11:08:19+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "UMA",
+    "action": "added to",
+    "side": "long",
+    "notional": 2358,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 31403262,
+    "at": "2026-12-13T11:08:19+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "2Z",
+    "action": "added to",
+    "side": "long",
+    "notional": 1068,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 31403262,
+    "at": "2026-12-13T11:08:19+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
     "symbol": "STABLE",
     "action": "added to",
     "side": "long",
@@ -2948,55 +2998,5 @@
     "pct_of_account": 0.0,
     "trader_month_pnl": 2986830,
     "at": "2026-12-11T14:08:20+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:EWY",
-    "action": "added to",
-    "side": "short",
-    "notional": 2740055,
-    "pct_of_account": 3.6,
-    "trader_month_pnl": 10866991,
-    "at": "2026-12-11T13:08:32+01:00"
-  },
-  {
-    "trader": "0xd1dd6d99",
-    "symbol": "ETH",
-    "action": "added to",
-    "side": "short",
-    "notional": 1685353,
-    "pct_of_account": 83.0,
-    "trader_month_pnl": 4977282,
-    "at": "2026-12-11T13:08:32+01:00"
-  },
-  {
-    "trader": "BobbyBigSize",
-    "symbol": "xyz:SNDK",
-    "action": "added to",
-    "side": "long",
-    "notional": 1495751,
-    "pct_of_account": 6.7,
-    "trader_month_pnl": 38163580,
-    "at": "2026-12-11T13:08:32+01:00"
-  },
-  {
-    "trader": "0x77375a8c",
-    "symbol": "XMR",
-    "action": "added to",
-    "side": "short",
-    "notional": 720702,
-    "pct_of_account": 98.0,
-    "trader_month_pnl": 5689754,
-    "at": "2026-12-11T13:08:32+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "BTC",
-    "action": "cut",
-    "side": "long",
-    "notional": 692503,
-    "pct_of_account": 0.9,
-    "trader_month_pnl": 10866991,
-    "at": "2026-12-11T13:08:32+01:00"
   }
 ]
