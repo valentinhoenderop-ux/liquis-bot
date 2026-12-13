@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T16:08:26+01:00",
+  "at": "2026-12-13T17:08:23+01:00",
   "markets_scanned": 27,
   "smart_money_snapshot": true,
   "candidates": [],
@@ -7,49 +7,58 @@
     {
       "symbol": "SOL",
       "side": "short",
-      "price": 57.6445,
+      "price": 57.6235,
       "score": 2.0,
-      "smart_money": "3L/10S top traders, net $-21.8M",
-      "atr_pct": 0.731,
-      "trend": "close 57.6030 vs 50h EMA 57.7941",
-      "funding_hourly_pct": 0.00102,
-      "volume_24h": 91645110
+      "smart_money": "3L/10S top traders, net $-23.3M",
+      "atr_pct": 0.718,
+      "trend": "close 57.6700 vs 50h EMA 57.7780",
+      "funding_hourly_pct": -5e-05,
+      "volume_24h": 91661770
     },
     {
       "symbol": "xyz:SKHY",
       "side": "long",
-      "price": 129.885,
+      "price": 129.455,
       "score": 1.6,
       "smart_money": "6L/0S top traders, net $+14.3M",
-      "atr_pct": 0.35,
-      "trend": "close 129.84 vs 50h EMA 128.93",
-      "funding_hourly_pct": 0.00107,
-      "volume_24h": 2044332
+      "atr_pct": 0.348,
+      "trend": "close 129.56 vs 50h EMA 128.94",
+      "funding_hourly_pct": -0.00492,
+      "volume_24h": 1911262
     },
     {
       "symbol": "MON",
       "side": "short",
-      "price": 0.0067,
-      "score": 0.891,
+      "price": 0.006661,
+      "score": 0.89,
       "smart_money": "0L/7S top traders, net $-1.9M",
-      "atr_pct": 2.881,
-      "trend": "close 0.006721 vs 50h EMA 0.00679666",
+      "atr_pct": 2.789,
+      "trend": "close 0.006696 vs 50h EMA 0.00679048",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 9829343
+      "volume_24h": 9821866
     },
     {
       "symbol": "AVAX",
       "side": "long",
-      "price": 5.8215,
-      "score": 0.487,
+      "price": 5.7845,
+      "score": 0.486,
       "smart_money": "4L/1S top traders, net $+0.9M",
-      "atr_pct": 0.74,
-      "trend": "close 5.8206 vs 50h EMA 5.7694",
-      "funding_hourly_pct": 0.00049,
-      "volume_24h": 2215249
+      "atr_pct": 0.727,
+      "trend": "close 5.8046 vs 50h EMA 5.7700",
+      "funding_hourly_pct": -5e-05,
+      "volume_24h": 2228881
     }
   ],
-  "skipped_as_correlated": [],
+  "skipped_as_correlated": [
+    {
+      "symbol": "xyz:XYZ100",
+      "side": "long",
+      "score": 1.482,
+      "moves_with": [
+        "xyz:SKHY (corr 0.9)"
+      ]
+    }
+  ],
   "exit_suggestions": [],
   "errors": []
 }
