@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-13T14:08:28+01:00",
+  "at": "2026-12-13T15:08:27+01:00",
   "markets_scanned": 28,
   "smart_money_snapshot": true,
   "candidates": [],
@@ -7,13 +7,13 @@
     {
       "symbol": "SOL",
       "side": "short",
-      "price": 57.4705,
+      "price": 57.3835,
       "score": 2.0,
-      "smart_money": "3L/10S top traders, net $-21.3M",
-      "atr_pct": 0.752,
-      "trend": "close 57.4910 vs 50h EMA 57.8138",
-      "funding_hourly_pct": 0.00091,
-      "volume_24h": 95237974
+      "smart_money": "3L/10S top traders, net $-21.4M",
+      "atr_pct": 0.738,
+      "trend": "close 57.4200 vs 50h EMA 57.7997",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 94759774
     },
     {
       "symbol": "xyz:SKHY",
@@ -21,41 +21,41 @@
       "price": 129.675,
       "score": 1.6,
       "smart_money": "6L/0S top traders, net $+14.3M",
-      "atr_pct": 0.359,
-      "trend": "close 129.60 vs 50h EMA 128.84",
-      "funding_hourly_pct": 0.00333,
-      "volume_24h": 2235866
+      "atr_pct": 0.35,
+      "trend": "close 129.84 vs 50h EMA 128.89",
+      "funding_hourly_pct": 0.00063,
+      "volume_24h": 2165471
     },
     {
       "symbol": "AVAX",
       "side": "long",
-      "price": 5.805,
+      "price": 5.8173,
       "score": 0.487,
       "smart_money": "4L/1S top traders, net $+0.9M",
-      "atr_pct": 0.749,
-      "trend": "close 5.8015 vs 50h EMA 5.7653",
-      "funding_hourly_pct": 0.00103,
-      "volume_24h": 2462983
+      "atr_pct": 0.754,
+      "trend": "close 5.8171 vs 50h EMA 5.7673",
+      "funding_hourly_pct": 0.00085,
+      "volume_24h": 2279367
     },
     {
-      "symbol": "kPEPE",
-      "side": "short",
-      "price": 0.003619,
-      "score": 0.443,
-      "smart_money": "0L/4S top traders, net $-0.4M",
-      "atr_pct": 0.98,
-      "trend": "close 0.003602 vs 50h EMA 0.00360486",
-      "funding_hourly_pct": 0.00058,
-      "volume_24h": 3997822
+      "symbol": "TRUMP",
+      "side": "long",
+      "price": 0.74771,
+      "score": 0.389,
+      "smart_money": "3L/1S top traders, net $+0.9M",
+      "atr_pct": 1.113,
+      "trend": "close 0.74641 vs 50h EMA 0.743506",
+      "funding_hourly_pct": 0.00029,
+      "volume_24h": 4504598
     }
   ],
   "skipped_as_correlated": [
     {
       "symbol": "xyz:XYZ100",
       "side": "long",
-      "score": 1.453,
+      "score": 1.465,
       "moves_with": [
-        "xyz:SKHY (corr 0.9)"
+        "xyz:SKHY (corr 0.91)"
       ]
     }
   ],

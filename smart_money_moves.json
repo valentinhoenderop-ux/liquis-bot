@@ -1,6 +1,56 @@
 [
   {
     "trader": "0x024294c5",
+    "symbol": "BTC",
+    "action": "added to",
+    "side": "short",
+    "notional": 124037,
+    "pct_of_account": 0.9,
+    "trader_month_pnl": 6501439,
+    "at": "2026-12-13T15:08:17+01:00"
+  },
+  {
+    "trader": "0x024294c5",
+    "symbol": "xyz:ORCL",
+    "action": "added to",
+    "side": "short",
+    "notional": 109231,
+    "pct_of_account": 0.8,
+    "trader_month_pnl": 6501439,
+    "at": "2026-12-13T15:08:17+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "ZEN",
+    "action": "added to",
+    "side": "short",
+    "notional": 5411,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 31403262,
+    "at": "2026-12-13T15:08:17+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "UMA",
+    "action": "added to",
+    "side": "long",
+    "notional": 3712,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 31403262,
+    "at": "2026-12-13T15:08:17+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "CFX",
+    "action": "cut",
+    "side": "short",
+    "notional": 2173,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 31403262,
+    "at": "2026-12-13T15:08:17+01:00"
+  },
+  {
+    "trader": "0x024294c5",
     "symbol": "xyz:ORCL",
     "action": "added to",
     "side": "short",
@@ -2948,55 +2998,5 @@
     "pct_of_account": 0.0,
     "trader_month_pnl": 37073655,
     "at": "2026-12-11T15:08:27+01:00"
-  },
-  {
-    "trader": "0x8cc94dc8",
-    "symbol": "SOPH",
-    "action": "cut",
-    "side": "short",
-    "notional": 25,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 2986830,
-    "at": "2026-12-11T15:08:27+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:EWY",
-    "action": "added to",
-    "side": "short",
-    "notional": 3755533,
-    "pct_of_account": 4.9,
-    "trader_month_pnl": 10866991,
-    "at": "2026-12-11T14:08:20+01:00"
-  },
-  {
-    "trader": "BobbyBigSize",
-    "symbol": "xyz:SILVER",
-    "action": "added to",
-    "side": "long",
-    "notional": 2953598,
-    "pct_of_account": 13.3,
-    "trader_month_pnl": 38163580,
-    "at": "2026-12-11T14:08:20+01:00"
-  },
-  {
-    "trader": "BobbyBigSize",
-    "symbol": "xyz:SNDK",
-    "action": "added to",
-    "side": "long",
-    "notional": 2031175,
-    "pct_of_account": 9.1,
-    "trader_month_pnl": 38163580,
-    "at": "2026-12-11T14:08:20+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "HYPE",
-    "action": "added to",
-    "side": "short",
-    "notional": 1903525,
-    "pct_of_account": 2.5,
-    "trader_month_pnl": 10866991,
-    "at": "2026-12-11T14:08:20+01:00"
   }
 ]
