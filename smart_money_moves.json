@@ -1,6 +1,26 @@
 [
   {
     "trader": "0x024294c5",
+    "symbol": "xyz:COST",
+    "action": "cut",
+    "side": "short",
+    "notional": 6919,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 6501439,
+    "at": "2026-12-13T23:08:23+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "DYM",
+    "action": "added to",
+    "side": "long",
+    "notional": 35,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 31403262,
+    "at": "2026-12-13T23:08:23+01:00"
+  },
+  {
+    "trader": "0x024294c5",
     "symbol": "xyz:SPCX",
     "action": "added to",
     "side": "long",
@@ -2975,26 +2995,6 @@
     "action": "added to",
     "side": "short",
     "notional": 11265,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 37073655,
-    "at": "2026-12-11T16:08:31+01:00"
-  },
-  {
-    "trader": "0xfe7ce058",
-    "symbol": "xyz:PURRDAT",
-    "action": "added to",
-    "side": "short",
-    "notional": 8322,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 11103126,
-    "at": "2026-12-11T16:08:31+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "HEMI",
-    "action": "added to",
-    "side": "short",
-    "notional": 7420,
     "pct_of_account": 0.1,
     "trader_month_pnl": 37073655,
     "at": "2026-12-11T16:08:31+01:00"

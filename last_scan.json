@@ -1,41 +1,58 @@
 {
-  "at": "2026-12-13T22:08:27+01:00",
-  "markets_scanned": 27,
+  "at": "2026-12-13T23:08:35+01:00",
+  "markets_scanned": 28,
   "smart_money_snapshot": true,
-  "candidates": [],
+  "candidates": [
+    {
+      "symbol": "XPL",
+      "side": "long",
+      "score": 0.703,
+      "price": 0.027744,
+      "atr": 0.0005421421102952639,
+      "atr_pct": 1.947,
+      "stop": 0.026659715779409475,
+      "breakout_level": 0.027201,
+      "trend_atr": 1.14,
+      "breakout_atr": 1.2,
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 3805572,
+      "smart_money_view": "opposes",
+      "smart_money": "1L/5S top traders, net $-1.0M"
+    }
+  ],
   "smart_money_candidates": [
+    {
+      "symbol": "SOL",
+      "side": "short",
+      "price": 57.5515,
+      "score": 2.0,
+      "smart_money": "3L/10S top traders, net $-23.6M",
+      "atr_pct": 0.712,
+      "trend": "close 57.7000 vs 50h EMA 57.7905",
+      "funding_hourly_pct": -0.00028,
+      "volume_24h": 87206644
+    },
     {
       "symbol": "xyz:SKHY",
       "side": "long",
-      "price": 129.455,
+      "price": 129.295,
       "score": 1.6,
       "smart_money": "6L/0S top traders, net $+14.3M",
-      "atr_pct": 0.3,
-      "trend": "close 129.37 vs 50h EMA 129.05",
-      "funding_hourly_pct": -0.00207,
-      "volume_24h": 1857471
+      "atr_pct": 0.29,
+      "trend": "close 129.54 vs 50h EMA 129.07",
+      "funding_hourly_pct": -0.0013,
+      "volume_24h": 1946943
     },
     {
       "symbol": "ZRO",
       "side": "short",
-      "price": 0.64015,
+      "price": 0.63798,
       "score": 0.515,
-      "smart_money": "0L/4S top traders, net $-1.2M",
-      "atr_pct": 1.306,
-      "trend": "close 0.6395 vs 50h EMA 0.649574",
+      "smart_money": "0L/4S top traders, net $-1.1M",
+      "atr_pct": 1.28,
+      "trend": "close 0.64119 vs 50h EMA 0.649303",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 1128437
-    },
-    {
-      "symbol": "AVAX",
-      "side": "long",
-      "price": 5.7903,
-      "score": 0.487,
-      "smart_money": "4L/1S top traders, net $+0.9M",
-      "atr_pct": 0.699,
-      "trend": "close 5.7943 vs 50h EMA 5.7746",
-      "funding_hourly_pct": 0.00113,
-      "volume_24h": 2187147
+      "volume_24h": 1163822
     }
   ],
   "skipped_as_correlated": [],
