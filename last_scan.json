@@ -1,118 +1,153 @@
 {
-  "at": "2026-12-14T06:08:27+01:00",
-  "markets_scanned": 42,
+  "at": "2026-12-14T07:08:33+01:00",
+  "markets_scanned": 45,
   "smart_money_snapshot": true,
   "candidates": [
     {
       "symbol": "xyz:SMSN",
       "side": "short",
-      "score": 1.29,
-      "price": 133.425,
-      "atr": 0.8310166990036869,
-      "atr_pct": 0.624,
-      "stop": 135.08703339800738,
-      "breakout_level": 133.55,
-      "trend_atr": 0.86,
-      "breakout_atr": 0.36,
-      "funding_hourly_pct": 0.00063,
-      "volume_24h": 20899043,
+      "score": 1.928,
+      "price": 133.085,
+      "atr": 0.8623851619479392,
+      "atr_pct": 0.651,
+      "stop": 134.8097703238959,
+      "breakout_level": 133.2,
+      "trend_atr": 1.02,
+      "breakout_atr": 0.92,
+      "funding_hourly_pct": 0.0037,
+      "volume_24h": 21405699,
       "smart_money_view": "agrees",
       "smart_money": "1L/3S top traders, net $-0.4M"
     },
     {
-      "symbol": "xyz:GOLD",
-      "side": "short",
-      "score": 0.342,
-      "price": 3708.25,
-      "atr": 7.275317849477591,
-      "atr_pct": 0.197,
-      "stop": 3722.8006356989554,
-      "breakout_level": 3702.2,
-      "trend_atr": 0.52,
-      "breakout_atr": 0.08,
-      "funding_hourly_pct": 0.00063,
-      "volume_24h": 12440017,
-      "smart_money_view": "mixed",
-      "smart_money": "2L/4S top traders, net $+0.4M"
+      "symbol": "HBAR",
+      "side": "long",
+      "score": -0.574,
+      "price": 0.048429,
+      "atr": 0.00033132032709236477,
+      "atr_pct": 0.687,
+      "stop": 0.047766359345815274,
+      "breakout_level": 0.04819,
+      "trend_atr": 0.58,
+      "breakout_atr": 0.2,
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 1139764,
+      "smart_money_view": "opposes",
+      "smart_money": "0L/3S top traders, net $-0.3M"
     }
   ],
   "smart_money_candidates": [
     {
       "symbol": "BTC",
       "side": "short",
-      "price": 47319.5,
+      "price": 47573.5,
       "score": 3.0,
-      "smart_money": "3L/20S top traders, net $-190.6M",
-      "atr_pct": 0.803,
-      "trend": "close 47,279.00 vs 50h EMA 47,746.30",
-      "funding_hourly_pct": 0.0008,
-      "volume_24h": 2163594390
+      "smart_money": "3L/20S top traders, net $-192.9M",
+      "atr_pct": 0.779,
+      "trend": "close 47,448.00 vs 50h EMA 47,736.01",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 2207991902
     },
     {
-      "symbol": "xyz:XYZ100",
+      "symbol": "ZRO",
+      "side": "short",
+      "price": 0.6535,
+      "score": 0.518,
+      "smart_money": "0L/4S top traders, net $-1.2M",
+      "atr_pct": 1.438,
+      "trend": "close 0.64696 vs 50h EMA 0.648206",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 1221261
+    },
+    {
+      "symbol": "AVAX",
       "side": "long",
-      "price": 26400.5,
-      "score": 0.974,
-      "smart_money": "7L/2S top traders, net $+2.7M",
-      "atr_pct": 0.244,
-      "trend": "close 26,386.00 vs 50h EMA 26,377.62",
-      "funding_hourly_pct": -0.00143,
-      "volume_24h": 150969112
+      "price": 5.7962,
+      "score": 0.487,
+      "smart_money": "4L/1S top traders, net $+0.9M",
+      "atr_pct": 0.774,
+      "trend": "close 5.7713 vs 50h EMA 5.7674",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 1782067
     },
     {
       "symbol": "TRUMP",
       "side": "long",
-      "price": 0.76573,
+      "price": 0.76738,
       "score": 0.391,
       "smart_money": "3L/1S top traders, net $+0.9M",
-      "atr_pct": 1.223,
-      "trend": "close 0.7608 vs 50h EMA 0.743245",
-      "funding_hourly_pct": -0.01275,
-      "volume_24h": 4340564
+      "atr_pct": 1.219,
+      "trend": "close 0.76076 vs 50h EMA 0.743815",
+      "funding_hourly_pct": -0.00579,
+      "volume_24h": 4473472
     },
     {
-      "symbol": "xyz:ZHIPU",
-      "side": "short",
-      "price": 53.49,
-      "score": 0.355,
-      "smart_money": "1L/3S top traders, net $-0.5M",
-      "atr_pct": 1.386,
-      "trend": "close 53.1030 vs 50h EMA 54.5514",
-      "funding_hourly_pct": -0.00217,
-      "volume_24h": 1697139
+      "symbol": "xyz:NATGAS",
+      "side": "long",
+      "price": 3.41415,
+      "score": 0.382,
+      "smart_money": "3L/0S top traders, net $+0.8M",
+      "atr_pct": 0.498,
+      "trend": "close 3.4184 vs 50h EMA 3.3871",
+      "funding_hourly_pct": 6e-05,
+      "volume_24h": 6201443
     }
   ],
   "skipped_as_correlated": [
     {
-      "symbol": "xyz:TSM",
-      "side": "short",
-      "score": 0.682,
-      "moves_with": [
-        "xyz:SMSN (corr 0.76)"
-      ]
-    },
-    {
-      "symbol": "xyz:SILVER",
-      "side": "short",
-      "score": 0.341,
-      "moves_with": [
-        "xyz:GOLD (corr 0.91)"
-      ]
-    },
-    {
       "symbol": "xyz:DRAM",
       "side": "short",
-      "score": 0.202,
+      "score": 1.086,
+      "moves_with": [
+        "xyz:SMSN (corr 0.91)"
+      ]
+    },
+    {
+      "symbol": "xyz:KORU",
+      "side": "short",
+      "score": 0.936,
       "moves_with": [
         "xyz:SMSN (corr 0.9)"
       ]
     },
     {
-      "symbol": "xyz:SKHY",
+      "symbol": "xyz:SKHX",
       "side": "short",
-      "score": -0.588,
+      "score": 0.665,
       "moves_with": [
         "xyz:SMSN (corr 0.87)"
+      ]
+    },
+    {
+      "symbol": "xyz:AMD",
+      "side": "short",
+      "score": 0.655,
+      "moves_with": [
+        "xyz:SMSN (corr 0.79)"
+      ]
+    },
+    {
+      "symbol": "xyz:SNDK",
+      "side": "short",
+      "score": 0.392,
+      "moves_with": [
+        "xyz:SMSN (corr 0.71)"
+      ]
+    },
+    {
+      "symbol": "xyz:SKHY",
+      "side": "short",
+      "score": -0.123,
+      "moves_with": [
+        "xyz:SMSN (corr 0.87)"
+      ]
+    },
+    {
+      "symbol": "xyz:EWY",
+      "side": "short",
+      "score": -5.353,
+      "moves_with": [
+        "xyz:SMSN (corr 0.85)"
       ]
     },
     {
@@ -120,32 +155,23 @@
       "side": "short",
       "score": 1.587,
       "moves_with": [
-        "xyz:SMSN (corr 0.76)",
-        "BTC (corr 0.71)"
-      ]
-    },
-    {
-      "symbol": "xyz:EWY",
-      "side": "short",
-      "score": 1.3,
-      "moves_with": [
-        "xyz:SMSN (corr 0.85)"
+        "xyz:SMSN (corr 0.76)"
       ]
     },
     {
       "symbol": "xyz:CRCL",
       "side": "short",
-      "score": 1.103,
+      "score": 1.11,
       "moves_with": [
         "BTC (corr 0.9)"
       ]
     },
     {
-      "symbol": "xyz:KORU",
+      "symbol": "xyz:TSM",
       "side": "short",
-      "score": 0.739,
+      "score": 0.532,
       "moves_with": [
-        "xyz:SMSN (corr 0.9)"
+        "xyz:SMSN (corr 0.75)"
       ]
     }
   ],
