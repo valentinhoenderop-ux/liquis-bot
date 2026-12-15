@@ -59,3 +59,7 @@
 ## Jake Auchincloss: filing 20036867, filed 2026-12-10 (found 2026-12-11 23:08)
 [PDF](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf)
 - 2026-11-17 **partial sale** State Street Corporation Common Stock (STT, ST), $50,001 - $100,000
+
+## Jonathan Jackson: filing 20037936, filed 2026-12-14 (found 2026-12-15 23:08)
+[PDF](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf)
+- 2026-11-17 **purchase** Palo Alto Networks, Inc. (PANW, ST), $50,001 - $100,000
