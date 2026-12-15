@@ -1,172 +1,184 @@
 {
-  "at": "2026-12-15T08:08:39+01:00",
-  "markets_scanned": 50,
+  "at": "2026-12-15T09:08:49+01:00",
+  "markets_scanned": 57,
   "smart_money_snapshot": true,
   "candidates": [
     {
-      "symbol": "BTC",
+      "symbol": "HYPE",
       "side": "short",
-      "score": 2.683,
-      "price": 43976.5,
-      "atr": 491.6121792160519,
-      "atr_pct": 1.125,
-      "stop": 44959.724358432104,
-      "breakout_level": 44333.0,
-      "trend_atr": 1.72,
-      "breakout_atr": 1.32,
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 3903011699,
-      "smart_money_view": "agrees",
-      "smart_money": "2L/20S top traders, net $-171.6M"
-    },
-    {
-      "symbol": "WLD",
-      "side": "short",
-      "score": 1.881,
-      "price": 0.18953,
-      "atr": 0.0028671101591289704,
-      "atr_pct": 1.517,
-      "stop": 0.19526422031825794,
-      "breakout_level": 0.19102,
-      "trend_atr": 1.32,
-      "breakout_atr": 0.72,
-      "funding_hourly_pct": 0.00015,
-      "volume_24h": 5385809,
-      "smart_money_view": "agrees",
-      "smart_money": "0L/5S top traders, net $-1.6M"
-    },
-    {
-      "symbol": "ASTER",
-      "side": "short",
-      "score": 1.371,
-      "price": 0.372305,
-      "atr": 0.004300773341855334,
-      "atr_pct": 1.161,
-      "stop": 0.38090654668371066,
-      "breakout_level": 0.371,
-      "trend_atr": 1.46,
-      "breakout_atr": 0.14,
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 1800163,
-      "smart_money_view": "agrees",
-      "smart_money": "1L/3S top traders, net $-0.6M"
+      "score": 0.456,
+      "price": 59.3465,
+      "atr": 0.8857838018838461,
+      "atr_pct": 1.489,
+      "stop": 61.11806760376769,
+      "breakout_level": 59.819,
+      "trend_atr": 0.16,
+      "breakout_atr": 0.38,
+      "funding_hourly_pct": 0.00103,
+      "volume_24h": 340850778,
+      "smart_money_view": "mixed",
+      "smart_money": "5L/13S top traders, net $-21.0M"
     }
   ],
   "smart_money_candidates": [
     {
-      "symbol": "HYPE",
+      "symbol": "BTC",
       "side": "short",
-      "price": 60.004,
-      "score": 2.5,
-      "smart_money": "2L/15S top traders, net $-50.2M",
-      "atr_pct": 1.444,
-      "trend": "close 59.9800 vs 50h EMA 61.0458",
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 324151874
+      "price": 44050.5,
+      "score": 3.2,
+      "smart_money": "2L/22S top traders, net $-254.5M",
+      "atr_pct": 1.15,
+      "trend": "close 44,108.00 vs 50h EMA 46,477.98",
+      "funding_hourly_pct": -0.00113,
+      "volume_24h": 3925494118
     },
     {
-      "symbol": "xyz:NVDA",
+      "symbol": "xyz:MU",
       "side": "short",
-      "price": 124.265,
-      "score": 1.7,
-      "smart_money": "2L/7S top traders, net $-45.4M",
-      "atr_pct": 0.774,
-      "trend": "close 124.01 vs 50h EMA 126.28",
-      "funding_hourly_pct": 0.00134,
-      "volume_24h": 173487134
+      "price": 754.885,
+      "score": 1.6,
+      "smart_money": "2L/6S top traders, net $-12.4M",
+      "atr_pct": 1.243,
+      "trend": "close 756.40 vs 50h EMA 759.51",
+      "funding_hourly_pct": 0.00063,
+      "volume_24h": 126788667
+    },
+    {
+      "symbol": "xyz:EWY",
+      "side": "short",
+      "price": 120.525,
+      "score": 1.15,
+      "smart_money": "0L/3S top traders, net $-8.5M",
+      "atr_pct": 1.19,
+      "trend": "close 120.62 vs 50h EMA 133.11",
+      "funding_hourly_pct": 0.00292,
+      "volume_24h": 242725207
     },
     {
       "symbol": "AAVE",
       "side": "short",
-      "price": 85.3095,
-      "score": 0.994,
-      "smart_money": "0L/4S top traders, net $-5.9M",
-      "atr_pct": 1.188,
-      "trend": "close 84.8670 vs 50h EMA 88.2315",
-      "funding_hourly_pct": -0.0004,
-      "volume_24h": 6433993
+      "price": 85.786,
+      "score": 0.997,
+      "smart_money": "0L/4S top traders, net $-6.0M",
+      "atr_pct": 1.186,
+      "trend": "close 85.7110 vs 50h EMA 88.1301",
+      "funding_hourly_pct": -0.00368,
+      "volume_24h": 6477047
     },
     {
       "symbol": "VVV",
       "side": "short",
-      "price": 21.2785,
+      "price": 21.219,
       "score": 0.892,
       "smart_money": "1L/7S top traders, net $-1.9M",
-      "atr_pct": 2.143,
-      "trend": "close 21.2020 vs 50h EMA 22.4137",
+      "atr_pct": 2.108,
+      "trend": "close 21.2350 vs 50h EMA 22.3674",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 12716032
+      "volume_24h": 13066740
+    },
+    {
+      "symbol": "WLD",
+      "side": "short",
+      "price": 0.18845,
+      "score": 0.755,
+      "smart_money": "0L/6S top traders, net $-1.5M",
+      "atr_pct": 1.494,
+      "trend": "close 0.18861 vs 50h EMA 0.201014",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 5758344
     },
     {
       "symbol": "XPL",
       "side": "short",
-      "price": 0.024124,
+      "price": 0.024299,
       "score": 0.592,
       "smart_money": "1L/5S top traders, net $-0.9M",
       "atr_pct": 2.155,
-      "trend": "close 0.024077 vs 50h EMA 0.0253591",
+      "trend": "close 0.024203 vs 50h EMA 0.0253344",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 4224277
+      "volume_24h": 4345184
+    },
+    {
+      "symbol": "xyz:ZHIPU",
+      "side": "short",
+      "price": 54.603,
+      "score": 0.369,
+      "smart_money": "1L/3S top traders, net $-0.7M",
+      "atr_pct": 2.902,
+      "trend": "close 54.7870 vs 50h EMA 56.0022",
+      "funding_hourly_pct": 0.0017,
+      "volume_24h": 4734840
+    },
+    {
+      "symbol": "ASTER",
+      "side": "short",
+      "price": 0.37477,
+      "score": 0.363,
+      "smart_money": "1L/3S top traders, net $-0.6M",
+      "atr_pct": 1.172,
+      "trend": "close 0.37571 vs 50h EMA 0.387667",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 1853567
     },
     {
       "symbol": "ZRO",
       "side": "short",
-      "price": 0.5999,
-      "score": 0.363,
+      "price": 0.59178,
+      "score": 0.362,
       "smart_money": "0L/3S top traders, net $-0.6M",
-      "atr_pct": 2.082,
-      "trend": "close 0.59727 vs 50h EMA 0.629125",
+      "atr_pct": 2.143,
+      "trend": "close 0.59217 vs 50h EMA 0.627721",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 2884199
+      "volume_24h": 3051137
     }
   ],
   "skipped_as_correlated": [
     {
-      "symbol": "DOGE",
-      "side": "short",
-      "score": 2.383,
-      "moves_with": [
-        "BTC (corr 0.86)"
-      ]
-    },
-    {
-      "symbol": "BNB",
-      "side": "short",
-      "score": 2.027,
-      "moves_with": [
-        "BTC (corr 0.92)"
-      ]
-    },
-    {
       "symbol": "ETH",
       "side": "short",
-      "score": 1.956,
+      "score": 2.6,
       "moves_with": [
         "BTC (corr 0.89)"
       ]
     },
     {
-      "symbol": "XRP",
-      "side": "short",
-      "score": 1.482,
-      "moves_with": [
-        "BTC (corr 0.83)"
-      ]
-    },
-    {
       "symbol": "xyz:CRCL",
       "side": "short",
-      "score": 1.454,
+      "score": 1.16,
       "moves_with": [
         "BTC (corr 0.77)"
       ]
     },
     {
-      "symbol": "NEAR",
+      "symbol": "xyz:KORU",
       "side": "short",
-      "score": 1.124,
+      "score": 0.715,
       "moves_with": [
-        "WLD (corr 0.73)"
+        "xyz:EWY (corr 0.71)"
+      ]
+    },
+    {
+      "symbol": "xyz:SOXL",
+      "side": "short",
+      "score": 0.651,
+      "moves_with": [
+        "xyz:MU (corr 0.89)"
+      ]
+    },
+    {
+      "symbol": "DOGE",
+      "side": "short",
+      "score": 0.602,
+      "moves_with": [
+        "BTC (corr 0.85)"
+      ]
+    },
+    {
+      "symbol": "xyz:TSM",
+      "side": "short",
+      "score": 0.448,
+      "moves_with": [
+        "xyz:MU (corr 0.71)"
       ]
     },
     {
@@ -175,6 +187,23 @@
       "score": 0.431,
       "moves_with": [
         "AAVE (corr 0.77)"
+      ]
+    },
+    {
+      "symbol": "xyz:SMSN",
+      "side": "short",
+      "score": 0.375,
+      "moves_with": [
+        "xyz:MU (corr 0.78)"
+      ]
+    },
+    {
+      "symbol": "LINK",
+      "side": "short",
+      "score": 0.365,
+      "moves_with": [
+        "BTC (corr 0.81)",
+        "WLD (corr 0.72)"
       ]
     }
   ],
