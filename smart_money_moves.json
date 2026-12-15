@@ -1,6 +1,56 @@
 [
   {
     "trader": "0x469e9a7f",
+    "symbol": "xyz:XYZ100",
+    "action": "added to",
+    "side": "short",
+    "notional": 19563000,
+    "pct_of_account": 263.4,
+    "trader_month_pnl": 5188888,
+    "at": "2026-12-15T05:08:19+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:ZHIPU",
+    "action": "added to",
+    "side": "short",
+    "notional": 189027,
+    "pct_of_account": 0.7,
+    "trader_month_pnl": 19780776,
+    "at": "2026-12-15T05:08:19+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:EWT",
+    "action": "added to",
+    "side": "short",
+    "notional": 137199,
+    "pct_of_account": 0.5,
+    "trader_month_pnl": 19780776,
+    "at": "2026-12-15T05:08:19+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "DOGE",
+    "action": "added to",
+    "side": "short",
+    "notional": 45719,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 19780776,
+    "at": "2026-12-15T05:08:19+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "DOGE",
+    "action": "cut",
+    "side": "short",
+    "notional": 636,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 28120719,
+    "at": "2026-12-15T05:08:19+01:00"
+  },
+  {
+    "trader": "0x469e9a7f",
     "symbol": "xyz:SP500",
     "action": "opened",
     "side": "short",
@@ -2947,56 +2997,6 @@
     "notional": 394809,
     "pct_of_account": 3.0,
     "trader_month_pnl": 6501439,
-    "at": "2026-12-14T04:08:16+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:COIN",
-    "action": "added to",
-    "side": "short",
-    "notional": 193658,
-    "pct_of_account": 0.3,
-    "trader_month_pnl": 10512037,
-    "at": "2026-12-14T04:08:16+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:EWJ",
-    "action": "added to",
-    "side": "short",
-    "notional": 98175,
-    "pct_of_account": 0.4,
-    "trader_month_pnl": 23618082,
-    "at": "2026-12-14T04:08:16+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:MINIMAX",
-    "action": "added to",
-    "side": "short",
-    "notional": 84878,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 10512037,
-    "at": "2026-12-14T04:08:16+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:SOXS",
-    "action": "added to",
-    "side": "long",
-    "notional": 45591,
-    "pct_of_account": 0.2,
-    "trader_month_pnl": 23618082,
-    "at": "2026-12-14T04:08:16+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:CBRS",
-    "action": "added to",
-    "side": "short",
-    "notional": 27397,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 23618082,
     "at": "2026-12-14T04:08:16+01:00"
   }
 ]
