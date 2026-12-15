@@ -1,5 +1,85 @@
 [
   {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:SP500",
+    "action": "added to",
+    "side": "short",
+    "notional": 7171681,
+    "pct_of_account": 10.6,
+    "trader_month_pnl": 12144943,
+    "at": "2026-12-15T19:08:25+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:SILVER",
+    "action": "added to",
+    "side": "short",
+    "notional": 1754453,
+    "pct_of_account": 2.6,
+    "trader_month_pnl": 12144943,
+    "at": "2026-12-15T19:08:25+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:PLTR",
+    "action": "added to",
+    "side": "long",
+    "notional": 384639,
+    "pct_of_account": 0.6,
+    "trader_month_pnl": 12144943,
+    "at": "2026-12-15T19:08:25+01:00"
+  },
+  {
+    "trader": "0x024294c5",
+    "symbol": "xyz:CL",
+    "action": "opened",
+    "side": "long",
+    "notional": 283308,
+    "pct_of_account": 2.1,
+    "trader_month_pnl": 4503204,
+    "at": "2026-12-15T19:08:25+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:AMZN",
+    "action": "added to",
+    "side": "long",
+    "notional": 194300,
+    "pct_of_account": 0.3,
+    "trader_month_pnl": 12144943,
+    "at": "2026-12-15T19:08:25+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:SPCX",
+    "action": "added to",
+    "side": "long",
+    "notional": 128783,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 12144943,
+    "at": "2026-12-15T19:08:25+01:00"
+  },
+  {
+    "trader": "0x024294c5",
+    "symbol": "xyz:ORCL",
+    "action": "closed",
+    "side": "long",
+    "notional": 23396,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 4503204,
+    "at": "2026-12-15T19:08:25+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "BLUR",
+    "action": "flipped to",
+    "side": "long",
+    "notional": 6,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 27071951,
+    "at": "2026-12-15T19:08:25+01:00"
+  },
+  {
     "trader": "0x469e9a7f",
     "symbol": "xyz:SP500",
     "action": "closed",
@@ -2917,86 +2997,6 @@
     "notional": 6964958,
     "pct_of_account": 10.5,
     "trader_month_pnl": 10220733,
-    "at": "2026-12-14T19:08:20+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:SP500",
-    "action": "flipped to",
-    "side": "short",
-    "notional": 5003657,
-    "pct_of_account": 7.6,
-    "trader_month_pnl": 10220733,
-    "at": "2026-12-14T19:08:20+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:SILVER",
-    "action": "added to",
-    "side": "short",
-    "notional": 2198002,
-    "pct_of_account": 3.3,
-    "trader_month_pnl": 10220733,
-    "at": "2026-12-14T19:08:20+01:00"
-  },
-  {
-    "trader": "BobbyBigSize",
-    "symbol": "xyz:SKHX",
-    "action": "flipped to",
-    "side": "short",
-    "notional": 356556,
-    "pct_of_account": 1.2,
-    "trader_month_pnl": 33770323,
-    "at": "2026-12-14T19:08:20+01:00"
-  },
-  {
-    "trader": "0x6859da14",
-    "symbol": "SOL",
-    "action": "added to",
-    "side": "short",
-    "notional": 288221,
-    "pct_of_account": 14.6,
-    "trader_month_pnl": 6750490,
-    "at": "2026-12-14T19:08:20+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:INTC",
-    "action": "flipped to",
-    "side": "short",
-    "notional": 95569,
-    "pct_of_account": 0.3,
-    "trader_month_pnl": 19780776,
-    "at": "2026-12-14T19:08:20+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "xyz:SP500",
-    "action": "cut",
-    "side": "long",
-    "notional": 51783,
-    "pct_of_account": 0.4,
-    "trader_month_pnl": 28120719,
-    "at": "2026-12-14T19:08:20+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:MRVL",
-    "action": "added to",
-    "side": "short",
-    "notional": 38664,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 10220733,
-    "at": "2026-12-14T19:08:20+01:00"
-  },
-  {
-    "trader": "0xb695651d",
-    "symbol": "XRP",
-    "action": "opened",
-    "side": "long",
-    "notional": 36712,
-    "pct_of_account": 0.2,
-    "trader_month_pnl": 18589911,
     "at": "2026-12-14T19:08:20+01:00"
   }
 ]
