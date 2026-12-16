@@ -1,5 +1,45 @@
 [
   {
+    "trader": "0x6859da14",
+    "symbol": "ETH",
+    "action": "added to",
+    "side": "short",
+    "notional": 3210838,
+    "pct_of_account": 139.8,
+    "trader_month_pnl": 6583440,
+    "at": "2026-12-17T00:08:15+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:SP500",
+    "action": "added to",
+    "side": "long",
+    "notional": 1952230,
+    "pct_of_account": 7.0,
+    "trader_month_pnl": 18363873,
+    "at": "2026-12-17T00:08:15+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:EWY",
+    "action": "flipped to",
+    "side": "long",
+    "notional": 439345,
+    "pct_of_account": 1.6,
+    "trader_month_pnl": 18363873,
+    "at": "2026-12-17T00:08:15+01:00"
+  },
+  {
+    "trader": "0x6859da14",
+    "symbol": "SOL",
+    "action": "flipped to",
+    "side": "short",
+    "notional": 78222,
+    "pct_of_account": 3.4,
+    "trader_month_pnl": 6583440,
+    "at": "2026-12-17T00:08:15+01:00"
+  },
+  {
     "trader": "0xfc27136e",
     "symbol": "xyz:SP500",
     "action": "added to",
@@ -2955,46 +2995,6 @@
     "action": "added to",
     "side": "long",
     "notional": 4089,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 27071951,
-    "at": "2026-12-16T07:08:22+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "ICP",
-    "action": "flipped to",
-    "side": "long",
-    "notional": 4049,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 27071951,
-    "at": "2026-12-16T07:08:22+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "IOTA",
-    "action": "added to",
-    "side": "short",
-    "notional": 3174,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 27071951,
-    "at": "2026-12-16T07:08:22+01:00"
-  },
-  {
-    "trader": "0xfe7ce058",
-    "symbol": "xyz:BMNR",
-    "action": "flipped to",
-    "side": "short",
-    "notional": 2547,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 8771544,
-    "at": "2026-12-16T07:08:22+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "RENDER",
-    "action": "added to",
-    "side": "short",
-    "notional": 891,
     "pct_of_account": 0.0,
     "trader_month_pnl": 27071951,
     "at": "2026-12-16T07:08:22+01:00"

@@ -63,3 +63,17 @@
 ## Jonathan Jackson: filing 20037936, filed 2026-12-14 (found 2026-12-15 23:08)
 [PDF](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf)
 - 2026-11-17 **purchase** Palo Alto Networks, Inc. (PANW, ST), $50,001 - $100,000
+
+## Josh Gottheimer: filing 20037978, filed 2026-12-15 (found 2026-12-17 00:08)
+[PDF](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf)
+- 2026-11-11 **purchase** Microsoft Corporation - Common Stock (MSFT, ST), $50,001 - $100,000: SEC ID: 49587
+- 2026-11-11 **sale** Microsoft Corporation - Common Stock (MSFT, call options), $250,001 - $500,000: Call options; Strike price $340; Expires 2/19/2027
+- 2026-11-11 **sale** Microsoft Corporation - Common Stock (MSFT, call options), $100,001 - $250,000: Call options; Strike price $350; Expires 3/19/2027
+- 2026-11-11 **sale** Microsoft Corporation - Common Stock (MSFT, call options), $500,001 - $1,000,000: Call options; Strike price $340; Expires 3/19/2027
+- 2026-11-11 **purchase** Microsoft Corporation - Common Stock (MSFT, call options), $250,001 - $500,000: Call options; Strike price $340; Expires 12/18/2026
+- 2026-11-11 **purchase** Microsoft Corporation - Common Stock (MSFT, call options), $100,001 - $250,000: Call options; Strike price $335; Expires 12/18/2026
+- 2026-11-11 **purchase** Microsoft Corporation - Common Stock (MSFT, call options), $500,001 - $1,000,000: Call options; Strike price $335; Expires 12/18/2026
+
+## William R. Timmons: filing 20038054, filed 2026-12-15 (found 2026-12-17 00:08)
+[PDF](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf)
+- 2026-11-17 **sale** Space Exploration Technologies Corp. - Class A Common Stock (SPCX, ST), $50,001 - $100,000
