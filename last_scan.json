@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T09:08:42+01:00",
+  "at": "2026-12-18T10:08:41+01:00",
   "markets_scanned": 55,
   "smart_money_snapshot": true,
   "candidates": [],
@@ -7,79 +7,90 @@
     {
       "symbol": "BTC",
       "side": "short",
-      "price": 44881.5,
+      "price": 44565.5,
       "score": 3.0,
-      "smart_money": "4L/20S top traders, net $-255.2M",
-      "atr_pct": 1.117,
-      "trend": "close 44,810.00 vs 50h EMA 45,083.41",
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 3521200180
+      "smart_money": "4L/20S top traders, net $-254.0M",
+      "atr_pct": 1.091,
+      "trend": "close 44,689.00 vs 50h EMA 45,067.79",
+      "funding_hourly_pct": 0.00052,
+      "volume_24h": 3483809972
     },
     {
       "symbol": "HYPE",
       "side": "short",
-      "price": 63.0785,
+      "price": 63.1985,
       "score": 2.2,
-      "smart_money": "2L/12S top traders, net $-33.1M",
-      "atr_pct": 1.312,
-      "trend": "close 63.1520 vs 50h EMA 63.8616",
-      "funding_hourly_pct": 0.00065,
-      "volume_24h": 344638127
+      "smart_money": "2L/12S top traders, net $-33.2M",
+      "atr_pct": 1.257,
+      "trend": "close 63.2000 vs 50h EMA 63.8376",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 335482941
     },
     {
       "symbol": "xyz:AAPL",
       "side": "long",
-      "price": 330.705,
+      "price": 329.98,
       "score": 1.4,
-      "smart_money": "4L/1S top traders, net $+24.4M",
-      "atr_pct": 0.32,
-      "trend": "close 330.68 vs 50h EMA 329.24",
+      "smart_money": "4L/1S top traders, net $+24.3M",
+      "atr_pct": 0.313,
+      "trend": "close 330.03 vs 50h EMA 329.28",
       "funding_hourly_pct": 0.00063,
-      "volume_24h": 30838706
+      "volume_24h": 30597854
     },
     {
       "symbol": "xyz:CL",
       "side": "long",
-      "price": 80.411,
-      "score": 0.859,
+      "price": 79.943,
+      "score": 0.862,
       "smart_money": "5L/0S top traders, net $+3.6M",
-      "atr_pct": 0.429,
-      "trend": "close 80.5700 vs 50h EMA 79.3431",
-      "funding_hourly_pct": 0.00012,
-      "volume_24h": 25769714
+      "atr_pct": 0.457,
+      "trend": "close 80.0470 vs 50h EMA 79.3743",
+      "funding_hourly_pct": -0.00054,
+      "volume_24h": 26243664
     },
     {
       "symbol": "NEAR",
       "side": "short",
-      "price": 2.2654,
-      "score": 0.793,
+      "price": 2.23955,
+      "score": 0.792,
       "smart_money": "2L/7S top traders, net $-0.9M",
-      "atr_pct": 1.35,
-      "trend": "close 2.2672 vs 50h EMA 2.2889",
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 18997291
+      "atr_pct": 1.345,
+      "trend": "close 2.2494 vs 50h EMA 2.2874",
+      "funding_hourly_pct": -0.00157,
+      "volume_24h": 18666684
     },
     {
       "symbol": "xyz:CBRS",
       "side": "long",
-      "price": 136.585,
+      "price": 136.415,
       "score": 0.782,
       "smart_money": "4L/0S top traders, net $+3.8M",
-      "atr_pct": 1.325,
-      "trend": "close 135.60 vs 50h EMA 128.76",
-      "funding_hourly_pct": -0.00586,
-      "volume_24h": 14987923
+      "atr_pct": 1.347,
+      "trend": "close 136.90 vs 50h EMA 129.08",
+      "funding_hourly_pct": -0.00636,
+      "volume_24h": 14726757
     },
     {
       "symbol": "ZEC",
       "side": "short",
-      "price": 645.995,
-      "score": 0.757,
-      "smart_money": "2L/7S top traders, net $-0.6M",
-      "atr_pct": 1.632,
-      "trend": "close 646.55 vs 50h EMA 653.14",
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 145214514
+      "price": 637.355,
+      "score": 0.753,
+      "smart_money": "2L/7S top traders, net $-0.5M",
+      "atr_pct": 1.627,
+      "trend": "close 638.65 vs 50h EMA 652.63",
+      "funding_hourly_pct": -0.00057,
+      "volume_24h": 146237011
+    },
+    {
+      "symbol": "STRK",
+      "side": "short",
+      "price": 0.04149,
+      "score": 0.36,
+      "smart_money": "0L/3S top traders, net $-0.6M",
+      "atr_pct": 2.476,
+      "trend": "close 0.04132 vs 50h EMA 0.0413205",
+      "funding_hourly_pct": -0.00488,
+      "volume_24h": 7194239
     }
   ],
   "skipped_as_correlated": [],
