@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T04:08:32+01:00",
+  "at": "2026-12-18T05:08:36+01:00",
   "markets_scanned": 54,
   "smart_money_snapshot": true,
   "candidates": [],
@@ -7,101 +7,93 @@
     {
       "symbol": "BTC",
       "side": "short",
-      "price": 44499.5,
+      "price": 44820.5,
       "score": 3.0,
-      "smart_money": "4L/20S top traders, net $-253.3M",
-      "atr_pct": 1.311,
-      "trend": "close 44,525.00 vs 50h EMA 45,152.87",
-      "funding_hourly_pct": 0.00105,
-      "volume_24h": 3782398164
+      "smart_money": "4L/20S top traders, net $-254.9M",
+      "atr_pct": 1.273,
+      "trend": "close 44,722.00 vs 50h EMA 45,137.00",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 3705198179
     },
     {
       "symbol": "HYPE",
       "side": "short",
-      "price": 62.3075,
+      "price": 62.8355,
       "score": 2.2,
-      "smart_money": "2L/12S top traders, net $-32.3M",
-      "atr_pct": 1.45,
-      "trend": "close 62.4080 vs 50h EMA 63.9970",
+      "smart_money": "2L/12S top traders, net $-32.8M",
+      "atr_pct": 1.404,
+      "trend": "close 62.7650 vs 50h EMA 63.9535",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 351888773
+      "volume_24h": 351425355
     },
     {
       "symbol": "xyz:SKHY",
       "side": "long",
-      "price": 129.975,
+      "price": 129.885,
       "score": 1.5,
       "smart_money": "5L/0S top traders, net $+14.8M",
-      "atr_pct": 1.701,
-      "trend": "close 129.82 vs 50h EMA 129.04",
-      "funding_hourly_pct": -0.00367,
-      "volume_24h": 68506161
+      "atr_pct": 1.621,
+      "trend": "close 129.90 vs 50h EMA 129.07",
+      "funding_hourly_pct": -0.00169,
+      "volume_24h": 67871101
     },
     {
       "symbol": "xyz:AAPL",
       "side": "long",
-      "price": 330.165,
+      "price": 329.595,
       "score": 1.4,
-      "smart_money": "4L/1S top traders, net $+24.2M",
-      "atr_pct": 0.383,
-      "trend": "close 329.95 vs 50h EMA 329.01",
-      "funding_hourly_pct": 0.00063,
-      "volume_24h": 29433393
+      "smart_money": "4L/1S top traders, net $+24.3M",
+      "atr_pct": 0.37,
+      "trend": "close 329.77 vs 50h EMA 329.04",
+      "funding_hourly_pct": 0.00019,
+      "volume_24h": 30311317
     },
     {
       "symbol": "XMR",
       "side": "short",
-      "price": 353.46,
-      "score": 0.894,
-      "smart_money": "1L/5S top traders, net $-3.9M",
-      "atr_pct": 1.903,
-      "trend": "close 351.82 vs 50h EMA 355.37",
-      "funding_hourly_pct": 8e-05,
-      "volume_24h": 24777347
+      "price": 354.085,
+      "score": 0.911,
+      "smart_money": "1L/5S top traders, net $-4.1M",
+      "atr_pct": 1.855,
+      "trend": "close 354.60 vs 50h EMA 355.38",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 24704080
     },
     {
       "symbol": "xyz:CL",
       "side": "long",
-      "price": 80.652,
+      "price": 80.676,
       "score": 0.86,
       "smart_money": "5L/0S top traders, net $+3.6M",
-      "atr_pct": 0.469,
-      "trend": "close 80.7090 vs 50h EMA 79.0739",
-      "funding_hourly_pct": -3e-05,
-      "volume_24h": 28762358
+      "atr_pct": 0.453,
+      "trend": "close 80.6700 vs 50h EMA 79.1366",
+      "funding_hourly_pct": 4e-05,
+      "volume_24h": 26799345
     },
     {
       "symbol": "NEAR",
       "side": "short",
-      "price": 2.24405,
+      "price": 2.25155,
       "score": 0.789,
       "smart_money": "2L/7S top traders, net $-0.9M",
-      "atr_pct": 1.547,
-      "trend": "close 2.2489 vs 50h EMA 2.2952",
+      "atr_pct": 1.517,
+      "trend": "close 2.2482 vs 50h EMA 2.2934",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 21601882
+      "volume_24h": 20053037
     },
     {
       "symbol": "xyz:CBRS",
       "side": "long",
-      "price": 135.15,
-      "score": 0.776,
+      "price": 135.255,
+      "score": 0.778,
       "smart_money": "4L/0S top traders, net $+3.8M",
-      "atr_pct": 1.632,
-      "trend": "close 135.11 vs 50h EMA 127.38",
-      "funding_hourly_pct": -0.00553,
-      "volume_24h": 15487879
+      "atr_pct": 1.543,
+      "trend": "close 135.25 vs 50h EMA 127.69",
+      "funding_hourly_pct": -0.01241,
+      "volume_24h": 15590267
     }
   ],
   "skipped_as_correlated": [
-    {
-      "symbol": "ETH",
-      "side": "short",
-      "score": 2.4,
-      "moves_with": [
-        "BTC (corr 0.87)"
-      ]
-    },
     {
       "symbol": "ZEC",
       "side": "short",
