@@ -1,6 +1,26 @@
 [
   {
     "trader": "0xdf954bbe",
+    "symbol": "ARB",
+    "action": "cut",
+    "side": "short",
+    "notional": 14554,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 16054614,
+    "at": "2026-12-19T18:08:28+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "MORPHO",
+    "action": "added to",
+    "side": "short",
+    "notional": 8937,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 16054614,
+    "at": "2026-12-19T18:08:28+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
     "symbol": "xyz:ANT",
     "action": "added to",
     "side": "long",
@@ -2976,26 +2996,6 @@
     "side": "short",
     "notional": 3821487,
     "pct_of_account": 13.5,
-    "trader_month_pnl": 15308838,
-    "at": "2026-12-17T23:08:23+01:00"
-  },
-  {
-    "trader": "BobbyBigSize",
-    "symbol": "xyz:MU",
-    "action": "added to",
-    "side": "long",
-    "notional": 2891426,
-    "pct_of_account": 7.6,
-    "trader_month_pnl": 36410408,
-    "at": "2026-12-17T23:08:23+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:SNDK",
-    "action": "added to",
-    "side": "short",
-    "notional": 974415,
-    "pct_of_account": 3.4,
     "trader_month_pnl": 15308838,
     "at": "2026-12-17T23:08:23+01:00"
   }
