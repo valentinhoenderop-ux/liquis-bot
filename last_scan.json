@@ -1,81 +1,83 @@
 {
-  "at": "2026-12-19T12:08:46+01:00",
-  "markets_scanned": 54,
+  "at": "2026-12-19T13:08:51+01:00",
+  "markets_scanned": 55,
   "smart_money_snapshot": true,
   "candidates": [
     {
-      "symbol": "xyz:GOOGL",
+      "symbol": "TAO",
       "side": "long",
-      "score": 1.768,
-      "price": 285.735,
-      "atr": 0.9302646978728667,
-      "atr_pct": 0.325,
-      "stop": 283.87447060425427,
-      "breakout_level": 285.49,
-      "trend_atr": 4.26,
-      "breakout_atr": 0.34,
-      "funding_hourly_pct": 0.00153,
-      "volume_24h": 51772429,
+      "score": 1.212,
+      "price": 179.71,
+      "atr": 2.5576181776382683,
+      "atr_pct": 1.414,
+      "stop": 174.59476364472346,
+      "breakout_level": 180.88,
+      "trend_atr": 2.53,
+      "breakout_atr": 0.01,
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 13845493,
       "smart_money_view": "mixed",
-      "smart_money": "5L/5S top traders, net $+1.9M"
+      "smart_money": "2L/2S top traders, net $-0.1M"
     }
   ],
   "smart_money_candidates": [
     {
+      "symbol": "xyz:XYZ100",
+      "side": "long",
+      "price": 27888.5,
+      "score": 1.8,
+      "smart_money": "8L/2S top traders, net $+49.3M",
+      "atr_pct": 0.231,
+      "trend": "close 27,889.00 vs 50h EMA 27,433.01",
+      "funding_hourly_pct": -0.00109,
+      "volume_24h": 519239866
+    },
+    {
       "symbol": "xyz:SKHY",
       "side": "long",
-      "price": 132.075,
+      "price": 132.035,
       "score": 1.5,
       "smart_money": "5L/0S top traders, net $+14.0M",
-      "atr_pct": 0.547,
-      "trend": "close 132.13 vs 50h EMA 130.50",
+      "atr_pct": 0.52,
+      "trend": "close 132.03 vs 50h EMA 130.55",
       "funding_hourly_pct": 0.00063,
-      "volume_24h": 24850694
+      "volume_24h": 24559759
     },
     {
       "symbol": "xyz:CBRS",
       "side": "long",
-      "price": 142.89,
+      "price": 142.895,
       "score": 0.53,
       "smart_money": "4L/0S top traders, net $+1.3M",
-      "atr_pct": 0.738,
-      "trend": "close 142.89 vs 50h EMA 137.41",
-      "funding_hourly_pct": 0.00161,
-      "volume_24h": 7007688
+      "atr_pct": 0.693,
+      "trend": "close 142.94 vs 50h EMA 137.62",
+      "funding_hourly_pct": 0.00063,
+      "volume_24h": 6957242
     },
     {
       "symbol": "xyz:MSTR",
       "side": "long",
-      "price": 62.183,
+      "price": 62.213,
       "score": 0.524,
       "smart_money": "3L/0S top traders, net $+2.2M",
-      "atr_pct": 1.176,
-      "trend": "close 62.2140 vs 50h EMA 58.8627",
-      "funding_hourly_pct": 0.00883,
-      "volume_24h": 13556919
+      "atr_pct": 1.116,
+      "trend": "close 62.2820 vs 50h EMA 58.9800",
+      "funding_hourly_pct": -0.00144,
+      "volume_24h": 13555034
     },
     {
       "symbol": "xyz:PLTR",
       "side": "long",
-      "price": 205.39,
+      "price": 205.17,
       "score": 0.365,
       "smart_money": "3L/0S top traders, net $+0.6M",
-      "atr_pct": 0.374,
-      "trend": "close 205.36 vs 50h EMA 198.11",
-      "funding_hourly_pct": 0.00177,
-      "volume_24h": 5077413
+      "atr_pct": 0.35,
+      "trend": "close 205.30 vs 50h EMA 198.39",
+      "funding_hourly_pct": -0.00127,
+      "volume_24h": 5072323
     }
   ],
-  "skipped_as_correlated": [
-    {
-      "symbol": "xyz:XYZ100",
-      "side": "long",
-      "score": 1.8,
-      "moves_with": [
-        "xyz:GOOGL (corr 0.76)"
-      ]
-    }
-  ],
+  "skipped_as_correlated": [],
   "exit_suggestions": [],
   "errors": []
 }
