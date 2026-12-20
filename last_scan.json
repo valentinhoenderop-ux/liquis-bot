@@ -1,85 +1,102 @@
 {
-  "at": "2026-12-20T18:08:41+01:00",
+  "at": "2026-12-20T19:08:39+01:00",
   "markets_scanned": 36,
   "smart_money_snapshot": true,
-  "candidates": [],
+  "candidates": [
+    {
+      "symbol": "STRK",
+      "side": "long",
+      "score": 0.2,
+      "price": 0.05301,
+      "atr": 0.001667498505174073,
+      "atr_pct": 3.139,
+      "stop": 0.049675002989651856,
+      "breakout_level": 0.05227,
+      "trend_atr": 1.38,
+      "breakout_atr": 0.51,
+      "funding_hourly_pct": -0.01014,
+      "volume_24h": 9961338,
+      "smart_money_view": "opposes",
+      "smart_money": "0L/3S top traders, net $-0.6M"
+    }
+  ],
   "smart_money_candidates": [
     {
       "symbol": "WLD",
       "side": "short",
-      "price": 0.24581,
-      "score": 0.668,
+      "price": 0.24668,
+      "score": 0.669,
       "smart_money": "0L/5S top traders, net $-1.7M",
-      "atr_pct": 1.761,
-      "trend": "close 0.24605 vs 50h EMA 0.24848",
+      "atr_pct": 1.726,
+      "trend": "close 0.2476 vs 50h EMA 0.24843",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 7924604
+      "volume_24h": 7645697
     },
     {
       "symbol": "MON",
       "side": "short",
-      "price": 0.008321,
-      "score": 0.6,
+      "price": 0.00826,
+      "score": 0.599,
       "smart_money": "0L/5S top traders, net $-1.0M",
-      "atr_pct": 1.586,
-      "trend": "close 0.008334 vs 50h EMA 0.00848388",
-      "funding_hourly_pct": -0.00162,
-      "volume_24h": 2350563
+      "atr_pct": 1.569,
+      "trend": "close 0.008274 vs 50h EMA 0.0084757",
+      "funding_hourly_pct": 0.00049,
+      "volume_24h": 2290689
     },
     {
       "symbol": "XPL",
       "side": "short",
-      "price": 0.025228,
+      "price": 0.025259,
       "score": 0.594,
       "smart_money": "1L/5S top traders, net $-0.9M",
-      "atr_pct": 1.512,
-      "trend": "close 0.025149 vs 50h EMA 0.0255846",
+      "atr_pct": 1.477,
+      "trend": "close 0.025323 vs 50h EMA 0.0255688",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 2967651
+      "volume_24h": 2902558
     },
     {
       "symbol": "xyz:MSTR",
       "side": "long",
-      "price": 61.49,
+      "price": 61.547,
       "score": 0.535,
       "smart_money": "3L/0S top traders, net $+2.4M",
-      "atr_pct": 0.846,
-      "trend": "close 61.3940 vs 50h EMA 60.6533",
-      "funding_hourly_pct": 0.03224,
-      "volume_24h": 4923600
+      "atr_pct": 0.82,
+      "trend": "close 61.4230 vs 50h EMA 60.6875",
+      "funding_hourly_pct": 0.00063,
+      "volume_24h": 4824520
     },
     {
       "symbol": "FARTCOIN",
       "side": "short",
-      "price": 0.06641,
+      "price": 0.06624,
       "score": 0.428,
       "smart_money": "1L/4S top traders, net $-0.3M",
-      "atr_pct": 1.498,
-      "trend": "close 0.06636 vs 50h EMA 0.0676837",
+      "atr_pct": 1.489,
+      "trend": "close 0.06645 vs 50h EMA 0.0676217",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 2399159
+      "volume_24h": 2334167
     },
     {
       "symbol": "xyz:SMSN",
       "side": "short",
-      "price": 133.26,
-      "score": 0.403,
+      "price": 133.645,
+      "score": 0.404,
       "smart_money": "0L/3S top traders, net $-1.0M",
-      "atr_pct": 0.315,
-      "trend": "close 133.25 vs 50h EMA 133.74",
+      "atr_pct": 0.324,
+      "trend": "close 133.65 vs 50h EMA 133.74",
       "funding_hourly_pct": 0.00063,
-      "volume_24h": 1488359
+      "volume_24h": 1475258
     },
     {
-      "symbol": "ZRO",
+      "symbol": "ASTER",
       "side": "short",
-      "price": 0.70756,
-      "score": 0.368,
-      "smart_money": "0L/3S top traders, net $-0.7M",
-      "atr_pct": 1.525,
-      "trend": "close 0.70475 vs 50h EMA 0.705804",
-      "funding_hourly_pct": 0.00246,
-      "volume_24h": 2182606
+      "price": 0.39745,
+      "score": 0.367,
+      "smart_money": "1L/3S top traders, net $-0.7M",
+      "atr_pct": 1.709,
+      "trend": "close 0.39683 vs 50h EMA 0.403452",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 2661926
     }
   ],
   "skipped_as_correlated": [],
