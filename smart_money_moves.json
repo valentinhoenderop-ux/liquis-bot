@@ -1,5 +1,55 @@
 [
   {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:CBRS",
+    "action": "flipped to",
+    "side": "short",
+    "notional": 65645,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 9597879,
+    "at": "2026-12-20T23:08:28+01:00"
+  },
+  {
+    "trader": "0xdc519874",
+    "symbol": "xyz:GOOGL",
+    "action": "opened",
+    "side": "long",
+    "notional": 63147,
+    "pct_of_account": 5.6,
+    "trader_month_pnl": 2525848,
+    "at": "2026-12-20T23:08:28+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "xyz:AAPL",
+    "action": "cut",
+    "side": "short",
+    "notional": 2239,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 15885189,
+    "at": "2026-12-20T23:08:28+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "INJ",
+    "action": "flipped to",
+    "side": "long",
+    "notional": 5,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 15885189,
+    "at": "2026-12-20T23:08:28+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "TRB",
+    "action": "cut",
+    "side": "short",
+    "notional": 0,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 15885189,
+    "at": "2026-12-20T23:08:28+01:00"
+  },
+  {
     "trader": "0xaf0fdd39",
     "symbol": "ETH",
     "action": "closed",
@@ -2948,55 +2998,5 @@
     "pct_of_account": 0.0,
     "trader_month_pnl": 25325898,
     "at": "2026-12-18T15:08:21+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "PEOPLE",
-    "action": "added to",
-    "side": "short",
-    "notional": 50,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 25325898,
-    "at": "2026-12-18T15:08:21+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "ME",
-    "action": "cut",
-    "side": "short",
-    "notional": 6,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 25325898,
-    "at": "2026-12-18T15:08:21+01:00"
-  },
-  {
-    "trader": "0x024294c5",
-    "symbol": "xyz:SPCX",
-    "action": "added to",
-    "side": "long",
-    "notional": 227639,
-    "pct_of_account": 1.6,
-    "trader_month_pnl": 5212243,
-    "at": "2026-12-18T14:08:22+01:00"
-  },
-  {
-    "trader": "BobbyBigSize",
-    "symbol": "xyz:SKHX",
-    "action": "flipped to",
-    "side": "short",
-    "notional": 120815,
-    "pct_of_account": 0.3,
-    "trader_month_pnl": 37329363,
-    "at": "2026-12-18T14:08:22+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "MNT",
-    "action": "cut",
-    "side": "long",
-    "notional": 317,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 25325898,
-    "at": "2026-12-18T14:08:22+01:00"
   }
 ]
