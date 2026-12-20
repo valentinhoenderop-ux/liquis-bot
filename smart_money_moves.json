@@ -2,6 +2,26 @@
   {
     "trader": "0xaf0fdd39",
     "symbol": "ETH",
+    "action": "closed",
+    "side": "long",
+    "notional": 1597402,
+    "pct_of_account": 26.4,
+    "trader_month_pnl": 2762333,
+    "at": "2026-12-20T22:08:24+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:CBRS",
+    "action": "cut",
+    "side": "long",
+    "notional": 1510,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 9597879,
+    "at": "2026-12-20T22:08:24+01:00"
+  },
+  {
+    "trader": "0xaf0fdd39",
+    "symbol": "ETH",
     "action": "cut",
     "side": "long",
     "notional": 1597402,
@@ -2978,25 +2998,5 @@
     "pct_of_account": 0.0,
     "trader_month_pnl": 25325898,
     "at": "2026-12-18T14:08:22+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "PEOPLE",
-    "action": "cut",
-    "side": "short",
-    "notional": 0,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 25325898,
-    "at": "2026-12-18T14:08:22+01:00"
-  },
-  {
-    "trader": "0xe657c2b5",
-    "symbol": "xyz:SOFTBANK",
-    "action": "added to",
-    "side": "long",
-    "notional": 1111827,
-    "pct_of_account": 14.5,
-    "trader_month_pnl": 4138446,
-    "at": "2026-12-18T13:08:18+01:00"
   }
 ]
