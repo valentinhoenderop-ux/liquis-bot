@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-20T10:08:40+01:00",
+  "at": "2026-12-20T11:08:44+01:00",
   "markets_scanned": 33,
   "smart_money_snapshot": true,
   "candidates": [],
@@ -7,35 +7,35 @@
     {
       "symbol": "MON",
       "side": "short",
-      "price": 0.008321,
-      "score": 0.599,
+      "price": 0.00834,
+      "score": 0.6,
       "smart_money": "0L/5S top traders, net $-1.0M",
-      "atr_pct": 1.665,
-      "trend": "close 0.008349 vs 50h EMA 0.00855881",
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 3594242
+      "atr_pct": 1.61,
+      "trend": "close 0.008302 vs 50h EMA 0.0085489",
+      "funding_hourly_pct": -0.00355,
+      "volume_24h": 3564446
     },
     {
       "symbol": "xyz:MSTR",
       "side": "long",
-      "price": 61.046,
+      "price": 60.97,
       "score": 0.518,
       "smart_money": "3L/0S top traders, net $+2.2M",
-      "atr_pct": 0.673,
-      "trend": "close 61.1610 vs 50h EMA 60.5022",
-      "funding_hourly_pct": 0.00063,
-      "volume_24h": 1902798
+      "atr_pct": 0.672,
+      "trend": "close 60.9190 vs 50h EMA 60.5117",
+      "funding_hourly_pct": -0.0061,
+      "volume_24h": 1935230
     },
     {
-      "symbol": "ASTER",
+      "symbol": "xyz:SMSN",
       "side": "short",
-      "price": 0.4033,
-      "score": 0.368,
-      "smart_money": "1L/3S top traders, net $-0.7M",
-      "atr_pct": 0.705,
-      "trend": "close 0.40386 vs 50h EMA 0.40457",
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 1143040
+      "price": 133.015,
+      "score": 0.403,
+      "smart_money": "0L/3S top traders, net $-1.0M",
+      "atr_pct": 0.245,
+      "trend": "close 133.08 vs 50h EMA 133.87",
+      "funding_hourly_pct": -0.01387,
+      "volume_24h": 1008895
     }
   ],
   "skipped_as_correlated": [],
