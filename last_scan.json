@@ -1,74 +1,63 @@
 {
-  "at": "2026-12-20T12:08:34+01:00",
+  "at": "2026-12-20T13:08:31+01:00",
   "markets_scanned": 34,
   "smart_money_snapshot": true,
   "candidates": [],
   "smart_money_candidates": [
     {
-      "symbol": "BTC",
-      "side": "short",
-      "price": 46390.5,
-      "score": 3.4,
-      "smart_money": "4L/24S top traders, net $-293.3M",
-      "atr_pct": 0.635,
-      "trend": "close 46,368.00 vs 50h EMA 46,400.05",
-      "funding_hourly_pct": -6e-05,
-      "volume_24h": 1346144771
-    },
-    {
       "symbol": "MON",
       "side": "short",
-      "price": 0.008314,
-      "score": 0.599,
+      "price": 0.008332,
+      "score": 0.6,
       "smart_money": "0L/5S top traders, net $-1.0M",
-      "atr_pct": 1.553,
-      "trend": "close 0.008295 vs 50h EMA 0.00853783",
-      "funding_hourly_pct": -0.00187,
-      "volume_24h": 2443693
+      "atr_pct": 1.53,
+      "trend": "close 0.008333 vs 50h EMA 0.0085292",
+      "funding_hourly_pct": -0.00114,
+      "volume_24h": 2271845
     },
     {
       "symbol": "xyz:MSTR",
       "side": "long",
-      "price": 60.839,
-      "score": 0.517,
+      "price": 61.006,
+      "score": 0.518,
       "smart_money": "3L/0S top traders, net $+2.2M",
-      "atr_pct": 0.659,
-      "trend": "close 60.7570 vs 50h EMA 60.5218",
-      "funding_hourly_pct": -0.00545,
-      "volume_24h": 1915256
+      "atr_pct": 0.64,
+      "trend": "close 60.9710 vs 50h EMA 60.5360",
+      "funding_hourly_pct": 0.00063,
+      "volume_24h": 1890977
     },
     {
       "symbol": "FARTCOIN",
       "side": "short",
-      "price": 0.06723,
-      "score": 0.429,
+      "price": 0.06713,
+      "score": 0.428,
       "smart_money": "1L/4S top traders, net $-0.3M",
-      "atr_pct": 1.236,
-      "trend": "close 0.06733 vs 50h EMA 0.06788",
+      "atr_pct": 1.219,
+      "trend": "close 0.06708 vs 50h EMA 0.0678566",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 1564730
+      "volume_24h": 1587490
     },
     {
       "symbol": "xyz:SMSN",
       "side": "short",
-      "price": 133.07,
+      "price": 133.135,
       "score": 0.403,
       "smart_money": "0L/3S top traders, net $-1.0M",
-      "atr_pct": 0.242,
-      "trend": "close 133.15 vs 50h EMA 133.84",
-      "funding_hourly_pct": -0.00678,
-      "volume_24h": 1028711
+      "atr_pct": 0.245,
+      "trend": "close 133.15 vs 50h EMA 133.81",
+      "funding_hourly_pct": -0.00137,
+      "volume_24h": 1126056
     },
     {
       "symbol": "ASTER",
       "side": "short",
-      "price": 0.400175,
+      "price": 0.40002,
       "score": 0.367,
       "smart_money": "1L/3S top traders, net $-0.7M",
-      "atr_pct": 0.704,
-      "trend": "close 0.4002 vs 50h EMA 0.404342",
+      "atr_pct": 0.688,
+      "trend": "close 0.40053 vs 50h EMA 0.404243",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 1130997
+      "volume_24h": 1139088
     }
   ],
   "skipped_as_correlated": [],
