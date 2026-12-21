@@ -1,5 +1,55 @@
 [
   {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:SPCX",
+    "action": "added to",
+    "side": "short",
+    "notional": 95461,
+    "pct_of_account": 0.3,
+    "trader_month_pnl": 5958296,
+    "at": "2026-12-21T23:11:41+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:COIN",
+    "action": "added to",
+    "side": "short",
+    "notional": 78943,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 5958296,
+    "at": "2026-12-21T23:11:41+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:DRAM",
+    "action": "added to",
+    "side": "long",
+    "notional": 40271,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 5958296,
+    "at": "2026-12-21T23:11:41+01:00"
+  },
+  {
+    "trader": "0xfe7ce058",
+    "symbol": "xyz:BB",
+    "action": "cut",
+    "side": "short",
+    "notional": 5570,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 5702880,
+    "at": "2026-12-21T23:11:41+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "ONDO",
+    "action": "added to",
+    "side": "long",
+    "notional": 5224,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 5958296,
+    "at": "2026-12-21T23:11:41+01:00"
+  },
+  {
     "trader": "0x1116b5fc",
     "symbol": "BTC",
     "action": "closed",
@@ -2948,55 +2998,5 @@
     "pct_of_account": 0.0,
     "trader_month_pnl": 15885189,
     "at": "2026-12-20T19:08:21+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "INJ",
-    "action": "cut",
-    "side": "short",
-    "notional": 45,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 15885189,
-    "at": "2026-12-20T19:08:21+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "XTEN",
-    "action": "added to",
-    "side": "long",
-    "notional": 16,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 15885189,
-    "at": "2026-12-20T19:08:21+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:SPCX",
-    "action": "added to",
-    "side": "short",
-    "notional": 251863,
-    "pct_of_account": 0.5,
-    "trader_month_pnl": 3895666,
-    "at": "2026-12-20T18:08:23+01:00"
-  },
-  {
-    "trader": "0x8af700ba",
-    "symbol": "ONDO",
-    "action": "cut",
-    "side": "short",
-    "notional": 5439,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 3485897,
-    "at": "2026-12-20T18:08:23+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "ALT",
-    "action": "added to",
-    "side": "long",
-    "notional": 849,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 15885189,
-    "at": "2026-12-20T18:08:23+01:00"
   }
 ]
