@@ -1,5 +1,45 @@
 [
   {
+    "trader": "0xfe7ce058",
+    "symbol": "xyz:NVDA",
+    "action": "cut",
+    "side": "short",
+    "notional": 186980,
+    "pct_of_account": 0.7,
+    "trader_month_pnl": 5702880,
+    "at": "2026-12-22T05:08:25+01:00"
+  },
+  {
+    "trader": "0xf64c86a7",
+    "symbol": "xyz:DRAM",
+    "action": "opened",
+    "side": "long",
+    "notional": 128859,
+    "pct_of_account": 4.4,
+    "trader_month_pnl": 3777170,
+    "at": "2026-12-22T05:08:25+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "xyz:MSFT",
+    "action": "cut",
+    "side": "long",
+    "notional": 6552,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 12396630,
+    "at": "2026-12-22T05:08:25+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "xyz:SKHX",
+    "action": "cut",
+    "side": "short",
+    "notional": 7,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 12396630,
+    "at": "2026-12-22T05:08:25+01:00"
+  },
+  {
     "trader": "0xfc27136e",
     "symbol": "xyz:SKHX",
     "action": "added to",
@@ -2957,46 +2997,6 @@
     "notional": 23347,
     "pct_of_account": 0.1,
     "trader_month_pnl": 9597879,
-    "at": "2026-12-21T02:08:15+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "xyz:AAPL",
-    "action": "flipped to",
-    "side": "short",
-    "notional": 13879,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 15885189,
-    "at": "2026-12-21T02:08:15+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:BABA",
-    "action": "cut",
-    "side": "short",
-    "notional": 12170,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 9597879,
-    "at": "2026-12-21T02:08:15+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "xyz:BRENTOIL",
-    "action": "added to",
-    "side": "short",
-    "notional": 10819,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 15885189,
-    "at": "2026-12-21T02:08:15+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "NOT",
-    "action": "opened",
-    "side": "long",
-    "notional": 579,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 15885189,
     "at": "2026-12-21T02:08:15+01:00"
   }
 ]
