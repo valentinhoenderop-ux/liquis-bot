@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T20:08:50+01:00",
+  "at": "2026-12-22T21:08:50+01:00",
   "markets_scanned": 50,
   "smart_money_snapshot": true,
   "candidates": [],
@@ -7,57 +7,68 @@
     {
       "symbol": "BTC",
       "side": "short",
-      "price": 45187.5,
+      "price": 45516.5,
       "score": 2.9,
-      "smart_money": "5L/19S top traders, net $-271.9M",
-      "atr_pct": 0.883,
-      "trend": "close 45,290.00 vs 50h EMA 45,466.88",
-      "funding_hourly_pct": 0.00052,
-      "volume_24h": 2641775234
+      "smart_money": "5L/19S top traders, net $-274.0M",
+      "atr_pct": 0.879,
+      "trend": "close 45,433.00 vs 50h EMA 45,465.81",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 2675372679
     },
     {
-      "symbol": "XMR",
-      "side": "short",
-      "price": 371.1,
-      "score": 0.783,
-      "smart_money": "1L/4S top traders, net $-3.8M",
-      "atr_pct": 1.411,
-      "trend": "close 370.00 vs 50h EMA 371.20",
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 17501167
+      "symbol": "xyz:AAPL",
+      "side": "long",
+      "price": 341.245,
+      "score": 1.3,
+      "smart_money": "3L/1S top traders, net $+15.1M",
+      "atr_pct": 0.34,
+      "trend": "close 341.52 vs 50h EMA 341.25",
+      "funding_hourly_pct": 0.00063,
+      "volume_24h": 26640007
     },
     {
       "symbol": "WLD",
       "side": "short",
-      "price": 0.2342,
-      "score": 0.661,
+      "price": 0.23632,
+      "score": 0.663,
       "smart_money": "0L/5S top traders, net $-1.6M",
-      "atr_pct": 2.478,
-      "trend": "close 0.23462 vs 50h EMA 0.241822",
-      "funding_hourly_pct": -0.00553,
-      "volume_24h": 19087633
+      "atr_pct": 2.384,
+      "trend": "close 0.2358 vs 50h EMA 0.241568",
+      "funding_hourly_pct": -0.00541,
+      "volume_24h": 19142092
     },
     {
       "symbol": "XPL",
       "side": "short",
-      "price": 0.022295,
-      "score": 0.577,
+      "price": 0.022717,
+      "score": 0.578,
       "smart_money": "1L/5S top traders, net $-0.8M",
-      "atr_pct": 1.486,
-      "trend": "close 0.022257 vs 50h EMA 0.0233613",
+      "atr_pct": 1.464,
+      "trend": "close 0.022499 vs 50h EMA 0.0233272",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 2467979
+      "volume_24h": 2442878
+    },
+    {
+      "symbol": "STRK",
+      "side": "short",
+      "price": 0.04842,
+      "score": 0.54,
+      "smart_money": "0L/4S top traders, net $-1.4M",
+      "atr_pct": 3.03,
+      "trend": "close 0.04846 vs 50h EMA 0.0487311",
+      "funding_hourly_pct": -0.00657,
+      "volume_24h": 10464902
     },
     {
       "symbol": "FARTCOIN",
       "side": "short",
-      "price": 0.06104,
+      "price": 0.06214,
       "score": 0.426,
       "smart_money": "1L/4S top traders, net $-0.3M",
-      "atr_pct": 1.209,
-      "trend": "close 0.06114 vs 50h EMA 0.0638116",
+      "atr_pct": 1.253,
+      "trend": "close 0.06176 vs 50h EMA 0.0637446",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 1083567
+      "volume_24h": 1316297
     }
   ],
   "skipped_as_correlated": [
@@ -66,29 +77,21 @@
       "side": "short",
       "score": 2.3,
       "moves_with": [
-        "BTC (corr 0.91)"
+        "BTC (corr 0.92)"
       ]
     },
     {
       "symbol": "AAVE",
       "side": "short",
-      "score": 1.273,
+      "score": 1.278,
       "moves_with": [
         "BTC (corr 0.82)"
       ]
     },
     {
-      "symbol": "DOGE",
-      "side": "short",
-      "score": 0.649,
-      "moves_with": [
-        "BTC (corr 0.88)"
-      ]
-    },
-    {
       "symbol": "UNI",
       "side": "short",
-      "score": 0.559,
+      "score": 0.56,
       "moves_with": [
         "BTC (corr 0.79)"
       ]
@@ -104,7 +107,7 @@
     {
       "symbol": "LINK",
       "side": "short",
-      "score": 0.449,
+      "score": 0.45,
       "moves_with": [
         "BTC (corr 0.85)"
       ]
