@@ -77,3 +77,7 @@
 ## William R. Timmons: filing 20038054, filed 2026-12-15 (found 2026-12-17 00:08)
 [PDF](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf)
 - 2026-11-17 **sale** Space Exploration Technologies Corp. - Class A Common Stock (SPCX, ST), $50,001 - $100,000
+
+## Jared Moskowitz: filing 20037985, filed 2026-12-21 (found 2026-12-22 23:08)
+[PDF](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf)
+- 2026-11-06 **partial sale** Amazon.com, Inc. - Common Stock (AMZN, ST), $100,001 - $250,000
