@@ -1,5 +1,55 @@
 [
   {
+    "trader": "0x469e9a7f",
+    "symbol": "ETH",
+    "action": "added to",
+    "side": "short",
+    "notional": 3800927,
+    "pct_of_account": 67.9,
+    "trader_month_pnl": 4543327,
+    "at": "2026-12-23T05:08:32+01:00"
+  },
+  {
+    "trader": "0xe867fbda",
+    "symbol": "ZEC",
+    "action": "closed",
+    "side": "long",
+    "notional": 364855,
+    "pct_of_account": 162.7,
+    "trader_month_pnl": 5630884,
+    "at": "2026-12-23T05:08:32+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:SKHX",
+    "action": "cut",
+    "side": "long",
+    "notional": 58493,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 6904580,
+    "at": "2026-12-23T05:08:32+01:00"
+  },
+  {
+    "trader": "0xfe7ce058",
+    "symbol": "xyz:SOXS",
+    "action": "flipped to",
+    "side": "long",
+    "notional": 7855,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 5188863,
+    "at": "2026-12-23T05:08:32+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "RESOLV",
+    "action": "cut",
+    "side": "short",
+    "notional": 84,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 15580278,
+    "at": "2026-12-23T05:08:32+01:00"
+  },
+  {
     "trader": "0xe867fbda",
     "symbol": "BTC",
     "action": "cut",
@@ -2947,56 +2997,6 @@
     "notional": 133389,
     "pct_of_account": 0.4,
     "trader_month_pnl": 5958296,
-    "at": "2026-12-21T17:08:16+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:AVGO",
-    "action": "added to",
-    "side": "short",
-    "notional": 103808,
-    "pct_of_account": 0.3,
-    "trader_month_pnl": 5958296,
-    "at": "2026-12-21T17:08:16+01:00"
-  },
-  {
-    "trader": "0xfe7ce058",
-    "symbol": "xyz:WULF",
-    "action": "added to",
-    "side": "short",
-    "notional": 70823,
-    "pct_of_account": 0.2,
-    "trader_month_pnl": 5702880,
-    "at": "2026-12-21T17:08:16+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:EWT",
-    "action": "added to",
-    "side": "short",
-    "notional": 31868,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 5958296,
-    "at": "2026-12-21T17:08:16+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "xyz:XYZ100",
-    "action": "added to",
-    "side": "long",
-    "notional": 19831,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 12396630,
-    "at": "2026-12-21T17:08:16+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "AERO",
-    "action": "added to",
-    "side": "long",
-    "notional": 12669,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 12396630,
     "at": "2026-12-21T17:08:16+01:00"
   }
 ]
