@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T05:09:09+01:00",
+  "at": "2026-12-23T06:08:48+01:00",
   "markets_scanned": 51,
   "smart_money_snapshot": true,
   "candidates": [],
@@ -7,35 +7,35 @@
     {
       "symbol": "AAVE",
       "side": "short",
-      "price": 89.826,
-      "score": 1.27,
+      "price": 90.132,
+      "score": 1.272,
       "smart_money": "1L/4S top traders, net $-8.7M",
-      "atr_pct": 1.423,
-      "trend": "close 89.6980 vs 50h EMA 92.0908",
-      "funding_hourly_pct": -0.00391,
-      "volume_24h": 8329802
+      "atr_pct": 1.405,
+      "trend": "close 90.2320 vs 50h EMA 92.0288",
+      "funding_hourly_pct": -0.00483,
+      "volume_24h": 8524221
     },
     {
       "symbol": "XMR",
       "side": "short",
-      "price": 369.025,
-      "score": 0.748,
+      "price": 372.495,
+      "score": 0.75,
       "smart_money": "1L/4S top traders, net $-3.5M",
-      "atr_pct": 1.738,
-      "trend": "close 368.51 vs 50h EMA 372.72",
+      "atr_pct": 1.721,
+      "trend": "close 372.33 vs 50h EMA 372.78",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 22749584
+      "volume_24h": 22703614
     },
     {
       "symbol": "WLD",
       "side": "short",
-      "price": 0.24014,
-      "score": 0.665,
+      "price": 0.2437,
+      "score": 0.668,
       "smart_money": "0L/5S top traders, net $-1.7M",
-      "atr_pct": 2.535,
-      "trend": "close 0.23969 vs 50h EMA 0.242711",
-      "funding_hourly_pct": -0.00588,
-      "volume_24h": 22207569
+      "atr_pct": 2.474,
+      "trend": "close 0.24244 vs 50h EMA 0.242683",
+      "funding_hourly_pct": -0.00614,
+      "volume_24h": 21911496
     }
   ],
   "skipped_as_correlated": [
@@ -44,7 +44,7 @@
       "side": "short",
       "score": 0.56,
       "moves_with": [
-        "AAVE (corr 0.89)"
+        "AAVE (corr 0.88)"
       ]
     },
     {
@@ -66,7 +66,7 @@
     {
       "symbol": "ZRO",
       "side": "short",
-      "score": 0.359,
+      "score": 0.358,
       "moves_with": [
         "AAVE (corr 0.83)"
       ]
