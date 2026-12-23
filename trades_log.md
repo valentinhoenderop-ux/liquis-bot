@@ -81,3 +81,9 @@
 ## Jared Moskowitz: filing 20037985, filed 2026-12-21 (found 2026-12-22 23:08)
 [PDF](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf)
 - 2026-11-06 **partial sale** Amazon.com, Inc. - Common Stock (AMZN, ST), $100,001 - $250,000
+
+## Kevin Hern: filing 20038076, filed 2026-12-22 (found 2026-12-23 21:09)
+[PDF](https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf)
+- 2026-12-14 **partial sale** Rockwell Automation, Inc. Common Stock (ROK, ST), $100,001 - $250,000
+- 2026-12-15 **sale** Rockwell Automation, Inc. Common Stock (ROK, ST), $100,001 - $250,000
+- 2026-11-27 **partial sale** Rockwell Automation, Inc. Common Stock (ROK, ST), $100,001 - $250,000
