@@ -1,5 +1,35 @@
 [
   {
+    "trader": "0xe657c2b5",
+    "symbol": "xyz:XYZ100",
+    "action": "added to",
+    "side": "long",
+    "notional": 5864325,
+    "pct_of_account": 69.4,
+    "trader_month_pnl": 7059337,
+    "at": "2026-12-23T20:08:28+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "ENA",
+    "action": "added to",
+    "side": "short",
+    "notional": 110332,
+    "pct_of_account": 0.3,
+    "trader_month_pnl": 5582989,
+    "at": "2026-12-23T20:08:28+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "ONDO",
+    "action": "cut",
+    "side": "long",
+    "notional": 2445,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 5582989,
+    "at": "2026-12-23T20:08:28+01:00"
+  },
+  {
     "trader": "0x007d76ee",
     "symbol": "BTC",
     "action": "added to",
@@ -2968,35 +2998,5 @@
     "pct_of_account": 0.0,
     "trader_month_pnl": 12396630,
     "at": "2026-12-22T08:08:20+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:SMSN",
-    "action": "added to",
-    "side": "long",
-    "notional": 1600390,
-    "pct_of_account": 4.5,
-    "trader_month_pnl": 5958296,
-    "at": "2026-12-22T07:08:19+01:00"
-  },
-  {
-    "trader": "0xfe7ce058",
-    "symbol": "xyz:NVDA",
-    "action": "flipped to",
-    "side": "long",
-    "notional": 636693,
-    "pct_of_account": 2.3,
-    "trader_month_pnl": 5702880,
-    "at": "2026-12-22T07:08:19+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:SKHY",
-    "action": "cut",
-    "side": "long",
-    "notional": 163174,
-    "pct_of_account": 0.5,
-    "trader_month_pnl": 5958296,
-    "at": "2026-12-22T07:08:19+01:00"
   }
 ]
