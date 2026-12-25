@@ -2,6 +2,36 @@
   {
     "trader": "\u61a8\u5df4\u5c0f\u9f99",
     "symbol": "ZEC",
+    "action": "added to",
+    "side": "short",
+    "notional": 871784,
+    "pct_of_account": 65.3,
+    "trader_month_pnl": 3951261,
+    "at": "2026-12-25T07:08:26+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "BCH",
+    "action": "added to",
+    "side": "long",
+    "notional": 29016,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 10612889,
+    "at": "2026-12-25T07:08:26+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "MNT",
+    "action": "cut",
+    "side": "long",
+    "notional": 4955,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 10612889,
+    "at": "2026-12-25T07:08:26+01:00"
+  },
+  {
+    "trader": "\u61a8\u5df4\u5c0f\u9f99",
+    "symbol": "ZEC",
     "action": "opened",
     "side": "short",
     "notional": 12697,
@@ -2968,35 +2998,5 @@
     "pct_of_account": 0.0,
     "trader_month_pnl": 4990639,
     "at": "2026-12-23T16:08:21+01:00"
-  },
-  {
-    "trader": "0xb695651d",
-    "symbol": "VVV",
-    "action": "cut",
-    "side": "short",
-    "notional": 99,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 9030399,
-    "at": "2026-12-23T16:08:21+01:00"
-  },
-  {
-    "trader": "0xb695651d",
-    "symbol": "XMR",
-    "action": "cut",
-    "side": "short",
-    "notional": 6,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 9030399,
-    "at": "2026-12-23T16:08:21+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "xyz:GOLD",
-    "action": "added to",
-    "side": "short",
-    "notional": 44904,
-    "pct_of_account": 0.3,
-    "trader_month_pnl": 13743704,
-    "at": "2026-12-23T15:08:26+01:00"
   }
 ]
