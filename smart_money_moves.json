@@ -2,6 +2,36 @@
   {
     "trader": "0xfc667adb",
     "symbol": "BTC",
+    "action": "flipped to",
+    "side": "long",
+    "notional": 91917,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 7195064,
+    "at": "2026-12-25T12:08:28+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "xyz:SP500",
+    "action": "added to",
+    "side": "short",
+    "notional": 24977,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 10612889,
+    "at": "2026-12-25T12:08:28+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:COIN",
+    "action": "added to",
+    "side": "short",
+    "notional": 22606,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 10466076,
+    "at": "2026-12-25T12:08:28+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "BTC",
     "action": "cut",
     "side": "short",
     "notional": 33631,
@@ -2967,36 +2997,6 @@
     "notional": 66767,
     "pct_of_account": 0.2,
     "trader_month_pnl": 5582989,
-    "at": "2026-12-23T17:08:29+01:00"
-  },
-  {
-    "trader": "0xfe7ce058",
-    "symbol": "xyz:TQQQ",
-    "action": "added to",
-    "side": "short",
-    "notional": 5986,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 4990639,
-    "at": "2026-12-23T17:08:29+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "RESOLV",
-    "action": "added to",
-    "side": "short",
-    "notional": 1073,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 13743704,
-    "at": "2026-12-23T17:08:29+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "BIGTIME",
-    "action": "flipped to",
-    "side": "short",
-    "notional": 2,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 13743704,
     "at": "2026-12-23T17:08:29+01:00"
   }
 ]
