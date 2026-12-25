@@ -1,5 +1,55 @@
 [
   {
+    "trader": "0xe657c2b5",
+    "symbol": "BTC",
+    "action": "added to",
+    "side": "long",
+    "notional": 9955800,
+    "pct_of_account": 94.3,
+    "trader_month_pnl": 9489880,
+    "at": "2026-12-25T14:08:21+01:00"
+  },
+  {
+    "trader": "0xe867fbda",
+    "symbol": "BTC",
+    "action": "opened",
+    "side": "short",
+    "notional": 248963,
+    "pct_of_account": 481.5,
+    "trader_month_pnl": 5581580,
+    "at": "2026-12-25T14:08:21+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:MU",
+    "action": "added to",
+    "side": "long",
+    "notional": 49353,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 10466076,
+    "at": "2026-12-25T14:08:21+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:USAR",
+    "action": "cut",
+    "side": "short",
+    "notional": 38676,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 10466076,
+    "at": "2026-12-25T14:08:21+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:COIN",
+    "action": "cut",
+    "side": "short",
+    "notional": 2342,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 10466076,
+    "at": "2026-12-25T14:08:21+01:00"
+  },
+  {
     "trader": "0xfc667adb",
     "symbol": "BTC",
     "action": "added to",
@@ -2948,55 +2998,5 @@
     "pct_of_account": 0.0,
     "trader_month_pnl": 5582989,
     "at": "2026-12-23T18:08:23+01:00"
-  },
-  {
-    "trader": "0xfe7ce058",
-    "symbol": "xyz:TQQQ",
-    "action": "added to",
-    "side": "short",
-    "notional": 10934,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 4990639,
-    "at": "2026-12-23T18:08:23+01:00"
-  },
-  {
-    "trader": "0x1116b5fc",
-    "symbol": "xyz:ANT",
-    "action": "added to",
-    "side": "short",
-    "notional": 6274994,
-    "pct_of_account": 139.0,
-    "trader_month_pnl": 2655130,
-    "at": "2026-12-23T17:08:29+01:00"
-  },
-  {
-    "trader": "0xe657c2b5",
-    "symbol": "xyz:SPCX",
-    "action": "opened",
-    "side": "long",
-    "notional": 2546353,
-    "pct_of_account": 31.1,
-    "trader_month_pnl": 7059337,
-    "at": "2026-12-23T17:08:29+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:KORU",
-    "action": "added to",
-    "side": "long",
-    "notional": 475741,
-    "pct_of_account": 1.2,
-    "trader_month_pnl": 5582989,
-    "at": "2026-12-23T17:08:29+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:INTC",
-    "action": "added to",
-    "side": "short",
-    "notional": 301983,
-    "pct_of_account": 0.8,
-    "trader_month_pnl": 5582989,
-    "at": "2026-12-23T17:08:29+01:00"
   }
 ]
