@@ -2,6 +2,56 @@
   {
     "trader": "BobbyBigSize",
     "symbol": "ZEC",
+    "action": "added to",
+    "side": "long",
+    "notional": 760627,
+    "pct_of_account": 1.7,
+    "trader_month_pnl": 19607481,
+    "at": "2026-12-25T18:08:23+01:00"
+  },
+  {
+    "trader": "BobbyBigSize",
+    "symbol": "ETH",
+    "action": "added to",
+    "side": "short",
+    "notional": 306987,
+    "pct_of_account": 0.7,
+    "trader_month_pnl": 19607481,
+    "at": "2026-12-25T18:08:23+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:COIN",
+    "action": "added to",
+    "side": "long",
+    "notional": 285572,
+    "pct_of_account": 0.8,
+    "trader_month_pnl": 4715321,
+    "at": "2026-12-25T18:08:23+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "BTC",
+    "action": "cut",
+    "side": "long",
+    "notional": 94606,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 4363287,
+    "at": "2026-12-25T18:08:23+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "xyz:SP500",
+    "action": "added to",
+    "side": "short",
+    "notional": 24922,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 6598900,
+    "at": "2026-12-25T18:08:23+01:00"
+  },
+  {
+    "trader": "BobbyBigSize",
+    "symbol": "ZEC",
     "action": "flipped to",
     "side": "long",
     "notional": 381730,
@@ -2948,55 +2998,5 @@
     "pct_of_account": 0.1,
     "trader_month_pnl": 5582989,
     "at": "2026-12-23T21:08:31+01:00"
-  },
-  {
-    "trader": "0xe657c2b5",
-    "symbol": "xyz:NVDA",
-    "action": "cut",
-    "side": "long",
-    "notional": 137,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 7059337,
-    "at": "2026-12-23T21:08:31+01:00"
-  },
-  {
-    "trader": "0xe657c2b5",
-    "symbol": "xyz:XYZ100",
-    "action": "added to",
-    "side": "long",
-    "notional": 5864325,
-    "pct_of_account": 69.4,
-    "trader_month_pnl": 7059337,
-    "at": "2026-12-23T20:08:28+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "ENA",
-    "action": "added to",
-    "side": "short",
-    "notional": 110332,
-    "pct_of_account": 0.3,
-    "trader_month_pnl": 5582989,
-    "at": "2026-12-23T20:08:28+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "ONDO",
-    "action": "cut",
-    "side": "long",
-    "notional": 2445,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 5582989,
-    "at": "2026-12-23T20:08:28+01:00"
-  },
-  {
-    "trader": "0x007d76ee",
-    "symbol": "BTC",
-    "action": "added to",
-    "side": "long",
-    "notional": 18567252,
-    "pct_of_account": 375.8,
-    "trader_month_pnl": 2579708,
-    "at": "2026-12-23T19:08:25+01:00"
   }
 ]
