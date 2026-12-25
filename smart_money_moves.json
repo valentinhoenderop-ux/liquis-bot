@@ -1,5 +1,35 @@
 [
   {
+    "trader": "0xfc667adb",
+    "symbol": "BTC",
+    "action": "added to",
+    "side": "short",
+    "notional": 2518374,
+    "pct_of_account": 4.7,
+    "trader_month_pnl": 4363287,
+    "at": "2026-12-25T23:08:24+01:00"
+  },
+  {
+    "trader": "BobbyBigSize",
+    "symbol": "ETH",
+    "action": "flipped to",
+    "side": "long",
+    "notional": 83543,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 19607481,
+    "at": "2026-12-25T23:08:24+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "ONDO",
+    "action": "added to",
+    "side": "long",
+    "notional": 6472,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 4715321,
+    "at": "2026-12-25T23:08:24+01:00"
+  },
+  {
     "trader": "0x024294c5",
     "symbol": "xyz:IREN",
     "action": "opened",
@@ -2967,36 +2997,6 @@
     "notional": 6385576,
     "pct_of_account": null,
     "trader_month_pnl": 2655130,
-    "at": "2026-12-23T22:08:23+01:00"
-  },
-  {
-    "trader": "0x1116b5fc",
-    "symbol": "BTC",
-    "action": "closed",
-    "side": "long",
-    "notional": 942680,
-    "pct_of_account": null,
-    "trader_month_pnl": 2655130,
-    "at": "2026-12-23T22:08:23+01:00"
-  },
-  {
-    "trader": "0xb695651d",
-    "symbol": "xyz:CRCL",
-    "action": "cut",
-    "side": "short",
-    "notional": 369933,
-    "pct_of_account": 2.2,
-    "trader_month_pnl": 9030399,
-    "at": "2026-12-23T22:08:23+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:GOLD",
-    "action": "added to",
-    "side": "short",
-    "notional": 308550,
-    "pct_of_account": 0.9,
-    "trader_month_pnl": 5582989,
     "at": "2026-12-23T22:08:23+01:00"
   }
 ]
