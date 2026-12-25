@@ -1,5 +1,35 @@
 [
   {
+    "trader": "0xfc667adb",
+    "symbol": "BTC",
+    "action": "cut",
+    "side": "long",
+    "notional": 143235,
+    "pct_of_account": 0.3,
+    "trader_month_pnl": 4363287,
+    "at": "2026-12-25T16:08:24+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:COIN",
+    "action": "flipped to",
+    "side": "long",
+    "notional": 17815,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 4715321,
+    "at": "2026-12-25T16:08:24+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "STX",
+    "action": "added to",
+    "side": "short",
+    "notional": 320,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 6598900,
+    "at": "2026-12-25T16:08:24+01:00"
+  },
+  {
     "trader": "BobbyBigSize",
     "symbol": "ZEC",
     "action": "cut",
@@ -2968,35 +2998,5 @@
     "pct_of_account": 0.0,
     "trader_month_pnl": 13743704,
     "at": "2026-12-23T19:08:25+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "ONDO",
-    "action": "added to",
-    "side": "long",
-    "notional": 5228,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 5582989,
-    "at": "2026-12-23T19:08:25+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "XTEN",
-    "action": "added to",
-    "side": "short",
-    "notional": 357,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 13743704,
-    "at": "2026-12-23T19:08:25+01:00"
-  },
-  {
-    "trader": "0xe657c2b5",
-    "symbol": "xyz:SPCX",
-    "action": "added to",
-    "side": "long",
-    "notional": 3929250,
-    "pct_of_account": 47.6,
-    "trader_month_pnl": 7059337,
-    "at": "2026-12-23T18:08:23+01:00"
   }
 ]
