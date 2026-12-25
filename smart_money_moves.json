@@ -2,6 +2,36 @@
   {
     "trader": "0xfc667adb",
     "symbol": "BTC",
+    "action": "added to",
+    "side": "long",
+    "notional": 369226,
+    "pct_of_account": 0.7,
+    "trader_month_pnl": 7195064,
+    "at": "2026-12-25T13:08:25+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "PROVE",
+    "action": "added to",
+    "side": "short",
+    "notional": 3105,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 10612889,
+    "at": "2026-12-25T13:08:25+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "STX",
+    "action": "flipped to",
+    "side": "short",
+    "notional": 227,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 10612889,
+    "at": "2026-12-25T13:08:25+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "BTC",
     "action": "flipped to",
     "side": "long",
     "notional": 91917,
@@ -2966,36 +2996,6 @@
     "side": "short",
     "notional": 301983,
     "pct_of_account": 0.8,
-    "trader_month_pnl": 5582989,
-    "at": "2026-12-23T17:08:29+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:ZHIPU",
-    "action": "added to",
-    "side": "long",
-    "notional": 117970,
-    "pct_of_account": 0.3,
-    "trader_month_pnl": 5582989,
-    "at": "2026-12-23T17:08:29+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:USAR",
-    "action": "flipped to",
-    "side": "short",
-    "notional": 71291,
-    "pct_of_account": 0.2,
-    "trader_month_pnl": 5582989,
-    "at": "2026-12-23T17:08:29+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:SKHY",
-    "action": "added to",
-    "side": "long",
-    "notional": 66767,
-    "pct_of_account": 0.2,
     "trader_month_pnl": 5582989,
     "at": "2026-12-23T17:08:29+01:00"
   }
