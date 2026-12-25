@@ -1,92 +1,105 @@
 {
-  "at": "2026-12-25T14:08:44+01:00",
-  "markets_scanned": 56,
+  "at": "2026-12-25T15:08:51+01:00",
+  "markets_scanned": 50,
   "smart_money_snapshot": true,
   "candidates": [],
   "smart_money_candidates": [
     {
       "symbol": "xyz:ANT",
       "side": "long",
-      "price": 157.815,
-      "score": 2.0,
-      "smart_money": "10L/3S top traders, net $+156.5M",
-      "atr_pct": 0.731,
-      "trend": "close 158.21 vs 50h EMA 154.36",
-      "funding_hourly_pct": -0.00404,
-      "volume_24h": 379480555
+      "price": 157.635,
+      "score": 1.8,
+      "smart_money": "8L/2S top traders, net $+128.2M",
+      "atr_pct": 0.735,
+      "trend": "close 157.59 vs 50h EMA 154.47",
+      "funding_hourly_pct": 0.00063,
+      "volume_24h": 381127644
+    },
+    {
+      "symbol": "LIT",
+      "side": "long",
+      "price": 2.45475,
+      "score": 1.548,
+      "smart_money": "6L/2S top traders, net $+9.5M",
+      "atr_pct": 1.886,
+      "trend": "close 2.4439 vs 50h EMA 2.4366",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 12918960
     },
     {
       "symbol": "xyz:NBIS",
       "side": "short",
-      "price": 94.294,
-      "score": 0.922,
-      "smart_money": "1L/6S top traders, net $-3.2M",
-      "atr_pct": 0.538,
-      "trend": "close 94.4560 vs 50h EMA 95.0678",
-      "funding_hourly_pct": -0.0096,
-      "volume_24h": 12879472
-    },
-    {
-      "symbol": "xyz:PLTR",
-      "side": "long",
-      "price": 207.26,
-      "score": 0.616,
-      "smart_money": "4L/0S top traders, net $+2.2M",
-      "atr_pct": 0.207,
-      "trend": "close 207.45 vs 50h EMA 206.88",
-      "funding_hourly_pct": -0.00052,
-      "volume_24h": 6905495
-    },
-    {
-      "symbol": "xyz:TSM",
-      "side": "short",
-      "price": 347.06,
-      "score": 0.582,
-      "smart_money": "1L/3S top traders, net $-2.8M",
-      "atr_pct": 0.251,
-      "trend": "close 347.37 vs 50h EMA 348.17",
-      "funding_hourly_pct": -0.00431,
-      "volume_24h": 2097422
-    },
-    {
-      "symbol": "xyz:BRENTOIL",
-      "side": "short",
-      "price": 88.0255,
-      "score": 0.568,
-      "smart_money": "1L/4S top traders, net $-1.7M",
-      "atr_pct": 0.212,
-      "trend": "close 88.0660 vs 50h EMA 88.2504",
-      "funding_hourly_pct": 0.00063,
-      "volume_24h": 8797631
+      "price": 94.4295,
+      "score": 0.701,
+      "smart_money": "1L/5S top traders, net $-2.0M",
+      "atr_pct": 0.527,
+      "trend": "close 94.3720 vs 50h EMA 95.0314",
+      "funding_hourly_pct": 0.00163,
+      "volume_24h": 12723530
     },
     {
       "symbol": "xyz:MSTR",
       "side": "long",
-      "price": 66.3,
-      "score": 0.545,
-      "smart_money": "4L/1S top traders, net $+1.5M",
-      "atr_pct": 1.024,
-      "trend": "close 67.0630 vs 50h EMA 64.2919",
-      "funding_hourly_pct": -0.04882,
-      "volume_24h": 10825826
+      "price": 66.323,
+      "score": 0.679,
+      "smart_money": "4L/1S top traders, net $+2.8M",
+      "atr_pct": 1.102,
+      "trend": "close 66.3070 vs 50h EMA 64.3622",
+      "funding_hourly_pct": 0.00063,
+      "volume_24h": 10940223
+    },
+    {
+      "symbol": "xyz:TSM",
+      "side": "short",
+      "price": 346.915,
+      "score": 0.582,
+      "smart_money": "1L/3S top traders, net $-2.8M",
+      "atr_pct": 0.247,
+      "trend": "close 346.99 vs 50h EMA 348.10",
+      "funding_hourly_pct": 2e-05,
+      "volume_24h": 2023476
+    },
+    {
+      "symbol": "xyz:BRENTOIL",
+      "side": "short",
+      "price": 88.1645,
+      "score": 0.568,
+      "smart_money": "1L/4S top traders, net $-1.7M",
+      "atr_pct": 0.21,
+      "trend": "close 88.1750 vs 50h EMA 88.2437",
+      "funding_hourly_pct": 0.00142,
+      "volume_24h": 8775182
+    },
+    {
+      "symbol": "xyz:PLTR",
+      "side": "long",
+      "price": 207.32,
+      "score": 0.516,
+      "smart_money": "3L/0S top traders, net $+2.2M",
+      "atr_pct": 0.209,
+      "trend": "close 207.08 vs 50h EMA 206.88",
+      "funding_hourly_pct": 0.00063,
+      "volume_24h": 6808554
+    },
+    {
+      "symbol": "WLFI",
+      "side": "short",
+      "price": 0.006761,
+      "score": 0.344,
+      "smart_money": "1L/3S top traders, net $-0.4M",
+      "atr_pct": 1.487,
+      "trend": "close 0.006779 vs 50h EMA 0.00680144",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 2044520
     }
   ],
   "skipped_as_correlated": [
     {
-      "symbol": "xyz:INTC",
-      "side": "short",
-      "score": 0.83,
+      "symbol": "AVAX",
+      "side": "long",
+      "score": 0.53,
       "moves_with": [
-        "xyz:NBIS (corr 0.76)"
-      ]
-    },
-    {
-      "symbol": "xyz:MRVL",
-      "side": "short",
-      "score": 0.361,
-      "moves_with": [
-        "xyz:NBIS (corr 0.79)",
-        "xyz:TSM (corr 0.72)"
+        "xyz:MSTR (corr 0.8)"
       ]
     }
   ],
