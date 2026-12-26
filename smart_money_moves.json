@@ -4,6 +4,46 @@
     "symbol": "xyz:BRENTOIL",
     "action": "added to",
     "side": "short",
+    "notional": 213732,
+    "pct_of_account": 1.4,
+    "trader_month_pnl": 8008028,
+    "at": "2026-12-26T23:08:26+01:00"
+  },
+  {
+    "trader": "0xaf0fdd39",
+    "symbol": "NEAR",
+    "action": "added to",
+    "side": "short",
+    "notional": 16100,
+    "pct_of_account": 0.3,
+    "trader_month_pnl": 5175996,
+    "at": "2026-12-26T23:08:26+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "xyz:SP500",
+    "action": "cut",
+    "side": "long",
+    "notional": 8151,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 8008028,
+    "at": "2026-12-26T23:08:26+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:MSTR",
+    "action": "added to",
+    "side": "short",
+    "notional": 7122,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 4168382,
+    "at": "2026-12-26T23:08:26+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "xyz:BRENTOIL",
+    "action": "added to",
+    "side": "short",
     "notional": 113819,
     "pct_of_account": 0.8,
     "trader_month_pnl": 8008028,
@@ -2958,45 +2998,5 @@
     "pct_of_account": 0.1,
     "trader_month_pnl": 11585536,
     "at": "2026-12-24T15:08:28+01:00"
-  },
-  {
-    "trader": "0x024294c5",
-    "symbol": "xyz:META",
-    "action": "opened",
-    "side": "long",
-    "notional": 2192,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 11585536,
-    "at": "2026-12-24T15:08:28+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "ZORA",
-    "action": "flipped to",
-    "side": "long",
-    "notional": 6,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 10612889,
-    "at": "2026-12-24T15:08:28+01:00"
-  },
-  {
-    "trader": "0xe867fbda",
-    "symbol": "BTC",
-    "action": "closed",
-    "side": "long",
-    "notional": 2416050,
-    "pct_of_account": null,
-    "trader_month_pnl": 5581580,
-    "at": "2026-12-24T14:08:33+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "ENA",
-    "action": "added to",
-    "side": "short",
-    "notional": 121653,
-    "pct_of_account": 0.3,
-    "trader_month_pnl": 10466076,
-    "at": "2026-12-24T14:08:33+01:00"
   }
 ]
