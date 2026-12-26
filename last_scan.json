@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-26T03:08:35+01:00",
+  "at": "2026-12-26T04:08:36+01:00",
   "markets_scanned": 31,
   "smart_money_snapshot": true,
   "candidates": [],
@@ -7,79 +7,90 @@
     {
       "symbol": "xyz:ANT",
       "side": "long",
-      "price": 157.955,
+      "price": 157.785,
       "score": 1.8,
-      "smart_money": "8L/2S top traders, net $+128.6M",
-      "atr_pct": 0.453,
-      "trend": "close 158.04 vs 50h EMA 155.69",
-      "funding_hourly_pct": 0.00063,
-      "volume_24h": 48094389
+      "smart_money": "8L/2S top traders, net $+128.4M",
+      "atr_pct": 0.443,
+      "trend": "close 157.72 vs 50h EMA 155.77",
+      "funding_hourly_pct": -0.00218,
+      "volume_24h": 45071390
     },
     {
       "symbol": "LIT",
       "side": "long",
-      "price": 2.6446,
-      "score": 1.6,
-      "smart_money": "6L/2S top traders, net $+10.1M",
-      "atr_pct": 2.095,
-      "trend": "close 2.6480 vs 50h EMA 2.4816",
+      "price": 2.59525,
+      "score": 1.588,
+      "smart_money": "6L/2S top traders, net $+9.9M",
+      "atr_pct": 2.153,
+      "trend": "close 2.5949 vs 50h EMA 2.4858",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 12653887
+      "volume_24h": 12976841
     },
     {
       "symbol": "xyz:NBIS",
       "side": "short",
-      "price": 94.26,
+      "price": 93.999,
       "score": 0.699,
       "smart_money": "1L/5S top traders, net $-2.0M",
-      "atr_pct": 0.395,
-      "trend": "close 94.2940 vs 50h EMA 94.6688",
-      "funding_hourly_pct": 0.00063,
-      "volume_24h": 1422968
+      "atr_pct": 0.397,
+      "trend": "close 94.0170 vs 50h EMA 94.6479",
+      "funding_hourly_pct": -0.00691,
+      "volume_24h": 1374648
     },
     {
       "symbol": "xyz:MSTR",
       "side": "long",
-      "price": 66.596,
-      "score": 0.681,
+      "price": 65.89,
+      "score": 0.676,
       "smart_money": "4L/1S top traders, net $+2.8M",
-      "atr_pct": 0.88,
-      "trend": "close 66.6140 vs 50h EMA 64.9227",
-      "funding_hourly_pct": 0.00294,
-      "volume_24h": 5460299
+      "atr_pct": 0.922,
+      "trend": "close 65.9600 vs 50h EMA 64.9600",
+      "funding_hourly_pct": -0.03345,
+      "volume_24h": 5571013
+    },
+    {
+      "symbol": "DOGE",
+      "side": "short",
+      "price": 0.049622,
+      "score": 0.61,
+      "smart_money": "1L/5S top traders, net $-1.1M",
+      "atr_pct": 0.866,
+      "trend": "close 0.049713 vs 50h EMA 0.0500226",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 5737809
     },
     {
       "symbol": "xyz:BRENTOIL",
       "side": "short",
-      "price": 88.1565,
+      "price": 88.1275,
       "score": 0.568,
       "smart_money": "1L/4S top traders, net $-1.7M",
-      "atr_pct": 0.172,
-      "trend": "close 88.1220 vs 50h EMA 88.2497",
-      "funding_hourly_pct": -0.00756,
-      "volume_24h": 4413361
+      "atr_pct": 0.164,
+      "trend": "close 88.1320 vs 50h EMA 88.2479",
+      "funding_hourly_pct": -0.00069,
+      "volume_24h": 4386435
     },
     {
-      "symbol": "AVAX",
-      "side": "long",
-      "price": 5.9062,
-      "score": 0.528,
-      "smart_money": "4L/1S top traders, net $+1.3M",
-      "atr_pct": 0.709,
-      "trend": "close 5.9136 vs 50h EMA 5.9134",
+      "symbol": "UNI",
+      "side": "short",
+      "price": 4.42075,
+      "score": 0.563,
+      "smart_money": "0L/5S top traders, net $-0.6M",
+      "atr_pct": 1.055,
+      "trend": "close 4.4295 vs 50h EMA 4.4457",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 1105175
+      "volume_24h": 3866012
     },
     {
       "symbol": "WLFI",
       "side": "short",
-      "price": 0.006656,
+      "price": 0.006603,
       "score": 0.343,
       "smart_money": "1L/3S top traders, net $-0.4M",
-      "atr_pct": 1.234,
-      "trend": "close 0.00666 vs 50h EMA 0.00674863",
-      "funding_hourly_pct": -0.00902,
-      "volume_24h": 1344617
+      "atr_pct": 1.222,
+      "trend": "close 0.006613 vs 50h EMA 0.0067423",
+      "funding_hourly_pct": -0.01436,
+      "volume_24h": 1248296
     }
   ],
   "skipped_as_correlated": [],
