@@ -1,5 +1,35 @@
 [
   {
+    "trader": "0xdf954bbe",
+    "symbol": "xyz:AAPL",
+    "action": "added to",
+    "side": "long",
+    "notional": 75612,
+    "pct_of_account": 0.5,
+    "trader_month_pnl": 6598900,
+    "at": "2026-12-26T09:08:24+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "INIT",
+    "action": "added to",
+    "side": "long",
+    "notional": 55289,
+    "pct_of_account": 0.4,
+    "trader_month_pnl": 6598900,
+    "at": "2026-12-26T09:08:24+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "STX",
+    "action": "cut",
+    "side": "short",
+    "notional": 68,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 6598900,
+    "at": "2026-12-26T09:08:24+01:00"
+  },
+  {
     "trader": "BobbyBigSize",
     "symbol": "ZEC",
     "action": "added to",
@@ -2966,36 +2996,6 @@
     "side": "long",
     "notional": 69079,
     "pct_of_account": 0.5,
-    "trader_month_pnl": 13743704,
-    "at": "2026-12-24T03:08:27+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:EWT",
-    "action": "added to",
-    "side": "short",
-    "notional": 6841,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 5582989,
-    "at": "2026-12-24T03:08:27+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "NOT",
-    "action": "cut",
-    "side": "long",
-    "notional": 992,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 13743704,
-    "at": "2026-12-24T03:08:27+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "SNX",
-    "action": "closed",
-    "side": "short",
-    "notional": 49,
-    "pct_of_account": 0.0,
     "trader_month_pnl": 13743704,
     "at": "2026-12-24T03:08:27+01:00"
   }
