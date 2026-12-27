@@ -1,5 +1,35 @@
 [
   {
+    "trader": "0xfc27136e",
+    "symbol": "ONDO",
+    "action": "cut",
+    "side": "long",
+    "notional": 3281,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 4443443,
+    "at": "2026-12-27T14:08:29+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "STX",
+    "action": "added to",
+    "side": "long",
+    "notional": 289,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 8008028,
+    "at": "2026-12-27T14:08:29+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "ANIME",
+    "action": "cut",
+    "side": "short",
+    "notional": 279,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 8008028,
+    "at": "2026-12-27T14:08:29+01:00"
+  },
+  {
     "trader": "0xdf954bbe",
     "symbol": "xyz:INTC",
     "action": "added to",
@@ -2968,35 +2998,5 @@
     "pct_of_account": 0.0,
     "trader_month_pnl": 11585536,
     "at": "2026-12-24T17:08:27+01:00"
-  },
-  {
-    "trader": "0xe657c2b5",
-    "symbol": "xyz:XYZ100",
-    "action": "added to",
-    "side": "long",
-    "notional": 15753216,
-    "pct_of_account": 174.5,
-    "trader_month_pnl": 9489880,
-    "at": "2026-12-24T16:08:32+01:00"
-  },
-  {
-    "trader": "0xe657c2b5",
-    "symbol": "xyz:META",
-    "action": "cut",
-    "side": "long",
-    "notional": 1298866,
-    "pct_of_account": 14.4,
-    "trader_month_pnl": 9489880,
-    "at": "2026-12-24T16:08:32+01:00"
-  },
-  {
-    "trader": "0xfe7ce058",
-    "symbol": "xyz:KIOXIA",
-    "action": "added to",
-    "side": "short",
-    "notional": 776093,
-    "pct_of_account": 2.6,
-    "trader_month_pnl": 13482245,
-    "at": "2026-12-24T16:08:32+01:00"
   }
 ]
