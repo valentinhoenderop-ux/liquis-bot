@@ -1,5 +1,35 @@
 [
   {
+    "trader": "0xe867fbda",
+    "symbol": "ETH",
+    "action": "opened",
+    "side": "long",
+    "notional": 158730,
+    "pct_of_account": 225.0,
+    "trader_month_pnl": 8755217,
+    "at": "2026-12-27T15:08:25+01:00"
+  },
+  {
+    "trader": "BobbyBigSize",
+    "symbol": "NEAR",
+    "action": "flipped to",
+    "side": "short",
+    "notional": 5258,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 20537615,
+    "at": "2026-12-27T15:08:25+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "ME",
+    "action": "flipped to",
+    "side": "short",
+    "notional": 6,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 8008028,
+    "at": "2026-12-27T15:08:25+01:00"
+  },
+  {
     "trader": "0xfc27136e",
     "symbol": "ONDO",
     "action": "cut",
@@ -2966,36 +2996,6 @@
     "side": "long",
     "notional": 8110,
     "pct_of_account": 0.1,
-    "trader_month_pnl": 11585536,
-    "at": "2026-12-24T17:08:27+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:DKNG",
-    "action": "cut",
-    "side": "long",
-    "notional": 3067,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 10466076,
-    "at": "2026-12-24T17:08:27+01:00"
-  },
-  {
-    "trader": "0xfe7ce058",
-    "symbol": "xyz:TSLA",
-    "action": "closed",
-    "side": "short",
-    "notional": 1599,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 13482245,
-    "at": "2026-12-24T17:08:27+01:00"
-  },
-  {
-    "trader": "0x024294c5",
-    "symbol": "xyz:AMZN",
-    "action": "closed",
-    "side": "long",
-    "notional": 1095,
-    "pct_of_account": 0.0,
     "trader_month_pnl": 11585536,
     "at": "2026-12-24T17:08:27+01:00"
   }
