@@ -1,5 +1,55 @@
 [
   {
+    "trader": "0xfc667adb",
+    "symbol": "ETH",
+    "action": "flipped to",
+    "side": "long",
+    "notional": 411579,
+    "pct_of_account": 0.8,
+    "trader_month_pnl": 4168382,
+    "at": "2026-12-27T16:08:21+01:00"
+  },
+  {
+    "trader": "BobbyBigSize",
+    "symbol": "NEAR",
+    "action": "added to",
+    "side": "short",
+    "notional": 156528,
+    "pct_of_account": 0.4,
+    "trader_month_pnl": 20537615,
+    "at": "2026-12-27T16:08:21+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "INIT",
+    "action": "added to",
+    "side": "long",
+    "notional": 25744,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 8008028,
+    "at": "2026-12-27T16:08:21+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:MSFT",
+    "action": "added to",
+    "side": "short",
+    "notional": 17813,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 4443443,
+    "at": "2026-12-27T16:08:21+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "xyz:CL",
+    "action": "added to",
+    "side": "short",
+    "notional": 17451,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 8008028,
+    "at": "2026-12-27T16:08:21+01:00"
+  },
+  {
     "trader": "0xe867fbda",
     "symbol": "ETH",
     "action": "opened",
@@ -2947,56 +2997,6 @@
     "notional": 79301,
     "pct_of_account": 0.2,
     "trader_month_pnl": 10466076,
-    "at": "2026-12-24T17:08:27+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:SOXL",
-    "action": "added to",
-    "side": "long",
-    "notional": 78037,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 7195064,
-    "at": "2026-12-24T17:08:27+01:00"
-  },
-  {
-    "trader": "0x024294c5",
-    "symbol": "xyz:AMD",
-    "action": "closed",
-    "side": "short",
-    "notional": 37018,
-    "pct_of_account": 0.3,
-    "trader_month_pnl": 11585536,
-    "at": "2026-12-24T17:08:27+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "XLM",
-    "action": "flipped to",
-    "side": "long",
-    "notional": 32804,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 10466076,
-    "at": "2026-12-24T17:08:27+01:00"
-  },
-  {
-    "trader": "0x024294c5",
-    "symbol": "xyz:IREN",
-    "action": "added to",
-    "side": "short",
-    "notional": 9901,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 11585536,
-    "at": "2026-12-24T17:08:27+01:00"
-  },
-  {
-    "trader": "0x024294c5",
-    "symbol": "xyz:NATGAS",
-    "action": "cut",
-    "side": "long",
-    "notional": 8110,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 11585536,
     "at": "2026-12-24T17:08:27+01:00"
   }
 ]
