@@ -1,83 +1,114 @@
 {
-  "at": "2026-12-27T05:08:35+01:00",
+  "at": "2026-12-27T06:08:31+01:00",
   "markets_scanned": 26,
   "smart_money_snapshot": true,
   "candidates": [],
   "smart_money_candidates": [
     {
+      "symbol": "BTC",
+      "side": "short",
+      "price": 49190.5,
+      "score": 2.5,
+      "smart_money": "5L/15S top traders, net $-195.6M",
+      "atr_pct": 0.578,
+      "trend": "close 49,173.00 vs 50h EMA 49,188.28",
+      "funding_hourly_pct": -0.00017,
+      "volume_24h": 1390599997
+    },
+    {
       "symbol": "xyz:ANT",
       "side": "long",
-      "price": 157.015,
+      "price": 156.935,
       "score": 1.9,
       "smart_money": "9L/3S top traders, net $+140.8M",
-      "atr_pct": 0.265,
-      "trend": "close 157.04 vs 50h EMA 156.58",
-      "funding_hourly_pct": 0.00212,
-      "volume_24h": 20237884
+      "atr_pct": 0.254,
+      "trend": "close 156.96 vs 50h EMA 156.55",
+      "funding_hourly_pct": 0.00063,
+      "volume_24h": 19820800
+    },
+    {
+      "symbol": "AAVE",
+      "side": "short",
+      "price": 94.278,
+      "score": 1.355,
+      "smart_money": "1L/4S top traders, net $-9.5M",
+      "atr_pct": 0.758,
+      "trend": "close 94.2550 vs 50h EMA 94.3290",
+      "funding_hourly_pct": -0.00263,
+      "volume_24h": 2887158
     },
     {
       "symbol": "XMR",
       "side": "short",
-      "price": 389.845,
+      "price": 389.475,
       "score": 0.897,
       "smart_money": "1L/5S top traders, net $-4.0M",
-      "atr_pct": 1.433,
-      "trend": "close 388.76 vs 50h EMA 392.02",
+      "atr_pct": 1.367,
+      "trend": "close 389.64 vs 50h EMA 391.91",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 22408770
+      "volume_24h": 21976237
     },
     {
       "symbol": "WLD",
       "side": "short",
-      "price": 0.25333,
-      "score": 0.672,
+      "price": 0.25174,
+      "score": 0.671,
       "smart_money": "0L/5S top traders, net $-1.7M",
-      "atr_pct": 1.193,
-      "trend": "close 0.25229 vs 50h EMA 0.256957",
-      "funding_hourly_pct": -0.00608,
-      "volume_24h": 5312864
-    },
-    {
-      "symbol": "DOGE",
-      "side": "short",
-      "price": 0.048552,
-      "score": 0.605,
-      "smart_money": "1L/5S top traders, net $-1.0M",
-      "atr_pct": 0.664,
-      "trend": "close 0.04845 vs 50h EMA 0.049376",
-      "funding_hourly_pct": -0.00025,
-      "volume_24h": 2956735
+      "atr_pct": 1.147,
+      "trend": "close 0.25218 vs 50h EMA 0.256744",
+      "funding_hourly_pct": -0.00766,
+      "volume_24h": 5147121
     },
     {
       "symbol": "VVV",
       "side": "short",
-      "price": 32.6635,
+      "price": 32.531,
       "score": 0.491,
       "smart_money": "1L/4S top traders, net $-0.9M",
-      "atr_pct": 1.186,
-      "trend": "close 32.4390 vs 50h EMA 32.7610",
+      "atr_pct": 1.144,
+      "trend": "close 32.6060 vs 50h EMA 32.7553",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 5109009
+      "volume_24h": 5099184
+    },
+    {
+      "symbol": "MON",
+      "side": "short",
+      "price": 0.008762,
+      "score": 0.488,
+      "smart_money": "0L/4S top traders, net $-0.9M",
+      "atr_pct": 1.589,
+      "trend": "close 0.008787 vs 50h EMA 0.00883212",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 1506889
     },
     {
       "symbol": "kPEPE",
       "side": "short",
-      "price": 0.003766,
+      "price": 0.003759,
       "score": 0.353,
       "smart_money": "0L/3S top traders, net $-0.5M",
-      "atr_pct": 0.896,
-      "trend": "close 0.003762 vs 50h EMA 0.0038798",
-      "funding_hourly_pct": -0.00831,
-      "volume_24h": 7100793
+      "atr_pct": 0.871,
+      "trend": "close 0.003757 vs 50h EMA 0.00387523",
+      "funding_hourly_pct": -0.00674,
+      "volume_24h": 6930067
     }
   ],
   "skipped_as_correlated": [
     {
+      "symbol": "DOGE",
+      "side": "short",
+      "score": 0.604,
+      "moves_with": [
+        "BTC (corr 0.85)"
+      ]
+    },
+    {
       "symbol": "LINK",
       "side": "short",
-      "score": 0.443,
+      "score": 0.442,
       "moves_with": [
-        "DOGE (corr 0.87)"
+        "BTC (corr 0.8)",
+        "AAVE (corr 0.75)"
       ]
     }
   ],
