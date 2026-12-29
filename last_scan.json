@@ -1,140 +1,148 @@
 {
-  "at": "2026-12-29T11:08:43+01:00",
+  "at": "2026-12-29T12:08:53+01:00",
   "markets_scanned": 55,
   "smart_money_snapshot": true,
-  "candidates": [],
+  "candidates": [
+    {
+      "symbol": "ZRO",
+      "side": "short",
+      "score": 2.594,
+      "price": 0.51628,
+      "atr": 0.010812824388882463,
+      "atr_pct": 2.097,
+      "stop": 0.5379056487777649,
+      "breakout_level": 0.52888,
+      "trend_atr": 1.74,
+      "breakout_atr": 1.22,
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 2636463,
+      "smart_money_view": "agrees",
+      "smart_money": "0L/3S top traders, net $-0.5M"
+    },
+    {
+      "symbol": "DOGE",
+      "side": "short",
+      "score": 1.673,
+      "price": 0.046126,
+      "atr": 0.0004214631339716453,
+      "atr_pct": 0.91,
+      "stop": 0.046968926267943294,
+      "breakout_level": 0.046587,
+      "trend_atr": 1.07,
+      "breakout_atr": 0.66,
+      "funding_hourly_pct": -0.00047,
+      "volume_24h": 19768826,
+      "smart_money_view": "agrees",
+      "smart_money": "1L/5S top traders, net $-0.8M"
+    }
+  ],
   "smart_money_candidates": [
-    {
-      "symbol": "BTC",
-      "side": "short",
-      "price": 48661.5,
-      "score": 2.5,
-      "smart_money": "5L/15S top traders, net $-201.6M",
-      "atr_pct": 0.728,
-      "trend": "close 48,637.00 vs 50h EMA 48,897.81",
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 2472891738
-    },
-    {
-      "symbol": "xyz:ANT",
-      "side": "long",
-      "price": 155.925,
-      "score": 2.1,
-      "smart_money": "11L/2S top traders, net $+167.6M",
-      "atr_pct": 0.724,
-      "trend": "close 155.76 vs 50h EMA 155.67",
-      "funding_hourly_pct": -0.00177,
-      "volume_24h": 195137057
-    },
-    {
-      "symbol": "XMR",
-      "side": "short",
-      "price": 392.375,
-      "score": 0.706,
-      "smart_money": "1L/3S top traders, net $-4.1M",
-      "atr_pct": 1.017,
-      "trend": "close 390.98 vs 50h EMA 391.04",
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 10366939
-    },
     {
       "symbol": "WLD",
       "side": "short",
-      "price": 0.2446,
-      "score": 0.559,
+      "price": 0.24099,
+      "score": 0.556,
       "smart_money": "0L/4S top traders, net $-1.6M",
-      "atr_pct": 1.276,
-      "trend": "close 0.24456 vs 50h EMA 0.247457",
-      "funding_hourly_pct": -0.00075,
-      "volume_24h": 6020877
+      "atr_pct": 1.323,
+      "trend": "close 0.24173 vs 50h EMA 0.247227",
+      "funding_hourly_pct": -0.00215,
+      "volume_24h": 5883549
     },
     {
       "symbol": "xyz:AMZN",
       "side": "short",
-      "price": 273.015,
+      "price": 272.77,
       "score": 0.445,
       "smart_money": "1L/3S top traders, net $-1.5M",
-      "atr_pct": 0.191,
-      "trend": "close 272.94 vs 50h EMA 273.34",
+      "atr_pct": 0.187,
+      "trend": "close 272.92 vs 50h EMA 273.33",
       "funding_hourly_pct": 0.00063,
-      "volume_24h": 4251179
+      "volume_24h": 4139861
     },
     {
       "symbol": "STRK",
       "side": "short",
-      "price": 0.05448,
+      "price": 0.0543,
       "score": 0.388,
       "smart_money": "0L/3S top traders, net $-0.9M",
-      "atr_pct": 1.868,
-      "trend": "close 0.05471 vs 50h EMA 0.0567333",
+      "atr_pct": 1.834,
+      "trend": "close 0.05438 vs 50h EMA 0.0566446",
       "funding_hourly_pct": 0.00125,
-      "volume_24h": 9589922
+      "volume_24h": 9463293
+    },
+    {
+      "symbol": "MON",
+      "side": "short",
+      "price": 0.008967,
+      "score": 0.378,
+      "smart_money": "0L/3S top traders, net $-0.8M",
+      "atr_pct": 1.779,
+      "trend": "close 0.008947 vs 50h EMA 0.00899887",
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 1828303
     },
     {
       "symbol": "kPEPE",
       "side": "short",
-      "price": 0.003749,
-      "score": 0.353,
+      "price": 0.003728,
+      "score": 0.352,
       "smart_money": "0L/3S top traders, net $-0.5M",
-      "atr_pct": 0.831,
-      "trend": "close 0.003754 vs 50h EMA 0.00376324",
-      "funding_hourly_pct": -0.00074,
-      "volume_24h": 4059618
-    },
-    {
-      "symbol": "ZRO",
-      "side": "short",
-      "price": 0.53182,
-      "score": 0.346,
-      "smart_money": "0L/3S top traders, net $-0.5M",
-      "atr_pct": 1.904,
-      "trend": "close 0.53328 vs 50h EMA 0.572006",
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 2452537
+      "atr_pct": 0.835,
+      "trend": "close 0.00373 vs 50h EMA 0.00376184",
+      "funding_hourly_pct": -0.00684,
+      "volume_24h": 4399813
     },
     {
       "symbol": "xyz:MINIMAX",
       "side": "short",
-      "price": 29.2955,
+      "price": 29.2135,
       "score": 0.335,
       "smart_money": "0L/3S top traders, net $-0.4M",
-      "atr_pct": 1.991,
-      "trend": "close 29.2640 vs 50h EMA 30.4569",
-      "funding_hourly_pct": 0.00108,
-      "volume_24h": 6795783
+      "atr_pct": 1.859,
+      "trend": "close 29.2890 vs 50h EMA 30.4125",
+      "funding_hourly_pct": -0.01103,
+      "volume_24h": 6767721
     }
   ],
   "skipped_as_correlated": [
+    {
+      "symbol": "XRP",
+      "side": "short",
+      "score": 1.13,
+      "moves_with": [
+        "DOGE (corr 0.88)"
+      ]
+    },
+    {
+      "symbol": "BTC",
+      "side": "short",
+      "score": 2.5,
+      "moves_with": [
+        "DOGE (corr 0.82)"
+      ]
+    },
     {
       "symbol": "ETH",
       "side": "short",
       "score": 2.0,
       "moves_with": [
-        "BTC (corr 0.92)"
+        "DOGE (corr 0.83)"
       ]
     },
     {
       "symbol": "xyz:CRCL",
       "side": "short",
-      "score": 1.337,
+      "score": 1.332,
       "moves_with": [
-        "BTC (corr 0.85)"
-      ]
-    },
-    {
-      "symbol": "DOGE",
-      "side": "short",
-      "score": 0.58,
-      "moves_with": [
-        "BTC (corr 0.82)"
+        "DOGE (corr 0.75)"
       ]
     },
     {
       "symbol": "LINK",
       "side": "short",
-      "score": 0.439,
+      "score": 0.438,
       "moves_with": [
-        "BTC (corr 0.79)"
+        "DOGE (corr 0.78)"
       ]
     }
   ],
