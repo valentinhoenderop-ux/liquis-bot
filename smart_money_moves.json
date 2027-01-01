@@ -1,5 +1,25 @@
 [
   {
+    "trader": "BobbyBigSize",
+    "symbol": "ZEC",
+    "action": "flipped to",
+    "side": "long",
+    "notional": 722134,
+    "pct_of_account": 1.5,
+    "trader_month_pnl": 19556161,
+    "at": "2027-01-01T21:08:20+01:00"
+  },
+  {
+    "trader": "0x856c3503",
+    "symbol": "FARTCOIN",
+    "action": "added to",
+    "side": "short",
+    "notional": 7208,
+    "pct_of_account": 1.4,
+    "trader_month_pnl": 5248033,
+    "at": "2027-01-01T21:08:20+01:00"
+  },
+  {
     "trader": "0xaf0fdd39",
     "symbol": "BTC",
     "action": "closed",
@@ -2976,26 +2996,6 @@
     "side": "long",
     "notional": 40202,
     "pct_of_account": 0.2,
-    "trader_month_pnl": 9625463,
-    "at": "2026-12-31T08:08:20+01:00"
-  },
-  {
-    "trader": "0x024294c5",
-    "symbol": "xyz:AMD",
-    "action": "closed",
-    "side": "short",
-    "notional": 29191,
-    "pct_of_account": 0.2,
-    "trader_month_pnl": 9625463,
-    "at": "2026-12-31T08:08:20+01:00"
-  },
-  {
-    "trader": "0x024294c5",
-    "symbol": "xyz:SPCX",
-    "action": "cut",
-    "side": "short",
-    "notional": 23672,
-    "pct_of_account": 0.1,
     "trader_month_pnl": 9625463,
     "at": "2026-12-31T08:08:20+01:00"
   }
