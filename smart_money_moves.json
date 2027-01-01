@@ -2,6 +2,26 @@
   {
     "trader": "BobbyBigSize",
     "symbol": "ETH",
+    "action": "added to",
+    "side": "short",
+    "notional": 69130,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 19051567,
+    "at": "2027-01-01T10:08:26+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "xyz:AAPL",
+    "action": "added to",
+    "side": "long",
+    "notional": 32998,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 7239614,
+    "at": "2027-01-01T10:08:26+01:00"
+  },
+  {
+    "trader": "BobbyBigSize",
+    "symbol": "ETH",
     "action": "flipped to",
     "side": "short",
     "notional": 27508,
@@ -2977,26 +2997,6 @@
     "notional": 9032043,
     "pct_of_account": 18.2,
     "trader_month_pnl": 6149473,
-    "at": "2026-12-31T04:08:23+01:00"
-  },
-  {
-    "trader": "Penision Fund",
-    "symbol": "BTC",
-    "action": "added to",
-    "side": "short",
-    "notional": 7724723,
-    "pct_of_account": 57.4,
-    "trader_month_pnl": 2830100,
-    "at": "2026-12-31T04:08:23+01:00"
-  },
-  {
-    "trader": "0x024294c5",
-    "symbol": "xyz:SP500",
-    "action": "added to",
-    "side": "long",
-    "notional": 7008508,
-    "pct_of_account": 42.6,
-    "trader_month_pnl": 9625463,
     "at": "2026-12-31T04:08:23+01:00"
   }
 ]
