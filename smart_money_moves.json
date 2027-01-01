@@ -2,6 +2,86 @@
   {
     "trader": "0x5d2822d7",
     "symbol": "ETH",
+    "action": "added to",
+    "side": "long",
+    "notional": 29329156,
+    "pct_of_account": 207.7,
+    "trader_month_pnl": 9454034,
+    "at": "2027-01-01T01:08:29+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:SOXL",
+    "action": "flipped to",
+    "side": "long",
+    "notional": 593416,
+    "pct_of_account": 3.2,
+    "trader_month_pnl": 5154317,
+    "at": "2027-01-01T01:08:29+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "ZEC",
+    "action": "added to",
+    "side": "long",
+    "notional": 486837,
+    "pct_of_account": 0.9,
+    "trader_month_pnl": 5803456,
+    "at": "2027-01-01T01:08:29+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:TSM",
+    "action": "added to",
+    "side": "long",
+    "notional": 42397,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 5154317,
+    "at": "2027-01-01T01:08:29+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:AVGO",
+    "action": "added to",
+    "side": "long",
+    "notional": 31698,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 5154317,
+    "at": "2027-01-01T01:08:29+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "xyz:CL",
+    "action": "cut",
+    "side": "short",
+    "notional": 6505,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 7239614,
+    "at": "2027-01-01T01:08:29+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:CRWV",
+    "action": "flipped to",
+    "side": "short",
+    "notional": 3665,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 5154317,
+    "at": "2027-01-01T01:08:29+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:ARM",
+    "action": "cut",
+    "side": "short",
+    "notional": 2305,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 5154317,
+    "at": "2027-01-01T01:08:29+01:00"
+  },
+  {
+    "trader": "0x5d2822d7",
+    "symbol": "ETH",
     "action": "opened",
     "side": "long",
     "notional": 917099,
@@ -2917,86 +2997,6 @@
     "notional": 96148,
     "pct_of_account": 0.2,
     "trader_month_pnl": 6149473,
-    "at": "2026-12-31T02:08:26+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:MU",
-    "action": "added to",
-    "side": "short",
-    "notional": 88914,
-    "pct_of_account": 0.3,
-    "trader_month_pnl": 4317782,
-    "at": "2026-12-31T02:08:26+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:SNDK",
-    "action": "added to",
-    "side": "long",
-    "notional": 82699,
-    "pct_of_account": 0.2,
-    "trader_month_pnl": 6149473,
-    "at": "2026-12-31T02:08:26+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "xyz:XYZ100",
-    "action": "added to",
-    "side": "long",
-    "notional": 52899,
-    "pct_of_account": 0.3,
-    "trader_month_pnl": 5955971,
-    "at": "2026-12-31T02:08:26+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "AVAX",
-    "action": "cut",
-    "side": "long",
-    "notional": 32653,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 4317782,
-    "at": "2026-12-31T02:08:26+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "xyz:INTC",
-    "action": "added to",
-    "side": "long",
-    "notional": 11240,
-    "pct_of_account": 0.1,
-    "trader_month_pnl": 5955971,
-    "at": "2026-12-31T02:08:26+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:SILVER",
-    "action": "flipped to",
-    "side": "short",
-    "notional": 4897,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 4317782,
-    "at": "2026-12-31T02:08:26+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "XLM",
-    "action": "flipped to",
-    "side": "short",
-    "notional": 3559,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 4317782,
-    "at": "2026-12-31T02:08:26+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "SNX",
-    "action": "added to",
-    "side": "short",
-    "notional": 1809,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 5955971,
     "at": "2026-12-31T02:08:26+01:00"
   }
 ]
