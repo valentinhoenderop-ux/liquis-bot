@@ -1,5 +1,25 @@
 [
   {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:XYZ100",
+    "action": "added to",
+    "side": "long",
+    "notional": 1031431,
+    "pct_of_account": 2.8,
+    "trader_month_pnl": 5154317,
+    "at": "2027-01-01T14:08:26+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "ETH",
+    "action": "flipped to",
+    "side": "long",
+    "notional": 175403,
+    "pct_of_account": 0.3,
+    "trader_month_pnl": 5803456,
+    "at": "2027-01-01T14:08:26+01:00"
+  },
+  {
     "trader": "0x5d2822d7",
     "symbol": "NEAR",
     "action": "cut",
@@ -2978,25 +2998,5 @@
     "pct_of_account": 0.0,
     "trader_month_pnl": 5955971,
     "at": "2026-12-31T06:08:25+01:00"
-  },
-  {
-    "trader": "Penision Fund",
-    "symbol": "BTC",
-    "action": "added to",
-    "side": "short",
-    "notional": 10744245,
-    "pct_of_account": 71.9,
-    "trader_month_pnl": 2830100,
-    "at": "2026-12-31T05:08:21+01:00"
-  },
-  {
-    "trader": "0x4c78a97c",
-    "symbol": "xyz:GIGADEV",
-    "action": "added to",
-    "side": "long",
-    "notional": 286834,
-    "pct_of_account": 1.9,
-    "trader_month_pnl": 4315859,
-    "at": "2026-12-31T05:08:21+01:00"
   }
 ]
