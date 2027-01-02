@@ -4,6 +4,86 @@
     "symbol": "xyz:ARM",
     "action": "added to",
     "side": "short",
+    "notional": 213003,
+    "pct_of_account": 0.4,
+    "trader_month_pnl": 6397108,
+    "at": "2027-01-02T06:08:27+01:00"
+  },
+  {
+    "trader": "0x9321d811",
+    "symbol": "BTC",
+    "action": "opened",
+    "side": "short",
+    "notional": 189367,
+    "pct_of_account": 22.9,
+    "trader_month_pnl": 2407183,
+    "at": "2027-01-02T06:08:27+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "xyz:ANT",
+    "action": "added to",
+    "side": "long",
+    "notional": 179515,
+    "pct_of_account": 1.1,
+    "trader_month_pnl": 6506761,
+    "at": "2027-01-02T06:08:27+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "xyz:XYZ100",
+    "action": "flipped to",
+    "side": "short",
+    "notional": 46698,
+    "pct_of_account": 0.3,
+    "trader_month_pnl": 6506761,
+    "at": "2027-01-02T06:08:27+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "GRASS",
+    "action": "added to",
+    "side": "short",
+    "notional": 31827,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 6506761,
+    "at": "2027-01-02T06:08:27+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:ARM",
+    "action": "added to",
+    "side": "long",
+    "notional": 28938,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 5933715,
+    "at": "2027-01-02T06:08:27+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:LITE",
+    "action": "flipped to",
+    "side": "long",
+    "notional": 12471,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 6397108,
+    "at": "2027-01-02T06:08:27+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "MET",
+    "action": "cut",
+    "side": "long",
+    "notional": 10955,
+    "pct_of_account": 0.1,
+    "trader_month_pnl": 6506761,
+    "at": "2027-01-02T06:08:27+01:00"
+  },
+  {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:ARM",
+    "action": "added to",
+    "side": "short",
     "notional": 162740,
     "pct_of_account": 0.3,
     "trader_month_pnl": 6397108,
@@ -2918,85 +2998,5 @@
     "pct_of_account": 0.0,
     "trader_month_pnl": 9625463,
     "at": "2026-12-31T17:08:23+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:ZM",
-    "action": "flipped to",
-    "side": "short",
-    "notional": 2021,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 4317782,
-    "at": "2026-12-31T17:08:23+01:00"
-  },
-  {
-    "trader": "0x024294c5",
-    "symbol": "xyz:KORU",
-    "action": "cut",
-    "side": "long",
-    "notional": 1456,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 9625463,
-    "at": "2026-12-31T17:08:23+01:00"
-  },
-  {
-    "trader": "0x024294c5",
-    "symbol": "xyz:SNDK",
-    "action": "closed",
-    "side": "long",
-    "notional": 1071,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 9625463,
-    "at": "2026-12-31T17:08:23+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:ASML",
-    "action": "cut",
-    "side": "short",
-    "notional": 651,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 4317782,
-    "at": "2026-12-31T17:08:23+01:00"
-  },
-  {
-    "trader": "0xfe7ce058",
-    "symbol": "xyz:CBRS",
-    "action": "cut",
-    "side": "long",
-    "notional": 54,
-    "pct_of_account": 0.0,
-    "trader_month_pnl": 12730385,
-    "at": "2026-12-31T17:08:23+01:00"
-  },
-  {
-    "trader": "0xfc667adb",
-    "symbol": "xyz:XYZ100",
-    "action": "added to",
-    "side": "long",
-    "notional": 11316392,
-    "pct_of_account": 23.0,
-    "trader_month_pnl": 6149473,
-    "at": "2026-12-31T16:08:24+01:00"
-  },
-  {
-    "trader": "0xfe7ce058",
-    "symbol": "xyz:SOXL",
-    "action": "added to",
-    "side": "short",
-    "notional": 4131313,
-    "pct_of_account": 31.1,
-    "trader_month_pnl": 12730385,
-    "at": "2026-12-31T16:08:24+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:SNDK",
-    "action": "added to",
-    "side": "long",
-    "notional": 1297794,
-    "pct_of_account": 3.6,
-    "trader_month_pnl": 4317782,
-    "at": "2026-12-31T16:08:24+01:00"
   }
 ]
