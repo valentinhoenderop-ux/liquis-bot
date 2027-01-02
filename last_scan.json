@@ -1,80 +1,96 @@
 {
-  "at": "2027-01-02T03:09:21+01:00",
+  "at": "2027-01-02T04:08:46+01:00",
   "markets_scanned": 45,
   "smart_money_snapshot": true,
   "candidates": [
     {
       "symbol": "xyz:BRENTOIL",
       "side": "long",
-      "score": -0.446,
-      "price": 95.8085,
-      "atr": 0.9177234302945055,
-      "atr_pct": 0.961,
-      "stop": 93.97305313941098,
-      "breakout_level": 94.767,
-      "trend_atr": 1.73,
-      "breakout_atr": 0.81,
-      "funding_hourly_pct": 0.04243,
-      "volume_24h": 160592092,
+      "score": 1.228,
+      "price": 95.4265,
+      "atr": 0.9435198321950787,
+      "atr_pct": 0.984,
+      "stop": 93.53946033560985,
+      "breakout_level": 95.616,
+      "trend_atr": 1.86,
+      "breakout_atr": 0.33,
+      "funding_hourly_pct": 0.00063,
+      "volume_24h": 181309425,
       "smart_money_view": "mixed",
       "smart_money": "3L/3S top traders, net $-17.7M"
+    },
+    {
+      "symbol": "LIT",
+      "side": "short",
+      "score": 0.163,
+      "price": 2.2715,
+      "atr": 0.055280766595073715,
+      "atr_pct": 2.435,
+      "stop": 2.3820615331901474,
+      "breakout_level": 2.2743,
+      "trend_atr": 0.18,
+      "breakout_atr": 0.07,
+      "funding_hourly_pct": 0.00125,
+      "volume_24h": 15911522,
+      "smart_money_view": "mixed",
+      "smart_money": "6L/3S top traders, net $+6.1M"
     }
   ],
   "smart_money_candidates": [
     {
       "symbol": "xyz:NBIS",
       "side": "short",
-      "price": 83.6655,
-      "score": 0.973,
+      "price": 83.9125,
+      "score": 0.974,
       "smart_money": "1L/5S top traders, net $-4.7M",
-      "atr_pct": 0.69,
-      "trend": "close 83.6720 vs 50h EMA 86.4700",
-      "funding_hourly_pct": 0.00866,
-      "volume_24h": 6922562
+      "atr_pct": 0.663,
+      "trend": "close 83.7010 vs 50h EMA 86.3685",
+      "funding_hourly_pct": 0.0044,
+      "volume_24h": 7069490
     },
     {
       "symbol": "DOGE",
       "side": "short",
-      "price": 0.043974,
+      "price": 0.043891,
       "score": 0.723,
       "smart_money": "0L/6S top traders, net $-1.2M",
-      "atr_pct": 1.216,
-      "trend": "close 0.043721 vs 50h EMA 0.0460287",
-      "funding_hourly_pct": -0.00336,
-      "volume_24h": 7285300
+      "atr_pct": 1.176,
+      "trend": "close 0.043813 vs 50h EMA 0.0459421",
+      "funding_hourly_pct": -0.00301,
+      "volume_24h": 6947448
     },
     {
       "symbol": "xyz:PURRDAT",
       "side": "short",
-      "price": 7.8928,
-      "score": 0.641,
+      "price": 7.8351,
+      "score": 0.639,
       "smart_money": "0L/4S top traders, net $-2.4M",
-      "atr_pct": 1.331,
-      "trend": "close 7.9079 vs 50h EMA 8.0648",
-      "funding_hourly_pct": 0.00063,
-      "volume_24h": 1582100
+      "atr_pct": 1.443,
+      "trend": "close 7.8170 vs 50h EMA 8.0553",
+      "funding_hourly_pct": -0.01197,
+      "volume_24h": 1801193
     },
     {
       "symbol": "MON",
       "side": "short",
-      "price": 0.008644,
-      "score": 0.575,
+      "price": 0.008717,
+      "score": 0.577,
       "smart_money": "0L/4S top traders, net $-1.8M",
-      "atr_pct": 1.779,
-      "trend": "close 0.0087 vs 50h EMA 0.00895429",
-      "funding_hourly_pct": 0.00125,
-      "volume_24h": 1832034
+      "atr_pct": 1.816,
+      "trend": "close 0.008644 vs 50h EMA 0.00894426",
+      "funding_hourly_pct": -0.00191,
+      "volume_24h": 1779375
     },
     {
       "symbol": "xyz:AMZN",
       "side": "short",
-      "price": 266.545,
-      "score": 0.455,
+      "price": 266.645,
+      "score": 0.452,
       "smart_money": "1L/3S top traders, net $-1.5M",
-      "atr_pct": 0.234,
-      "trend": "close 266.60 vs 50h EMA 269.72",
+      "atr_pct": 0.224,
+      "trend": "close 266.59 vs 50h EMA 269.62",
       "funding_hourly_pct": 0.00063,
-      "volume_24h": 3464282
+      "volume_24h": 3626261
     }
   ],
   "skipped_as_correlated": [
@@ -89,7 +105,7 @@
     {
       "symbol": "xyz:SMSN",
       "side": "short",
-      "score": 0.607,
+      "score": 0.606,
       "moves_with": [
         "xyz:NBIS (corr 0.74)"
       ]
@@ -97,7 +113,7 @@
     {
       "symbol": "UNI",
       "side": "short",
-      "score": 0.491,
+      "score": 0.49,
       "moves_with": [
         "xyz:PURRDAT (corr 0.71)"
       ]

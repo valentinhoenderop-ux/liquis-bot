@@ -1,5 +1,55 @@
 [
   {
+    "trader": "0xfc667adb",
+    "symbol": "xyz:ARM",
+    "action": "added to",
+    "side": "short",
+    "notional": 114544,
+    "pct_of_account": 0.2,
+    "trader_month_pnl": 6397108,
+    "at": "2027-01-02T04:08:26+01:00"
+  },
+  {
+    "trader": "0xfc27136e",
+    "symbol": "xyz:TSM",
+    "action": "added to",
+    "side": "long",
+    "notional": 99562,
+    "pct_of_account": 0.3,
+    "trader_month_pnl": 5933715,
+    "at": "2027-01-02T04:08:26+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "BNB",
+    "action": "added to",
+    "side": "short",
+    "notional": 1549,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 6506761,
+    "at": "2027-01-02T04:08:26+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "XTEN",
+    "action": "flipped to",
+    "side": "long",
+    "notional": 7,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 6506761,
+    "at": "2027-01-02T04:08:26+01:00"
+  },
+  {
+    "trader": "0xdf954bbe",
+    "symbol": "IMX",
+    "action": "flipped to",
+    "side": "short",
+    "notional": 0,
+    "pct_of_account": 0.0,
+    "trader_month_pnl": 6506761,
+    "at": "2027-01-02T04:08:26+01:00"
+  },
+  {
     "trader": "0x0748e296",
     "symbol": "BTC",
     "action": "opened",
@@ -2947,56 +2997,6 @@
     "notional": 203804,
     "pct_of_account": 0.6,
     "trader_month_pnl": 4317782,
-    "at": "2026-12-31T16:08:24+01:00"
-  },
-  {
-    "trader": "0xda3768e9",
-    "symbol": "xyz:TSLA",
-    "action": "added to",
-    "side": "long",
-    "notional": 158256,
-    "pct_of_account": 0.9,
-    "trader_month_pnl": 3000444,
-    "at": "2026-12-31T16:08:24+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:SOXS",
-    "action": "added to",
-    "side": "long",
-    "notional": 148848,
-    "pct_of_account": 0.4,
-    "trader_month_pnl": 4317782,
-    "at": "2026-12-31T16:08:24+01:00"
-  },
-  {
-    "trader": "0xfc27136e",
-    "symbol": "xyz:INTC",
-    "action": "added to",
-    "side": "long",
-    "notional": 141601,
-    "pct_of_account": 0.4,
-    "trader_month_pnl": 4317782,
-    "at": "2026-12-31T16:08:24+01:00"
-  },
-  {
-    "trader": "0xdf954bbe",
-    "symbol": "xyz:XYZ100",
-    "action": "added to",
-    "side": "long",
-    "notional": 141341,
-    "pct_of_account": 0.8,
-    "trader_month_pnl": 5955971,
-    "at": "2026-12-31T16:08:24+01:00"
-  },
-  {
-    "trader": "0x024294c5",
-    "symbol": "xyz:SMSN",
-    "action": "added to",
-    "side": "long",
-    "notional": 135852,
-    "pct_of_account": 0.8,
-    "trader_month_pnl": 9625463,
     "at": "2026-12-31T16:08:24+01:00"
   }
 ]
