@@ -1,89 +1,100 @@
 {
-  "at": "2027-01-02T12:08:44+01:00",
-  "markets_scanned": 50,
+  "at": "2027-01-02T13:08:52+01:00",
+  "markets_scanned": 51,
   "smart_money_snapshot": true,
   "candidates": [
     {
-      "symbol": "xyz:BRENTOIL",
+      "symbol": "xyz:CL",
       "side": "long",
-      "score": 0.291,
-      "price": 98.8595,
-      "atr": 1.0371049700848622,
-      "atr_pct": 1.052,
-      "stop": 96.78529005983027,
-      "breakout_level": 98.41,
-      "trend_atr": 2.59,
-      "breakout_atr": 0.15,
-      "funding_hourly_pct": 0.02306,
-      "volume_24h": 227093040,
+      "score": 0.821,
+      "price": 90.904,
+      "atr": 1.2355371719382533,
+      "atr_pct": 1.362,
+      "stop": 88.43292565612349,
+      "breakout_level": 89.724,
+      "trend_atr": 2.24,
+      "breakout_atr": 0.8,
+      "funding_hourly_pct": 0.02199,
+      "volume_24h": 384233798,
       "smart_money_view": "mixed",
-      "smart_money": "2L/5S top traders, net $-21.1M"
+      "smart_money": "2L/5S top traders, net $+2.2M"
     }
   ],
   "smart_money_candidates": [
     {
       "symbol": "BTC",
       "side": "short",
-      "price": 47186.5,
+      "price": 47137.5,
       "score": 2.5,
-      "smart_money": "5L/15S top traders, net $-368.4M",
-      "atr_pct": 0.815,
-      "trend": "close 47,151.00 vs 50h EMA 48,397.59",
-      "funding_hourly_pct": 0.0002,
-      "volume_24h": 3565432004
+      "smart_money": "5L/15S top traders, net $-371.2M",
+      "atr_pct": 0.777,
+      "trend": "close 47,154.00 vs 50h EMA 48,349.64",
+      "funding_hourly_pct": 5e-05,
+      "volume_24h": 3559881094
     },
     {
       "symbol": "xyz:NBIS",
       "side": "short",
-      "price": 81.9375,
+      "price": 81.937,
       "score": 1.062,
       "smart_money": "1L/6S top traders, net $-4.6M",
-      "atr_pct": 0.68,
-      "trend": "close 81.8800 vs 50h EMA 85.2373",
-      "funding_hourly_pct": 0.00572,
-      "volume_24h": 7975232
+      "atr_pct": 0.66,
+      "trend": "close 82.0580 vs 50h EMA 85.1109",
+      "funding_hourly_pct": 0.00063,
+      "volume_24h": 8027417
     },
     {
       "symbol": "xyz:PURRDAT",
       "side": "short",
-      "price": 7.68725,
-      "score": 0.635,
-      "smart_money": "0L/4S top traders, net $-2.3M",
-      "atr_pct": 1.318,
-      "trend": "close 7.6626 vs 50h EMA 7.9632",
-      "funding_hourly_pct": 0.00978,
-      "volume_24h": 1767741
+      "price": 7.71155,
+      "score": 0.636,
+      "smart_money": "0L/4S top traders, net $-2.4M",
+      "atr_pct": 1.283,
+      "trend": "close 7.7220 vs 50h EMA 7.9541",
+      "funding_hourly_pct": 0.01364,
+      "volume_24h": 1648751
     },
     {
       "symbol": "MON",
       "side": "short",
-      "price": 0.008738,
+      "price": 0.008749,
       "score": 0.577,
       "smart_money": "0L/4S top traders, net $-1.8M",
-      "atr_pct": 2.126,
-      "trend": "close 0.008712 vs 50h EMA 0.00893726",
-      "funding_hourly_pct": 0.00012,
-      "volume_24h": 1540709
+      "atr_pct": 2.012,
+      "trend": "close 0.008732 vs 50h EMA 0.00892884",
+      "funding_hourly_pct": -0.00217,
+      "volume_24h": 1528960
     },
     {
       "symbol": "xyz:AMZN",
       "side": "short",
-      "price": 263.81,
+      "price": 264.005,
       "score": 0.458,
       "smart_money": "1L/3S top traders, net $-1.6M",
-      "atr_pct": 0.277,
-      "trend": "close 263.76 vs 50h EMA 268.19",
+      "atr_pct": 0.276,
+      "trend": "close 264.02 vs 50h EMA 268.02",
       "funding_hourly_pct": 0.00063,
-      "volume_24h": 6736689
+      "volume_24h": 6719098
+    },
+    {
+      "symbol": "xyz:MINIMAX",
+      "side": "short",
+      "price": 21.698,
+      "score": 0.363,
+      "smart_money": "0L/3S top traders, net $-0.6M",
+      "atr_pct": 0.7,
+      "trend": "close 21.6810 vs 50h EMA 22.6114",
+      "funding_hourly_pct": -0.00407,
+      "volume_24h": 1217436
     }
   ],
   "skipped_as_correlated": [
     {
-      "symbol": "xyz:CL",
+      "symbol": "xyz:BRENTOIL",
       "side": "long",
-      "score": 0.044,
+      "score": 0.447,
       "moves_with": [
-        "xyz:BRENTOIL (corr 0.93)"
+        "xyz:CL (corr 0.92)"
       ]
     },
     {
@@ -91,7 +102,7 @@
       "side": "short",
       "score": 0.616,
       "moves_with": [
-        "xyz:NBIS (corr 0.73)"
+        "xyz:NBIS (corr 0.72)"
       ]
     },
     {
@@ -115,7 +126,7 @@
       "side": "short",
       "score": 0.488,
       "moves_with": [
-        "BTC (corr 0.74)",
+        "BTC (corr 0.75)",
         "xyz:PURRDAT (corr 0.72)"
       ]
     },
@@ -140,7 +151,7 @@
       "side": "short",
       "score": 0.326,
       "moves_with": [
-        "BTC (corr 0.71)"
+        "BTC (corr 0.72)"
       ]
     }
   ],
